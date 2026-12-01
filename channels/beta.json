@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0-rc.3",
+  "notes": "## 本次改动\n\n- 关联 Issue/PR：#13、#20、#44、#46、#49 及发版流水线修复（修正 `publish` 阶段附注标签提交校验 API 路径及输出捕获）。\n- 用户可见变化：\n  - **Chamii 桌面应用首个可下载候选测试版（macOS arm64 + Windows x64）**：提供全局与应用专属动作配置管理、原生后台按键与旋钮改键执行、板载三层配置读写与恢复出厂、按键输入测试与麦克风降噪录音测试。\n  - **21 种界面语言**：接入多语言本地化，默认跟随系统语言并支持在「设置 → 外观」中持久化切换。\n  - **双端桌面体验优化**：融合 macOS 标题栏、状态栏托盘、Cmd+Q 隐藏与列表键盘导航，支持 macOS Spotlight 剪贴板动作；优化 macOS 与 Windows 窗体最大化、边框缩放和高 DPI 适配。\n  - **双渠道原生自动更新**：在「设置 → 关于」提供「正式版（Stable）」与「测试版（Beta / RC）」双渠道原生更新入口，支持切换持久化、检查更新、下载进度显示及 Ed25519 验签后安装重启。\n\n## 验收与已知限制\n\n- 已验证：\n  - 自动化测试通过：前端 Vitest 24 个测试文件共 391 项测试（含 21 国语言完整性与双渠道更新面板单测）、发布脚本 7 项单测、Rust 后端 135 项单测，以及五处版本号一致性与发布说明严格校验。\n  - 构建与签名验证：已在 GitHub Actions 原生运行器上验证 macOS arm64 与 Windows x64 双端构建、Ed25519 自动更新签名、双渠道清单 `latest.json` 生成及 `SHA256SUMS` 校验通过。\n- 未验证或不支持：\n  - 本版本为候选测试版（`rc`），macOS 仅使用 ad hoc 临时签名（无 Developer ID 签名与 Apple 公证），下载后可能被系统 Gatekeeper 拦截；Windows 安装包无 Authenticode 分发签名，且需安装 Microsoft Edge WebView2 Runtime。\n  - 尚未在本次发布前完成 Windows 实机安装后冷启动验收及全套物理小键盘硬件端到端实测。\n  - 配置目录统一使用 `com.chamii.app`；旧标识 `com.chamii.keypadstudio` 会在首次启动时自动原子迁移，升级前请先完全退出旧版进程。\n\n## 回退\n\n- 上一可用版本：本版本为 Chamii 首个成功对外发布资产的候选测试版（`v0.1.0-rc.1`、`v0.1.0-rc.2` 未产生对外资产），无历史 Release 可供回退；若遇到阻断问题，请卸载本候选版并等待后续 `v0.1.0-rc.N` 修复版本。",
+  "pub_date": "2026-12-01T05:20:18Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVVhucFN1dXpqcjdQaE5Bdy8wbGpsNXNuc3oyd3h5M0FHeXFiaGd1c0JXSUVTZHgwL1g5NDFvU3JHM3RrSlFZbm00eWFkU1NoNmFicUVESU5GemxacEVESTVXYjlCTWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAxNTU2CWZpbGU6Q2hhbWlpLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMAphTGIvVjNBUVJUTmUvNkhCNGFxRzFOYzlxTlZRZENqdWlLYm1UWHJJU1ZJOGlVVGs5NTFDQ3VnZnJCcy82UDRLZjVJeHMyZGFvaTJSM1A4R1VLYzhBUT09Cg==",
+      "url": "https://github.com/misaya/chamii-releases/releases/download/v0.1.0-rc.3/chamii-0.1.0-rc.3-macos-arm64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVVhucFN1dXpqcjF5M0RZSVdIUTdsdEZ5M0lrTHQ4MWc4S2g5bm1nS1Nudm1JYXhsSXJIemNaOWVRQjRLUW1CZFp5STl5YVZvWkZXNEhlK0RiOGdnVXVKSzBzZ3E3aXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAyMzk2CWZpbGU6Q2hhbWlpXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMApwRWIrT042SkJXYVNvL0dQbGVsUzI1RDZRM2RRRlIvNE00dDRqYWpNUGlQNTFKVVhjK1EwOFdEQjE5SXg2eE1BbkRibXhnRGJIa25PVjEyOFo2dUVDZz09Cg==",
+      "url": "https://github.com/misaya/chamii-releases/releases/download/v0.1.0-rc.3/chamii-0.1.0-rc.3-windows-x64-setup.exe"
+    }
+  }
+}
