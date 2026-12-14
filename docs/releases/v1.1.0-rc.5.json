@@ -1,0 +1,443 @@
+{
+  "zh-CN": {
+    "summary": "这次更新改善了用旋钮切换应用和控制 Typeless 录音的体验。",
+    "sections": [
+      {
+        "title": "用起来有哪些变化",
+        "items": [
+          "修复了动作列表有时缺少内置选项的问题。",
+          "首次转动旋钮打开应用切换器时，选中的应用更符合预期；继续转动时，选择也能跟着变化。",
+          "在增强模式下，将旋钮映射为右 Alt 来开始或停止 Typeless 录音时，松键处理更可靠。不能保证兼容所有软件。"
+        ]
+      },
+      {
+        "title": "安装前请留意",
+        "items": [
+          "本版仅支持 Windows x64。升级前请完全退出 Chamii，并备份现有设置。",
+          "安装程序不会自动安装、修复或卸载 FakerInput 驱动。如有需要，可在支持的系统上打开快捷键编辑器安装驱动，并按 Windows 提示授权。",
+          "安装时，Windows 可能会提示无法验证发布者；首次安装也可能需要联网补齐运行组件。"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "summary": "This update improves how the dial switches apps and controls recording in Typeless.",
+    "sections": [
+      {
+        "title": "What changes for you",
+        "items": [
+          "Built-in options no longer go missing from the action list.",
+          "Turning the dial to open the app switcher now selects the intended app. Further turns move the selection more reliably.",
+          "In enhanced mode, mapping the dial to right Alt to start or stop recording in Typeless now handles key release more reliably. Compatibility with every app is not guaranteed."
+        ]
+      },
+      {
+        "title": "Before you install",
+        "items": [
+          "Windows x64 only. Quit Chamii completely and back up your settings before upgrading.",
+          "The installer does not automatically install, repair or remove the FakerInput driver. On supported systems, you can install it from the shortcut editor if needed and approve the Windows permission prompt.",
+          "The Windows installer has no publisher signature, so Windows may show a security warning. The first installation may also need internet access to install required components."
+        ]
+      }
+    ]
+  },
+  "de": {
+    "summary": "Mit dem Drehregler lassen sich Apps zuverlässiger wechseln und Aufnahmen in Typeless besser steuern.",
+    "sections": [
+      {
+        "title": "Was sich für Sie ändert",
+        "items": [
+          "In der Aktionsliste fehlen nun keine integrierten Optionen mehr.",
+          "Beim ersten Drehen öffnet sich der App-Umschalter mit der richtigen Auswahl. Weitere Drehungen ändern die Auswahl zuverlässiger.",
+          "Wenn Sie im erweiterten Modus dem Drehregler die rechte Alt-Taste zum Starten und Stoppen von Typeless-Aufnahmen zuweisen, wird das Loslassen zuverlässiger erkannt. Die Kompatibilität mit allen Apps ist nicht garantiert."
+        ]
+      },
+      {
+        "title": "Vor der Installation beachten",
+        "items": [
+          "Nur für Windows x64. Beenden Sie Chamii vor dem Upgrade vollständig und sichern Sie Ihre Einstellungen.",
+          "Das Installationsprogramm installiert, repariert oder entfernt den FakerInput-Treiber nicht automatisch. Auf unterstützten Systemen können Sie ihn bei Bedarf im Tastenkürzel-Editor installieren und die Windows-Berechtigungsanfrage bestätigen.",
+          "Das Windows-Installationspaket hat keine Herausgebersignatur. Windows kann daher eine Sicherheitswarnung anzeigen. Bei der Erstinstallation ist möglicherweise Internetzugang für benötigte Komponenten erforderlich."
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "summary": "La molette permet de changer d’application et de contrôler l’enregistrement dans Typeless de façon plus fiable.",
+    "sections": [
+      {
+        "title": "Ce qui change pour vous",
+        "items": [
+          "Certaines options intégrées manquaient parfois dans la liste des actions. Elles s’affichent désormais correctement.",
+          "Le premier cran de la molette ouvre le sélecteur d’applications sur la bonne application. Les crans suivants font défiler la sélection plus régulièrement.",
+          "En mode amélioré, si vous associez la molette à la touche Alt droite pour démarrer ou arrêter l’enregistrement dans Typeless, le relâchement est mieux pris en compte. La compatibilité avec toutes les applications n’est pas garantie."
+        ]
+      },
+      {
+        "title": "Avant l’installation",
+        "items": [
+          "Windows x64 uniquement. Avant la mise à niveau, quittez complètement Chamii et sauvegardez vos paramètres.",
+          "Le programme d’installation n’installe, ne répare et ne désinstalle pas automatiquement le pilote FakerInput. Sur les systèmes compatibles, vous pouvez au besoin l’installer depuis l’éditeur de raccourcis et accepter la demande d’autorisation de Windows.",
+          "Le programme d’installation Windows n’a pas de signature d’éditeur ; Windows peut afficher un avertissement de sécurité. La première installation peut aussi nécessiter Internet pour ajouter les composants requis."
+        ]
+      }
+    ]
+  },
+  "es": {
+    "summary": "La rueda responde mejor al cambiar de aplicación y controlar la grabación en Typeless.",
+    "sections": [
+      {
+        "title": "Qué cambia para ti",
+        "items": [
+          "Se corrigió un problema que a veces ocultaba opciones integradas de la lista de acciones.",
+          "El primer giro abre el selector de aplicaciones con la aplicación correcta seleccionada. Los giros siguientes cambian la selección de forma más fiable.",
+          "En el modo mejorado, si asignas Alt derecho a la rueda para iniciar o detener la grabación en Typeless, se detecta mejor cuándo se suelta la tecla. No se garantiza la compatibilidad con todas las aplicaciones."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "Solo para Windows x64. Antes de actualizar, cierra Chamii por completo y haz una copia de seguridad de tus ajustes.",
+          "El instalador no instala, repara ni elimina automáticamente el controlador FakerInput. En sistemas compatibles, puedes instalarlo desde el editor de atajos si lo necesitas y aceptar la solicitud de permisos de Windows.",
+          "El instalador de Windows no tiene firma de editor, por lo que el sistema puede mostrar una advertencia de seguridad. La primera instalación también puede necesitar Internet para añadir componentes necesarios."
+        ]
+      }
+    ]
+  },
+  "pt-PT": {
+    "summary": "O botão rotativo responde melhor ao alternar entre aplicações e controlar a gravação no Typeless.",
+    "sections": [
+      {
+        "title": "O que muda para si",
+        "items": [
+          "Foi corrigido um problema que por vezes ocultava opções integradas na lista de ações.",
+          "A primeira rotação abre o seletor de aplicações com a aplicação correta selecionada. As rotações seguintes alteram a seleção de forma mais fiável.",
+          "No modo avançado, se associar a tecla Alt direita ao botão rotativo para iniciar ou parar a gravação no Typeless, a libertação da tecla é detetada com maior fiabilidade. Não se garante a compatibilidade com todas as aplicações."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "Apenas para Windows x64. Antes de atualizar, feche completamente o Chamii e faça uma cópia de segurança das definições.",
+          "O instalador não instala, repara nem remove automaticamente o controlador FakerInput. Em sistemas compatíveis, pode instalá-lo no editor de atalhos se necessário e aceitar o pedido de autorização do Windows.",
+          "O instalador do Windows não tem assinatura do editor, pelo que o sistema pode apresentar um aviso de segurança. A primeira instalação também pode precisar de Internet para instalar os componentes necessários."
+        ]
+      }
+    ]
+  },
+  "pt-BR": {
+    "summary": "O botão giratório responde melhor ao alternar entre aplicativos e controlar a gravação no Typeless.",
+    "sections": [
+      {
+        "title": "O que muda para você",
+        "items": [
+          "Corrigimos um problema que às vezes ocultava opções integradas na lista de ações.",
+          "O primeiro giro abre o seletor de aplicativos com o aplicativo correto selecionado. Os giros seguintes mudam a seleção com mais consistência.",
+          "No modo aprimorado, se você atribuir a tecla Alt direita ao botão giratório para iniciar ou parar a gravação no Typeless, a liberação da tecla será detectada com mais precisão. Não há garantia de compatibilidade com todos os aplicativos."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "Somente para Windows x64. Antes de atualizar, feche o Chamii por completo e faça backup das configurações.",
+          "O instalador não instala, repara nem remove o driver FakerInput automaticamente. Em sistemas compatíveis, você pode instalá-lo no editor de atalhos se precisar e aprovar a solicitação de permissão do Windows.",
+          "O instalador do Windows não tem assinatura do fornecedor, então o sistema pode mostrar um aviso de segurança. A primeira instalação também pode precisar de Internet para instalar os componentes necessários."
+        ]
+      }
+    ]
+  },
+  "it": {
+    "summary": "La manopola risponde meglio quando cambi app o controlli la registrazione in Typeless.",
+    "sections": [
+      {
+        "title": "Cosa cambia per te",
+        "items": [
+          "È stato risolto un problema per cui alcune opzioni integrate non comparivano nell’elenco delle azioni.",
+          "La prima rotazione apre il selettore delle app con l’app corretta selezionata. Le rotazioni successive spostano la selezione in modo più affidabile.",
+          "In modalità avanzata, se assegni Alt destro alla manopola per avviare o interrompere la registrazione in Typeless, il rilascio del tasto viene gestito meglio. Non è garantita la compatibilità con tutte le app."
+        ]
+      },
+      {
+        "title": "Prima di installare",
+        "items": [
+          "Solo per Windows x64. Prima di aggiornare, chiudi completamente Chamii e fai un backup delle impostazioni.",
+          "Il programma di installazione non installa, ripara o rimuove automaticamente il driver FakerInput. Sui sistemi supportati, se necessario, puoi installarlo dall’editor delle scorciatoie e accettare la richiesta di autorizzazione di Windows.",
+          "Il programma di installazione Windows non ha una firma dell’autore, quindi il sistema potrebbe mostrare un avviso di sicurezza. La prima installazione potrebbe richiedere Internet per aggiungere i componenti necessari."
+        ]
+      }
+    ]
+  },
+  "nl": {
+    "summary": "Met de draaiknop kunt u betrouwbaarder tussen apps wisselen en opnamen in Typeless bedienen.",
+    "sections": [
+      {
+        "title": "Wat er voor u verandert",
+        "items": [
+          "Ingebouwde opties ontbraken soms in de actielijst. Dat is verholpen.",
+          "Bij de eerste draai opent de appkiezer met de juiste app geselecteerd. Verder draaien verplaatst de selectie nu betrouwbaarder.",
+          "Als u in de uitgebreide modus de rechter Alt-toets aan de draaiknop koppelt om opnamen in Typeless te starten of te stoppen, wordt het loslaten beter verwerkt. Compatibiliteit met alle apps is niet gegarandeerd."
+        ]
+      },
+      {
+        "title": "Voordat u installeert",
+        "items": [
+          "Alleen voor Windows x64. Sluit Chamii volledig af en maak een back-up van uw instellingen voordat u bijwerkt.",
+          "Het installatieprogramma installeert, herstelt of verwijdert het FakerInput-stuurprogramma niet automatisch. Op ondersteunde systemen kunt u het zo nodig via de sneltoetseditor installeren en Windows toestemming geven.",
+          "Het Windows-installatiebestand heeft geen uitgevershandtekening, waardoor Windows een beveiligingswaarschuwing kan tonen. De eerste installatie heeft mogelijk ook internet nodig voor vereiste onderdelen."
+        ]
+      }
+    ]
+  },
+  "pl": {
+    "summary": "Pokrętło działa pewniej przy przełączaniu aplikacji i sterowaniu nagrywaniem w Typeless.",
+    "sections": [
+      {
+        "title": "Co się zmienia",
+        "items": [
+          "Naprawiono błąd, przez który na liście działań czasami brakowało wbudowanych opcji.",
+          "Pierwszy obrót otwiera przełącznik aplikacji i zaznacza właściwą aplikację. Kolejne obroty pewniej przesuwają zaznaczenie.",
+          "Jeśli w trybie rozszerzonym przypiszesz do pokrętła prawy Alt, aby włączać i wyłączać nagrywanie w Typeless, zwolnienie klawisza będzie obsługiwane dokładniej. Nie gwarantujemy zgodności ze wszystkimi aplikacjami."
+        ]
+      },
+      {
+        "title": "Przed instalacją",
+        "items": [
+          "Tylko Windows x64. Przed aktualizacją całkowicie zamknij Chamii i wykonaj kopię zapasową ustawień.",
+          "Instalator nie instaluje, nie naprawia ani nie usuwa automatycznie sterownika FakerInput. W obsługiwanych systemach możesz w razie potrzeby zainstalować go w edytorze skrótów i zatwierdzić prośbę systemu Windows o uprawnienia.",
+          "Instalator Windows nie ma podpisu wydawcy, dlatego system może wyświetlić ostrzeżenie bezpieczeństwa. Pierwsza instalacja może też wymagać internetu do pobrania potrzebnych składników."
+        ]
+      }
+    ]
+  },
+  "cs": {
+    "summary": "Otočný ovladač funguje spolehlivěji při přepínání aplikací i ovládání nahrávání v Typeless.",
+    "sections": [
+      {
+        "title": "Co se pro vás mění",
+        "items": [
+          "Opravili jsme chybu, kvůli které v seznamu akcí někdy chyběly vestavěné možnosti.",
+          "První otočení otevře přepínač aplikací a vybere správnou aplikaci. Další otáčení nyní spolehlivěji posouvá výběr.",
+          "Když v rozšířeném režimu přiřadíte otočnému ovladači pravý Alt pro spuštění a zastavení nahrávání v Typeless, uvolnění klávesy se zpracuje spolehlivěji. Kompatibilitu se všemi aplikacemi nelze zaručit."
+        ]
+      },
+      {
+        "title": "Před instalací",
+        "items": [
+          "Pouze Windows x64. Před aktualizací zcela ukončete Chamii a zálohujte nastavení.",
+          "Instalační program automaticky neinstaluje, neopravuje ani neodebírá ovladač FakerInput. V podporovaných systémech jej můžete podle potřeby nainstalovat v editoru zkratek a potvrdit žádost systému Windows o oprávnění.",
+          "Instalační balíček pro Windows nemá podpis vydavatele, takže systém může zobrazit bezpečnostní upozornění. První instalace může také vyžadovat internet pro doplnění potřebných součástí."
+        ]
+      }
+    ]
+  },
+  "sv": {
+    "summary": "Vredet fungerar bättre när du växlar mellan appar och styr inspelning i Typeless.",
+    "sections": [
+      {
+        "title": "Det här ändras för dig",
+        "items": [
+          "Ett fel som gjorde att inbyggda alternativ ibland saknades i åtgärdslistan har rättats.",
+          "När du vrider första gången öppnas appväxlaren med rätt app markerad. Markeringen följer nu med bättre när du fortsätter att vrida.",
+          "Om du i utökat läge kopplar höger Alt till vredet för att starta och stoppa inspelning i Typeless hanteras tangentens uppsläpp säkrare. Kompatibilitet med alla appar kan inte garanteras."
+        ]
+      },
+      {
+        "title": "Innan du installerar",
+        "items": [
+          "Endast Windows x64. Avsluta Chamii helt och säkerhetskopiera inställningarna före uppgraderingen.",
+          "Installationsprogrammet installerar, reparerar eller tar inte bort drivrutinen för FakerInput automatiskt. På system som stöds kan du vid behov installera den i kortkommandoredigeraren och godkänna behörighetsbegäran från Windows.",
+          "Windows-installationsfilen saknar utgivarsignatur, så systemet kan visa en säkerhetsvarning. Den första installationen kan också behöva internet för nödvändiga komponenter."
+        ]
+      }
+    ]
+  },
+  "da": {
+    "summary": "Drejeknappen fungerer bedre, når du skifter app eller styrer optagelse i Typeless.",
+    "sections": [
+      {
+        "title": "Det ændrer sig for dig",
+        "items": [
+          "Vi har rettet en fejl, der betød, at indbyggede valg nogle gange manglede på handlingslisten.",
+          "Første drej åbner appskifteren med den rigtige app markeret. Markeringen følger bedre med, når du drejer videre.",
+          "Hvis du i udvidet tilstand knytter højre Alt til drejeknappen for at starte og stoppe optagelse i Typeless, registreres det mere pålideligt, når tasten slippes. Vi kan ikke garantere kompatibilitet med alle apps."
+        ]
+      },
+      {
+        "title": "Før du installerer",
+        "items": [
+          "Kun Windows x64. Luk Chamii helt, og sikkerhedskopiér dine indstillinger før opgradering.",
+          "Installationsprogrammet installerer, reparerer eller fjerner ikke automatisk FakerInput-driveren. På understøttede systemer kan du efter behov installere den i genvejseditoren og godkende anmodningen om tilladelse fra Windows.",
+          "Windows-installationsfilen har ingen udgiversignatur, så systemet kan vise en sikkerhedsadvarsel. Første installation kan også kræve internet til nødvendige komponenter."
+        ]
+      }
+    ]
+  },
+  "nb": {
+    "summary": "Dreieknappen fungerer bedre når du bytter app eller styrer opptak i Typeless.",
+    "sections": [
+      {
+        "title": "Dette endres for deg",
+        "items": [
+          "Vi har rettet en feil som gjorde at innebygde valg noen ganger manglet i handlingslisten.",
+          "Første gang du vrir på knappen, åpnes appveksleren med riktig app valgt. Markeringen følger bedre med når du vrir videre.",
+          "Hvis du i utvidet modus tilordner høyre Alt til dreieknappen for å starte og stoppe opptak i Typeless, registreres det mer pålitelig når tasten slippes. Vi kan ikke garantere kompatibilitet med alle apper."
+        ]
+      },
+      {
+        "title": "Før du installerer",
+        "items": [
+          "Kun Windows x64. Avslutt Chamii helt og ta sikkerhetskopi av innstillingene før oppgradering.",
+          "Installasjonsprogrammet installerer, reparerer eller fjerner ikke FakerInput-driveren automatisk. På støttede systemer kan du ved behov installere den i snarveisredigereren og godkjenne forespørselen om tillatelse fra Windows.",
+          "Windows-installasjonsfilen mangler utgiversignatur, så systemet kan vise en sikkerhetsadvarsel. Første installasjon kan også trenge internett for nødvendige komponenter."
+        ]
+      }
+    ]
+  },
+  "fi": {
+    "summary": "Kiertosäädin toimii luotettavammin, kun vaihdat sovellusta tai ohjaat tallennusta Typelessissa.",
+    "sections": [
+      {
+        "title": "Mikä muuttuu käytössä",
+        "items": [
+          "Korjasimme virheen, jonka vuoksi toimintoluettelosta puuttui joskus valmiita vaihtoehtoja.",
+          "Ensimmäinen kierto avaa sovelluksen vaihtajan ja valitsee oikean sovelluksen. Valinta seuraa kiertoa entistä paremmin, kun jatkat kiertämistä.",
+          "Kun liität tehostetussa tilassa oikean Alt-näppäimen kiertosäätimeen Typelessin tallennuksen aloittamista ja lopettamista varten, näppäimen vapautus käsitellään luotettavammin. Yhteensopivuutta kaikkien sovellusten kanssa ei taata."
+        ]
+      },
+      {
+        "title": "Ennen asentamista",
+        "items": [
+          "Vain Windows x64. Sulje Chamii kokonaan ja varmuuskopioi asetukset ennen päivitystä.",
+          "Asennusohjelma ei automaattisesti asenna, korjaa eikä poista FakerInput-ohjainta. Tuetuissa järjestelmissä voit tarvittaessa asentaa sen pikanäppäinmuokkaimessa ja hyväksyä Windowsin lupapyynnön.",
+          "Windows-asennuspaketissa ei ole julkaisijan allekirjoitusta, joten järjestelmä voi näyttää suojausvaroituksen. Ensiasennus voi myös tarvita internetyhteyttä tarvittavien osien asentamiseen."
+        ]
+      }
+    ]
+  },
+  "el": {
+    "summary": "Ο περιστροφικός διακόπτης λειτουργεί καλύτερα στην εναλλαγή εφαρμογών και στον έλεγχο της εγγραφής στο Typeless.",
+    "sections": [
+      {
+        "title": "Τι αλλάζει για εσάς",
+        "items": [
+          "Διορθώθηκε ένα πρόβλημα που μερικές φορές έκρυβε ενσωματωμένες επιλογές από τη λίστα ενεργειών.",
+          "Η πρώτη περιστροφή ανοίγει την εναλλαγή εφαρμογών με επιλεγμένη τη σωστή εφαρμογή. Η επιλογή ακολουθεί πιο αξιόπιστα τις επόμενες περιστροφές.",
+          "Στην ενισχυμένη λειτουργία, αν αντιστοιχίσετε το δεξί Alt στον διακόπτη για έναρξη και διακοπή της εγγραφής στο Typeless, η απελευθέρωση του πλήκτρου αναγνωρίζεται πιο αξιόπιστα. Δεν εγγυόμαστε συμβατότητα με όλες τις εφαρμογές."
+        ]
+      },
+      {
+        "title": "Πριν από την εγκατάσταση",
+        "items": [
+          "Μόνο για Windows x64. Πριν από την αναβάθμιση, κλείστε εντελώς το Chamii και δημιουργήστε αντίγραφο ασφαλείας των ρυθμίσεων.",
+          "Το πρόγραμμα εγκατάστασης δεν εγκαθιστά, δεν επιδιορθώνει ούτε καταργεί αυτόματα το πρόγραμμα οδήγησης FakerInput. Σε υποστηριζόμενα συστήματα, αν χρειάζεται, μπορείτε να το εγκαταστήσετε από την επεξεργασία συντομεύσεων και να εγκρίνετε το αίτημα άδειας των Windows.",
+          "Το πρόγραμμα εγκατάστασης Windows δεν έχει υπογραφή εκδότη, επομένως το σύστημα μπορεί να εμφανίσει προειδοποίηση ασφαλείας. Η πρώτη εγκατάσταση ενδέχεται να χρειάζεται σύνδεση στο διαδίκτυο για απαραίτητα στοιχεία."
+        ]
+      }
+    ]
+  },
+  "ro": {
+    "summary": "Butonul rotativ răspunde mai bine când comuți între aplicații sau controlezi înregistrarea în Typeless.",
+    "sections": [
+      {
+        "title": "Ce se schimbă pentru tine",
+        "items": [
+          "Am remediat o problemă din cauza căreia unele opțiuni integrate lipseau uneori din lista de acțiuni.",
+          "Prima rotire deschide selectorul de aplicații cu aplicația corectă selectată. Selecția răspunde mai bine la rotirile următoare.",
+          "În modul îmbunătățit, dacă atribui butonului rotativ tasta Alt din dreapta pentru a porni sau opri înregistrarea în Typeless, eliberarea tastei este detectată mai precis. Compatibilitatea cu toate aplicațiile nu este garantată."
+        ]
+      },
+      {
+        "title": "Înainte de instalare",
+        "items": [
+          "Doar pentru Windows x64. Înainte de actualizare, închide complet Chamii și fă o copie de rezervă a setărilor.",
+          "Programul de instalare nu instalează, nu repară și nu elimină automat driverul FakerInput. Pe sistemele acceptate, îl poți instala la nevoie din editorul de comenzi rapide, aprobând cererea de permisiune din Windows.",
+          "Programul de instalare Windows nu are semnătura editorului, deci sistemul poate afișa un avertisment de securitate. Prima instalare poate avea nevoie și de internet pentru componentele necesare."
+        ]
+      }
+    ]
+  },
+  "hu": {
+    "summary": "A forgatógomb megbízhatóbban működik alkalmazásváltáskor és a Typeless felvételeinek vezérlésekor.",
+    "sections": [
+      {
+        "title": "Mi változik a használat során",
+        "items": [
+          "Javítottuk a hibát, amely miatt néha hiányoztak beépített lehetőségek a műveletlistából.",
+          "Az első elfordításkor az alkalmazásváltó a megfelelő alkalmazást jelöli ki. A kijelölés pontosabban követi a további elfordításokat.",
+          "Ha bővített módban a jobb Alt billentyűt rendeli a forgatógombhoz a Typeless felvételének indításához és leállításához, a rendszer megbízhatóbban kezeli a billentyű felengedését. Nem garantálható a kompatibilitás minden alkalmazással."
+        ]
+      },
+      {
+        "title": "Telepítés előtt",
+        "items": [
+          "Csak Windows x64 rendszeren. Frissítés előtt lépjen ki teljesen a Chamii alkalmazásból, és készítsen biztonsági másolatot a beállításokról.",
+          "A telepítő nem telepíti, nem javítja és nem távolítja el automatikusan a FakerInput illesztőprogramot. Támogatott rendszereken szükség esetén a gyorsbillentyű-szerkesztőből telepítheti a Windows engedélykérésének jóváhagyásával.",
+          "A Windows-telepítőnek nincs kiadói aláírása, ezért a rendszer biztonsági figyelmeztetést jeleníthet meg. Az első telepítéshez internetkapcsolat is szükséges lehet a hiányzó összetevők telepítéséhez."
+        ]
+      }
+    ]
+  },
+  "uk": {
+    "summary": "Поворотний регулятор надійніше перемикає програми й керує записом у Typeless.",
+    "sections": [
+      {
+        "title": "Що змінюється для вас",
+        "items": [
+          "Виправлено помилку, через яку в списку дій іноді бракувало вбудованих варіантів.",
+          "Перший поворот відкриває перемикач програм і вибирає потрібну програму. Подальші повороти надійніше змінюють вибір.",
+          "Якщо в розширеному режимі призначити регулятору правий Alt для початку й зупинки запису в Typeless, відпускання клавіші обробляється надійніше. Сумісність з усіма програмами не гарантовано."
+        ]
+      },
+      {
+        "title": "Перед установленням",
+        "items": [
+          "Лише для Windows x64. Перед оновленням повністю закрийте Chamii та створіть резервну копію налаштувань.",
+          "Інсталятор автоматично не встановлює, не відновлює й не видаляє драйвер FakerInput. У підтримуваних системах за потреби можна встановити його в редакторі сполучень клавіш і підтвердити запит Windows на надання дозволу.",
+          "Інсталятор Windows не має підпису видавця, тому система може показати попередження безпеки. Перше встановлення також може потребувати інтернету для додавання необхідних компонентів."
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "summary": "Поворотный регулятор надёжнее переключает приложения и управляет записью в Typeless.",
+    "sections": [
+      {
+        "title": "Что изменится для вас",
+        "items": [
+          "Исправлена ошибка, из-за которой в списке действий иногда не было некоторых встроенных вариантов.",
+          "При первом повороте открывается переключатель приложений и выделяется нужное приложение. При дальнейших поворотах выделение перемещается более предсказуемо.",
+          "Если в расширенном режиме назначить регулятору правый Alt для запуска и остановки записи в Typeless, отпускание клавиши обрабатывается надёжнее. Совместимость со всеми приложениями не гарантируется."
+        ]
+      },
+      {
+        "title": "Перед установкой",
+        "items": [
+          "Только для Windows x64. Перед обновлением полностью закройте Chamii и создайте резервную копию настроек.",
+          "Установщик не устанавливает, не восстанавливает и не удаляет драйвер FakerInput автоматически. В поддерживаемых системах при необходимости его можно установить в редакторе сочетаний клавиш, подтвердив запрос разрешения Windows.",
+          "Установщик Windows не имеет подписи издателя, поэтому система может показать предупреждение безопасности. Первая установка также может потребовать интернет для добавления необходимых компонентов."
+        ]
+      }
+    ]
+  },
+  "tr": {
+    "summary": "Döner düğme, uygulamalar arasında geçiş yaparken ve Typeless kaydını kontrol ederken daha güvenilir çalışıyor.",
+    "sections": [
+      {
+        "title": "Sizin için neler değişiyor",
+        "items": [
+          "Bazı yerleşik seçeneklerin zaman zaman eylem listesinde görünmemesine yol açan sorun giderildi.",
+          "Düğmeyi ilk çevirdiğinizde uygulama değiştirici doğru uygulama seçili olarak açılır. Çevirmeye devam ettiğinizde seçim daha tutarlı şekilde değişir.",
+          "Gelişmiş modda Typeless kaydını başlatmak ve durdurmak için döner düğmeye sağ Alt tuşunu atarsanız tuşun bırakılması daha güvenilir biçimde algılanır. Tüm uygulamalarla uyumluluk garanti edilmez."
+        ]
+      },
+      {
+        "title": "Yüklemeden önce",
+        "items": [
+          "Yalnızca Windows x64 için. Yükseltmeden önce Chamii’yi tamamen kapatın ve ayarlarınızı yedekleyin.",
+          "Yükleyici FakerInput sürücüsünü otomatik olarak yüklemez, onarmaz veya kaldırmaz. Desteklenen sistemlerde gerekirse kısayol düzenleyicisinden yüklemeyi başlatıp Windows izin isteğini onaylayabilirsiniz.",
+          "Windows yükleyicisinde yayıncı imzası bulunmadığı için sistem bir güvenlik uyarısı gösterebilir. İlk yükleme, gerekli bileşenler için internet bağlantısı da gerektirebilir."
+        ]
+      }
+    ]
+  }
+}
