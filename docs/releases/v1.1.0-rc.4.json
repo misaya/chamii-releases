@@ -1,0 +1,464 @@
+{
+  "zh-CN": {
+    "summary": "这次更新让按键设置更顺手，也解决了测试版后续更新可能失败的问题。",
+    "sections": [
+      {
+        "title": "用起来有哪些变化",
+        "items": [
+          "按键可以逐个设置、逐个保存，完成后会提示结果；也能恢复单个按键或全部按键的默认设置。",
+          "部分按键和设置页面新增离开前的保存提醒，减少误丢改动。",
+          "键盘、麦克风测试工具默认收起，需要时可到「设置 → 升级和反馈」开启。"
+        ]
+      },
+      {
+        "title": "安装前请留意",
+        "items": [
+          "如果你正在使用 v1.1.0-rc.3，本次需要手动下载安装包，不能直接在应用内更新。安装前请完全退出 Chamii，并备份现有设置。",
+          "本次只提供 Windows 安装包，macOS 用户请继续使用现有版本。",
+          "安装时，Windows 可能会提示无法验证发布者；首次安装也可能需要联网补齐运行组件。",
+          "托盘退出和部分编辑页面的未保存提醒仍待完善，修改设置后请留意保存。"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "summary": "This update makes key settings easier to use and fixes a version-check issue affecting beta updates.",
+    "sections": [
+      {
+        "title": "What changes for you",
+        "items": [
+          "Configure and save keys individually, with a message confirming the result. Restore one key or all keys to their default settings.",
+          "Some key and settings pages now remind you to save before leaving, helping you avoid losing changes.",
+          "Keyboard and microphone test tools are hidden by default. Enable them in Settings → Updates and feedback when needed."
+        ]
+      },
+      {
+        "title": "Before you install",
+        "items": [
+          "If you use v1.1.0-rc.3, download and install this update manually; in-app updating cannot install it. Fully quit Chamii and back up your settings first.",
+          "This release provides a Windows installer only. macOS users should keep their current version.",
+          "The Windows installer has no publisher signature, so Windows may show a security warning. The first installation may also need internet access to install required components.",
+          "Quitting from the tray and unsaved-change reminders on some editing pages still need improvement. Remember to save after changing settings."
+        ]
+      }
+    ]
+  },
+  "de": {
+    "summary": "Dieses Update vereinfacht die Tasteneinstellungen und behebt ein Problem bei der Versionsprüfung von Beta-Updates.",
+    "sections": [
+      {
+        "title": "Was sich für Sie ändert",
+        "items": [
+          "Tasten lassen sich einzeln konfigurieren und speichern, mit anschließender Rückmeldung. Sie können eine Taste oder alle Tasten auf die Standardwerte zurücksetzen.",
+          "Einige Tasten- und Einstellungsseiten erinnern vor dem Verlassen ans Speichern, damit Änderungen nicht versehentlich verloren gehen.",
+          "Tastatur- und Mikrofontests sind standardmäßig ausgeblendet. Bei Bedarf aktivieren Sie sie unter Einstellungen → Updates und Feedback."
+        ]
+      },
+      {
+        "title": "Vor der Installation beachten",
+        "items": [
+          "Wenn Sie v1.1.0-rc.3 verwenden, müssen Sie dieses Update manuell herunterladen und installieren; das Update in der App funktioniert dafür nicht. Beenden Sie Chamii vollständig und sichern Sie vorher Ihre Einstellungen.",
+          "Diese Version bietet nur ein Windows-Installationspaket. Verwenden Sie unter macOS weiterhin Ihre bisherige Version.",
+          "Das Windows-Installationspaket hat keine Herausgebersignatur. Windows kann daher eine Sicherheitswarnung anzeigen. Bei der Erstinstallation ist möglicherweise Internetzugang für benötigte Komponenten erforderlich.",
+          "Das Beenden über den Infobereich und Speichererinnerungen auf einigen Bearbeitungsseiten sind noch nicht vollständig umgesetzt. Denken Sie nach Änderungen ans Speichern."
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "summary": "Cette mise à jour facilite le réglage des touches et corrige un problème de vérification de version lors des mises à jour bêta.",
+    "sections": [
+      {
+        "title": "Ce qui change pour vous",
+        "items": [
+          "Configurez et enregistrez chaque touche séparément, avec un message indiquant le résultat. Rétablissez les réglages par défaut d’une touche ou de toutes les touches.",
+          "Certaines pages de touches et de réglages vous rappellent désormais d’enregistrer avant de partir, pour éviter de perdre vos modifications.",
+          "Les outils de test du clavier et du microphone sont masqués par défaut. Activez-les au besoin dans Paramètres → Mises à jour et commentaires."
+        ]
+      },
+      {
+        "title": "Avant l’installation",
+        "items": [
+          "Si vous utilisez v1.1.0-rc.3, téléchargez et installez cette mise à jour manuellement : elle ne peut pas être installée depuis l’application. Quittez complètement Chamii et sauvegardez d’abord vos réglages.",
+          "Cette version propose uniquement un programme d’installation Windows. Sur macOS, conservez votre version actuelle.",
+          "Le programme d’installation Windows n’a pas de signature d’éditeur ; Windows peut afficher un avertissement de sécurité. La première installation peut aussi nécessiter Internet pour ajouter les composants requis.",
+          "La fermeture depuis la zone de notification et les rappels d’enregistrement de certaines pages restent à améliorer. Pensez à enregistrer vos réglages après modification."
+        ]
+      }
+    ]
+  },
+  "es": {
+    "summary": "Esta actualización facilita la configuración de las teclas y corrige un problema de comprobación de versión en las actualizaciones beta.",
+    "sections": [
+      {
+        "title": "Qué cambia para ti",
+        "items": [
+          "Configura y guarda cada tecla por separado, con un mensaje que confirma el resultado. Puedes restaurar los valores predeterminados de una tecla o de todas.",
+          "Algunas páginas de teclas y ajustes ahora te recuerdan guardar antes de salir, para evitar perder cambios.",
+          "Las herramientas de prueba de teclado y micrófono están ocultas de forma predeterminada. Actívalas cuando las necesites en Ajustes → Actualizaciones y comentarios."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "Si usas v1.1.0-rc.3, descarga e instala esta actualización manualmente; no se puede instalar desde la aplicación. Cierra Chamii por completo y haz una copia de tus ajustes antes.",
+          "Esta versión solo ofrece un instalador para Windows. En macOS, sigue usando tu versión actual.",
+          "El instalador de Windows no tiene firma de editor, por lo que el sistema puede mostrar una advertencia de seguridad. La primera instalación también puede necesitar Internet para añadir componentes necesarios.",
+          "La salida desde la bandeja y los avisos de cambios sin guardar de algunas páginas todavía necesitan mejoras. Recuerda guardar después de cambiar los ajustes."
+        ]
+      }
+    ]
+  },
+  "pt-PT": {
+    "summary": "Esta atualização facilita a configuração das teclas e corrige um problema de verificação de versão nas atualizações beta.",
+    "sections": [
+      {
+        "title": "O que muda para si",
+        "items": [
+          "Configure e guarde cada tecla individualmente, com uma mensagem a confirmar o resultado. Pode repor as predefinições de uma tecla ou de todas.",
+          "Algumas páginas de teclas e definições passam a lembrar-lhe de guardar antes de sair, para evitar perder alterações.",
+          "As ferramentas de teste do teclado e do microfone estão ocultas por predefinição. Ative-as quando necessário em Definições → Atualizações e comentários."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "Se utiliza a v1.1.0-rc.3, transfira e instale esta atualização manualmente; não é possível instalá-la a partir da aplicação. Encerre completamente o Chamii e faça primeiro uma cópia das suas definições.",
+          "Esta versão disponibiliza apenas um instalador para Windows. No macOS, continue a utilizar a versão atual.",
+          "O instalador do Windows não tem assinatura do editor, pelo que o sistema pode apresentar um aviso de segurança. A primeira instalação também pode precisar de Internet para instalar os componentes necessários.",
+          "A saída pela área de notificação e os lembretes de alterações por guardar em algumas páginas ainda precisam de melhorias. Lembre-se de guardar após alterar as definições."
+        ]
+      }
+    ]
+  },
+  "pt-BR": {
+    "summary": "Esta atualização facilita a configuração das teclas e corrige um problema de verificação de versão nas atualizações beta.",
+    "sections": [
+      {
+        "title": "O que muda para você",
+        "items": [
+          "Configure e salve cada tecla separadamente, com uma mensagem que confirma o resultado. Você pode restaurar os padrões de uma tecla ou de todas.",
+          "Algumas páginas de teclas e configurações agora lembram você de salvar antes de sair, evitando perder alterações.",
+          "As ferramentas de teste do teclado e do microfone ficam ocultas por padrão. Ative-as quando precisar em Configurações → Atualizações e comentários."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "Se você usa a v1.1.0-rc.3, baixe e instale esta atualização manualmente; não é possível instalá-la pelo aplicativo. Feche completamente o Chamii e faça uma cópia das configurações antes.",
+          "Esta versão oferece apenas um instalador para Windows. No macOS, continue usando sua versão atual.",
+          "O instalador do Windows não tem assinatura do fornecedor, então o sistema pode mostrar um aviso de segurança. A primeira instalação também pode precisar de Internet para instalar os componentes necessários.",
+          "A saída pela bandeja e os lembretes de alterações não salvas de algumas páginas ainda precisam de melhorias. Lembre-se de salvar depois de alterar as configurações."
+        ]
+      }
+    ]
+  },
+  "it": {
+    "summary": "Questo aggiornamento semplifica le impostazioni dei tasti e corregge un problema nel controllo della versione degli aggiornamenti beta.",
+    "sections": [
+      {
+        "title": "Cosa cambia per te",
+        "items": [
+          "Configura e salva ogni tasto separatamente, con un messaggio che conferma il risultato. Puoi ripristinare le impostazioni predefinite di un tasto o di tutti i tasti.",
+          "Alcune pagine dei tasti e delle impostazioni ora ricordano di salvare prima di uscire, per evitare di perdere le modifiche.",
+          "Gli strumenti di test di tastiera e microfono sono nascosti per impostazione predefinita. Attivali quando servono in Impostazioni → Aggiornamenti e feedback."
+        ]
+      },
+      {
+        "title": "Prima di installare",
+        "items": [
+          "Se usi v1.1.0-rc.3, scarica e installa questo aggiornamento manualmente: non è possibile installarlo dall’app. Chiudi completamente Chamii ed esegui prima una copia delle impostazioni.",
+          "Questa versione offre solo un programma di installazione per Windows. Su macOS, continua a usare la versione attuale.",
+          "Il programma di installazione Windows non ha una firma dell’autore, quindi il sistema potrebbe mostrare un avviso di sicurezza. La prima installazione potrebbe richiedere Internet per aggiungere i componenti necessari.",
+          "L’uscita dall’area di notifica e gli avvisi di modifiche non salvate di alcune pagine devono ancora essere migliorati. Ricorda di salvare dopo aver cambiato le impostazioni."
+        ]
+      }
+    ]
+  },
+  "nl": {
+    "summary": "Deze update maakt toetsinstellingen eenvoudiger en verhelpt een probleem met de versiecontrole bij bèta-updates.",
+    "sections": [
+      {
+        "title": "Wat er voor u verandert",
+        "items": [
+          "Stel toetsen afzonderlijk in en sla ze apart op, met een melding van het resultaat. Herstel de standaardinstellingen van één toets of van alle toetsen.",
+          "Sommige toets- en instellingenpagina’s herinneren u nu vóór vertrek aan opslaan, zodat wijzigingen niet onbedoeld verloren gaan.",
+          "Testhulpmiddelen voor toetsenbord en microfoon zijn standaard verborgen. Schakel ze zo nodig in via Instellingen → Updates en feedback."
+        ]
+      },
+      {
+        "title": "Voordat u installeert",
+        "items": [
+          "Gebruikt u v1.1.0-rc.3? Download en installeer deze update dan handmatig; bijwerken vanuit de app kan deze versie niet installeren. Sluit Chamii volledig af en maak eerst een back-up van uw instellingen.",
+          "Deze uitgave biedt alleen een Windows-installatiebestand. Blijf op macOS uw huidige versie gebruiken.",
+          "Het Windows-installatiebestand heeft geen uitgevershandtekening, waardoor Windows een beveiligingswaarschuwing kan tonen. De eerste installatie heeft mogelijk ook internet nodig voor vereiste onderdelen.",
+          "Afsluiten via het systeemvak en opslagherinneringen op enkele bewerkingspagina’s moeten nog worden verbeterd. Vergeet na wijzigingen niet op te slaan."
+        ]
+      }
+    ]
+  },
+  "pl": {
+    "summary": "Ta aktualizacja ułatwia ustawianie klawiszy i naprawia problem ze sprawdzaniem wersji podczas aktualizacji beta.",
+    "sections": [
+      {
+        "title": "Co się zmienia",
+        "items": [
+          "Możesz konfigurować i zapisywać każdy klawisz osobno, z komunikatem o wyniku. Przywróć ustawienia domyślne jednego klawisza lub wszystkich.",
+          "Niektóre strony klawiszy i ustawień przypominają teraz o zapisaniu przed wyjściem, pomagając uniknąć utraty zmian.",
+          "Narzędzia testowania klawiatury i mikrofonu są domyślnie ukryte. W razie potrzeby włącz je w Ustawienia → Aktualizacje i opinie."
+        ]
+      },
+      {
+        "title": "Przed instalacją",
+        "items": [
+          "Jeśli używasz v1.1.0-rc.3, pobierz i zainstaluj tę aktualizację ręcznie; nie można jej zainstalować z poziomu aplikacji. Najpierw całkowicie zamknij Chamii i wykonaj kopię ustawień.",
+          "Ten pakiet udostępnia tylko instalator Windows. Użytkownicy macOS powinni pozostać przy obecnej wersji.",
+          "Instalator Windows nie ma podpisu wydawcy, dlatego system może wyświetlić ostrzeżenie bezpieczeństwa. Pierwsza instalacja może też wymagać internetu do pobrania potrzebnych składników.",
+          "Zamykanie z zasobnika i przypomnienia o niezapisanych zmianach na niektórych stronach wymagają jeszcze dopracowania. Pamiętaj o zapisaniu zmienionych ustawień."
+        ]
+      }
+    ]
+  },
+  "cs": {
+    "summary": "Tato aktualizace usnadňuje nastavení kláves a opravuje problém s kontrolou verze při beta aktualizacích.",
+    "sections": [
+      {
+        "title": "Co se pro vás mění",
+        "items": [
+          "Klávesy lze nastavovat a ukládat jednotlivě, s oznámením výsledku. Můžete obnovit výchozí nastavení jedné nebo všech kláves.",
+          "Některé stránky kláves a nastavení nyní před odchodem připomenou uložení, aby se změny neztratily.",
+          "Nástroje pro test klávesnice a mikrofonu jsou ve výchozím stavu skryté. Podle potřeby je zapněte v Nastavení → Aktualizace a zpětná vazba."
+        ]
+      },
+      {
+        "title": "Před instalací",
+        "items": [
+          "Používáte-li v1.1.0-rc.3, stáhněte a nainstalujte tuto aktualizaci ručně; nelze ji nainstalovat přímo z aplikace. Nejdříve Chamii úplně ukončete a zálohujte nastavení.",
+          "Toto vydání nabízí pouze instalační balíček pro Windows. Na macOS nadále používejte stávající verzi.",
+          "Instalační balíček pro Windows nemá podpis vydavatele, takže systém může zobrazit bezpečnostní upozornění. První instalace může také vyžadovat internet pro doplnění potřebných součástí.",
+          "Ukončení z oznamovací oblasti a připomínky neuložených změn na některých stránkách je třeba ještě dopracovat. Po změně nastavení jej nezapomeňte uložit."
+        ]
+      }
+    ]
+  },
+  "sv": {
+    "summary": "Den här uppdateringen gör tangentinställningarna enklare och rättar ett fel i versionskontrollen för betauppdateringar.",
+    "sections": [
+      {
+        "title": "Det här ändras för dig",
+        "items": [
+          "Ställ in och spara tangenter var för sig, med ett meddelande om resultatet. Återställ standardinställningarna för en tangent eller alla tangenter.",
+          "Vissa tangent- och inställningssidor påminner nu om att spara innan du lämnar sidan, så att ändringar inte går förlorade.",
+          "Testverktygen för tangentbord och mikrofon är dolda som standard. Aktivera dem vid behov under Inställningar → Uppdateringar och återkoppling."
+        ]
+      },
+      {
+        "title": "Innan du installerar",
+        "items": [
+          "Om du använder v1.1.0-rc.3 måste du hämta och installera den här uppdateringen manuellt; den kan inte installeras från appen. Avsluta Chamii helt och säkerhetskopiera dina inställningar först.",
+          "Den här utgåvan har bara en installationsfil för Windows. Fortsätt använda din nuvarande version på macOS.",
+          "Windows-installationsfilen saknar utgivarsignatur, så systemet kan visa en säkerhetsvarning. Den första installationen kan också behöva internet för nödvändiga komponenter.",
+          "Avslutning via meddelandefältet och påminnelser om osparade ändringar på vissa sidor behöver fortfarande förbättras. Kom ihåg att spara efter ändringar."
+        ]
+      }
+    ]
+  },
+  "da": {
+    "summary": "Denne opdatering gør tasteindstillingerne nemmere og retter et problem med versionskontrol ved betaopdateringer.",
+    "sections": [
+      {
+        "title": "Det ændrer sig for dig",
+        "items": [
+          "Indstil og gem hver tast separat, med en besked om resultatet. Gendan standardindstillingerne for én tast eller alle taster.",
+          "Nogle taste- og indstillingssider minder dig nu om at gemme, før du forlader dem, så ændringer ikke går tabt.",
+          "Testværktøjer til tastatur og mikrofon er skjult som standard. Aktivér dem efter behov under Indstillinger → Opdateringer og feedback."
+        ]
+      },
+      {
+        "title": "Før du installerer",
+        "items": [
+          "Hvis du bruger v1.1.0-rc.3, skal du hente og installere denne opdatering manuelt; den kan ikke installeres fra appen. Afslut Chamii helt, og sikkerhedskopiér dine indstillinger først.",
+          "Denne udgivelse indeholder kun en Windows-installationsfil. På macOS skal du fortsætte med din nuværende version.",
+          "Windows-installationsfilen har ingen udgiversignatur, så systemet kan vise en sikkerhedsadvarsel. Første installation kan også kræve internet til nødvendige komponenter.",
+          "Afslutning via meddelelsesområdet og påmindelser om ikke-gemte ændringer på nogle sider skal stadig forbedres. Husk at gemme efter ændringer."
+        ]
+      }
+    ]
+  },
+  "nb": {
+    "summary": "Denne oppdateringen gjør tasteinnstillingene enklere og retter et problem med versjonskontroll ved betaoppdateringer.",
+    "sections": [
+      {
+        "title": "Dette endres for deg",
+        "items": [
+          "Still inn og lagre hver tast separat, med en melding om resultatet. Gjenopprett standardinnstillingene for én tast eller alle tastene.",
+          "Noen taste- og innstillingssider minner deg nå om å lagre før du forlater dem, slik at endringer ikke går tapt.",
+          "Testverktøyene for tastatur og mikrofon er skjult som standard. Aktiver dem ved behov under Innstillinger → Oppdateringer og tilbakemelding."
+        ]
+      },
+      {
+        "title": "Før du installerer",
+        "items": [
+          "Hvis du bruker v1.1.0-rc.3, må du laste ned og installere denne oppdateringen manuelt; den kan ikke installeres fra appen. Avslutt Chamii helt og sikkerhetskopier innstillingene dine først.",
+          "Denne utgivelsen har bare en installasjonsfil for Windows. På macOS bør du fortsette med den nåværende versjonen.",
+          "Windows-installasjonsfilen mangler utgiversignatur, så systemet kan vise en sikkerhetsadvarsel. Første installasjon kan også trenge internett for nødvendige komponenter.",
+          "Avslutning fra systemstatusfeltet og varsler om ulagrede endringer på noen sider må fortsatt forbedres. Husk å lagre etter endringer."
+        ]
+      }
+    ]
+  },
+  "fi": {
+    "summary": "Tämä päivitys helpottaa näppäinasetuksia ja korjaa beetapäivitysten versiontarkistukseen liittyvän ongelman.",
+    "sections": [
+      {
+        "title": "Mikä muuttuu käytössä",
+        "items": [
+          "Määritä ja tallenna näppäimet yksitellen. Saat ilmoituksen tuloksesta. Voit palauttaa yhden tai kaikkien näppäinten oletusasetukset.",
+          "Osa näppäin- ja asetussivuista muistuttaa nyt tallentamisesta ennen poistumista, jotta muutokset eivät katoa.",
+          "Näppäimistön ja mikrofonin testityökalut on oletuksena piilotettu. Ota ne tarvittaessa käyttöön kohdassa Asetukset → Päivitykset ja palaute."
+        ]
+      },
+      {
+        "title": "Ennen asentamista",
+        "items": [
+          "Jos käytät versiota v1.1.0-rc.3, lataa ja asenna tämä päivitys käsin. Sitä ei voi asentaa sovelluksen sisältä. Sulje Chamii kokonaan ja varmuuskopioi asetuksesi ensin.",
+          "Tämä julkaisu sisältää vain Windows-asennuspaketin. Jatka macOS:ssä nykyisen version käyttöä.",
+          "Windows-asennuspaketissa ei ole julkaisijan allekirjoitusta, joten järjestelmä voi näyttää suojausvaroituksen. Ensiasennus voi myös tarvita internetyhteyttä tarvittavien osien asentamiseen.",
+          "Ilmaisinalueelta lopettaminen ja joidenkin muokkaussivujen tallennusmuistutukset kaipaavat vielä parannuksia. Muista tallentaa muuttamasi asetukset."
+        ]
+      }
+    ]
+  },
+  "el": {
+    "summary": "Αυτή η ενημέρωση διευκολύνει τις ρυθμίσεις πλήκτρων και διορθώνει ένα πρόβλημα ελέγχου έκδοσης στις δοκιμαστικές ενημερώσεις.",
+    "sections": [
+      {
+        "title": "Τι αλλάζει για εσάς",
+        "items": [
+          "Ρυθμίστε και αποθηκεύστε κάθε πλήκτρο ξεχωριστά, με μήνυμα για το αποτέλεσμα. Επαναφέρετε τις προεπιλογές ενός ή όλων των πλήκτρων.",
+          "Ορισμένες σελίδες πλήκτρων και ρυθμίσεων υπενθυμίζουν πλέον την αποθήκευση πριν φύγετε, ώστε να μη χάνονται αλλαγές.",
+          "Τα εργαλεία δοκιμής πληκτρολογίου και μικροφώνου είναι κρυφά από προεπιλογή. Ενεργοποιήστε τα όταν χρειάζονται από Ρυθμίσεις → Ενημερώσεις και σχόλια."
+        ]
+      },
+      {
+        "title": "Πριν από την εγκατάσταση",
+        "items": [
+          "Αν χρησιμοποιείτε την v1.1.0-rc.3, κατεβάστε και εγκαταστήστε αυτήν την ενημέρωση χειροκίνητα· δεν εγκαθίσταται μέσα από την εφαρμογή. Κλείστε πλήρως το Chamii και κρατήστε πρώτα αντίγραφο των ρυθμίσεων.",
+          "Αυτή η έκδοση παρέχει πρόγραμμα εγκατάστασης μόνο για Windows. Στο macOS συνεχίστε να χρησιμοποιείτε την υπάρχουσα έκδοση.",
+          "Το πρόγραμμα εγκατάστασης Windows δεν έχει υπογραφή εκδότη, επομένως το σύστημα μπορεί να εμφανίσει προειδοποίηση ασφαλείας. Η πρώτη εγκατάσταση ενδέχεται να χρειάζεται σύνδεση στο διαδίκτυο για απαραίτητα στοιχεία.",
+          "Ο τερματισμός από την περιοχή ειδοποιήσεων και οι υπενθυμίσεις μη αποθηκευμένων αλλαγών σε ορισμένες σελίδες χρειάζονται ακόμη βελτίωση. Θυμηθείτε να αποθηκεύετε τις αλλαγές."
+        ]
+      }
+    ]
+  },
+  "ro": {
+    "summary": "Această actualizare simplifică setarea tastelor și rezolvă o problemă de verificare a versiunii la actualizările beta.",
+    "sections": [
+      {
+        "title": "Ce se schimbă pentru tine",
+        "items": [
+          "Configurează și salvează fiecare tastă separat, cu un mesaj care confirmă rezultatul. Poți restabili setările implicite pentru o tastă sau pentru toate.",
+          "Unele pagini de taste și setări îți amintesc acum să salvezi înainte de a pleca, pentru a evita pierderea modificărilor.",
+          "Instrumentele de testare a tastaturii și microfonului sunt ascunse implicit. Activează-le la nevoie din Setări → Actualizări și feedback."
+        ]
+      },
+      {
+        "title": "Înainte de instalare",
+        "items": [
+          "Dacă folosești v1.1.0-rc.3, descarcă și instalează această actualizare manual; nu poate fi instalată din aplicație. Închide complet Chamii și fă mai întâi o copie a setărilor.",
+          "Această versiune oferă doar un program de instalare pentru Windows. Pe macOS, păstrează versiunea actuală.",
+          "Programul de instalare Windows nu are semnătura editorului, deci sistemul poate afișa un avertisment de securitate. Prima instalare poate avea nevoie și de internet pentru componentele necesare.",
+          "Ieșirea din zona de notificare și mementourile privind modificările nesalvate de pe unele pagini necesită încă îmbunătățiri. Nu uita să salvezi după modificarea setărilor."
+        ]
+      }
+    ]
+  },
+  "hu": {
+    "summary": "Ez a frissítés egyszerűsíti a billentyűk beállítását, és kijavítja a bétafrissítések verzióellenőrzési hibáját.",
+    "sections": [
+      {
+        "title": "Mi változik a használat során",
+        "items": [
+          "A billentyűk egyenként állíthatók be és menthetők, az eredményről üzenetet kap. Egyetlen billentyű vagy az összes billentyű alapbeállításait is visszaállíthatja.",
+          "Néhány billentyű- és beállítási oldal elhagyása előtt most emlékeztet a mentésre, hogy a módosítások ne vesszenek el.",
+          "A billentyűzet- és mikrofontesztek alapértelmezés szerint rejtve vannak. Szükség esetén a Beállítások → Frissítések és visszajelzés alatt kapcsolhatók be."
+        ]
+      },
+      {
+        "title": "Telepítés előtt",
+        "items": [
+          "Ha a v1.1.0-rc.3 verziót használja, ezt a frissítést kézzel kell letöltenie és telepítenie; az alkalmazásból nem telepíthető. Előbb teljesen lépjen ki a Chamii alkalmazásból, és készítsen biztonsági másolatot a beállításokról.",
+          "Ez a kiadás csak Windows-telepítőt tartalmaz. macOS rendszeren használja tovább a jelenlegi verziót.",
+          "A Windows-telepítőnek nincs kiadói aláírása, ezért a rendszer biztonsági figyelmeztetést jeleníthet meg. Az első telepítéshez internetkapcsolat is szükséges lehet a hiányzó összetevők telepítéséhez.",
+          "A tálcáról történő kilépés és egyes szerkesztőoldalak mentési emlékeztetői még fejlesztésre szorulnak. A beállítások módosítása után ne felejtsen el menteni."
+        ]
+      }
+    ]
+  },
+  "uk": {
+    "summary": "Це оновлення спрощує налаштування клавіш і виправляє проблему перевірки версії під час тестових оновлень.",
+    "sections": [
+      {
+        "title": "Що змінюється для вас",
+        "items": [
+          "Налаштовуйте та зберігайте кожну клавішу окремо, з повідомленням про результат. Можна відновити стандартні налаштування однієї або всіх клавіш.",
+          "Деякі сторінки клавіш і налаштувань тепер нагадують зберегти зміни перед виходом, щоб їх не втратити.",
+          "Інструменти перевірки клавіатури й мікрофона типово приховано. За потреби ввімкніть їх у Налаштування → Оновлення та відгуки."
+        ]
+      },
+      {
+        "title": "Перед установленням",
+        "items": [
+          "Якщо ви користуєтеся v1.1.0-rc.3, завантажте й установіть це оновлення вручну: воно не встановлюється з програми. Спершу повністю закрийте Chamii та зробіть копію налаштувань.",
+          "Цей випуск містить інсталятор лише для Windows. На macOS продовжуйте користуватися поточною версією.",
+          "Інсталятор Windows не має підпису видавця, тому система може показати попередження безпеки. Перше встановлення також може потребувати інтернету для додавання необхідних компонентів.",
+          "Вихід із системного трея та нагадування про незбережені зміни на деяких сторінках ще потребують доопрацювання. Не забувайте зберігати змінені налаштування."
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "summary": "Это обновление упрощает настройку клавиш и исправляет проблему проверки версии при установке тестовых обновлений.",
+    "sections": [
+      {
+        "title": "Что изменится для вас",
+        "items": [
+          "Настраивайте и сохраняйте каждую клавишу отдельно, с сообщением о результате. Можно восстановить стандартные настройки одной клавиши или всех сразу.",
+          "Некоторые страницы клавиш и настроек теперь напоминают о сохранении перед выходом, чтобы изменения не терялись.",
+          "Инструменты проверки клавиатуры и микрофона по умолчанию скрыты. При необходимости включите их в Настройки → Обновления и обратная связь."
+        ]
+      },
+      {
+        "title": "Перед установкой",
+        "items": [
+          "Если вы используете v1.1.0-rc.3, скачайте и установите это обновление вручную: из приложения оно не устанавливается. Сначала полностью закройте Chamii и сделайте копию настроек.",
+          "В этом выпуске есть установщик только для Windows. На macOS продолжайте пользоваться текущей версией.",
+          "Установщик Windows не имеет подписи издателя, поэтому система может показать предупреждение безопасности. Первая установка также может потребовать интернет для добавления необходимых компонентов.",
+          "Выход из системного трея и напоминания о несохранённых изменениях на некоторых страницах ещё требуют доработки. Не забывайте сохранять изменённые настройки."
+        ]
+      }
+    ]
+  },
+  "tr": {
+    "summary": "Bu güncelleme tuş ayarlarını kolaylaştırır ve beta güncellemelerindeki sürüm denetimi sorununu giderir.",
+    "sections": [
+      {
+        "title": "Sizin için neler değişiyor",
+        "items": [
+          "Tuşları tek tek ayarlayıp kaydedebilir, sonucu bir mesajla görebilirsiniz. Bir tuşun veya tüm tuşların varsayılan ayarlarını geri yükleyebilirsiniz.",
+          "Bazı tuş ve ayar sayfaları artık ayrılmadan önce kaydetmenizi hatırlatarak değişikliklerin kaybolmasını önler.",
+          "Klavye ve mikrofon test araçları varsayılan olarak gizlidir. Gerektiğinde Ayarlar → Güncellemeler ve geri bildirim bölümünden açabilirsiniz."
+        ]
+      },
+      {
+        "title": "Yüklemeden önce",
+        "items": [
+          "v1.1.0-rc.3 kullanıyorsanız bu güncellemeyi elle indirip yükleyin; uygulama içinden yüklenemez. Önce Chamii’den tamamen çıkın ve ayarlarınızı yedekleyin.",
+          "Bu sürüm yalnızca Windows yükleyicisi sunar. macOS kullanıcıları mevcut sürümlerini kullanmaya devam etmelidir.",
+          "Windows yükleyicisinde yayıncı imzası bulunmadığı için sistem bir güvenlik uyarısı gösterebilir. İlk yükleme, gerekli bileşenler için internet bağlantısı da gerektirebilir.",
+          "Sistem tepsisinden çıkış ve bazı düzenleme sayfalarındaki kaydedilmemiş değişiklik hatırlatmaları hâlâ iyileştirme gerektiriyor. Ayarları değiştirdikten sonra kaydetmeyi unutmayın."
+        ]
+      }
+    ]
+  }
+}
