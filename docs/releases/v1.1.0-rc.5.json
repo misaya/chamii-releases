@@ -1,6 +1,6 @@
 {
   "zh-CN": {
-    "summary": "这次更新同时提供 Windows 和 macOS 安装包，并改善旋钮切换应用、Typeless 录音和 macOS 的 Fn 设置。",
+    "summary": "这次更新同时提供 Windows 和 macOS 安装包。语音输入改为使用当前登录账号，并改善旋钮切换应用、Typeless 录音和 macOS 的 Fn 设置。",
     "sections": [
       {
         "title": "用起来有哪些变化",
@@ -8,7 +8,8 @@
           "修复了动作列表有时缺少内置选项的问题。",
           "首次转动旋钮打开应用切换器时，选中的应用更符合预期；继续转动时，选择也能跟着变化。",
           "在增强模式下，将旋钮映射为右 Alt 来开始或停止 Typeless 录音时，松键处理更可靠。不能保证兼容所有软件。",
-          "在 macOS 上，快捷键可以设置 Fn，以及 Fn 与其他按键的组合。"
+          "在 macOS 上，快捷键可以设置 Fn，以及 Fn 与其他按键的组合。",
+          "语音输入改为使用当前 Chamii 登录账号，并接入开发用语音转写。使用前需要先登录，账号还需获得服务端授权。单次录音最多 10 分钟。"
         ]
       },
       {
@@ -18,13 +19,14 @@
           "如果你在 macOS 上使用 v1.1.0-rc.3，请手动下载并安装本版。该版本无法通过应用内更新安装这一版。",
           "Windows 安装程序不会自动安装、修复或卸载 FakerInput 驱动。如有需要，可在支持的系统上打开快捷键编辑器安装驱动，并按 Windows 提示授权。",
           "Windows 安装时可能会提示无法验证发布者；首次安装也可能需要联网补齐运行组件。macOS 安装包没有经过 Apple 公证，系统可能阻止打开。",
-          "这次没有完成实体旋钮、驱动安装和实体 Mac 上的 Fn 按键验收。不能保证所有软件都能识别模拟按键。"
+          "这次没有完成实体旋钮、驱动安装和实体 Mac 上的 Fn 按键验收。不能保证所有软件都能识别模拟按键。",
+          "语音功能目前用于开发联调。请勿上传真实用户资料或敏感录音。这次没有完成真实语音转写验收。升级后如提示登录失效，请重新登录。"
         ]
       }
     ]
   },
   "en": {
-    "summary": "This update provides Windows and macOS installers, and improves dial app switching, Typeless recording, and Fn shortcuts on macOS.",
+    "summary": "This update provides Windows and macOS installers. Voice input now uses your current sign-in, and dial app switching, Typeless recording, and Fn shortcuts on macOS are improved.",
     "sections": [
       {
         "title": "What changes for you",
@@ -32,7 +34,8 @@
           "Built-in options no longer go missing from the action list.",
           "Turning the dial to open the app switcher now selects the intended app. Further turns move the selection more reliably.",
           "In enhanced mode, mapping the dial to right Alt to start or stop recording in Typeless now handles key release more reliably. Compatibility with every app is not guaranteed.",
-          "On macOS, shortcuts can include Fn, including combinations of Fn with other keys."
+          "On macOS, shortcuts can include Fn, including combinations of Fn with other keys.",
+          "Voice input now uses your current Chamii sign-in and a development speech service. Sign in first; the account also needs server authorization. Each recording can last up to 10 minutes."
         ]
       },
       {
@@ -42,13 +45,14 @@
           "If you use v1.1.0-rc.3 on macOS, download and install this version manually. That version cannot install this update from inside the app.",
           "The Windows installer does not automatically install, repair or remove the FakerInput driver. On supported systems, you can install it from the shortcut editor if needed and approve the Windows permission prompt.",
           "Windows may warn that the publisher cannot be verified, and the first installation may need internet access for required components. The macOS package is not notarized by Apple, so the system may block it from opening.",
-          "This release was not fully checked with a physical dial, driver installation, or Fn keys on a real Mac. Simulated keys may not work in every app."
+          "This release was not fully checked with a physical dial, driver installation, or Fn keys on a real Mac. Simulated keys may not work in every app.",
+          "Voice features are currently for development testing. Do not upload real user data or sensitive recordings. Real speech transcription was not fully checked in this release. If sign-in expires after upgrading, sign in again."
         ]
       }
     ]
   },
   "de": {
-    "summary": "Dieses Update stellt Installationspakete für Windows und macOS bereit und verbessert den App-Wechsel mit dem Drehregler, Typeless-Aufnahmen und Fn-Kurzbefehle unter macOS.",
+    "summary": "Dieses Update stellt Installationspakete für Windows und macOS bereit. Die Spracheingabe verwendet jetzt Ihre aktuelle Anmeldung; außerdem wurden App-Wechsel mit dem Drehregler, Typeless-Aufnahmen und Fn-Kurzbefehle unter macOS verbessert.",
     "sections": [
       {
         "title": "Was sich für Sie ändert",
@@ -56,7 +60,8 @@
           "In der Aktionsliste fehlen nun keine integrierten Optionen mehr.",
           "Beim ersten Drehen öffnet sich der App-Umschalter mit der richtigen Auswahl. Weitere Drehungen ändern die Auswahl zuverlässiger.",
           "Wenn Sie im erweiterten Modus dem Drehregler die rechte Alt-Taste zum Starten und Stoppen von Typeless-Aufnahmen zuweisen, wird das Loslassen zuverlässiger erkannt. Die Kompatibilität mit allen Apps ist nicht garantiert.",
-          "Unter macOS können Kurzbefehle Fn enthalten, auch in Kombination mit anderen Tasten."
+          "Unter macOS können Kurzbefehle Fn enthalten, auch in Kombination mit anderen Tasten.",
+          "Die Spracheingabe verwendet jetzt Ihre aktuelle Chamii-Anmeldung und einen Entwicklungsdienst für Spracherkennung. Melden Sie sich zuerst an; das Konto benötigt außerdem eine serverseitige Freigabe. Eine Aufnahme darf höchstens 10 Minuten dauern."
         ]
       },
       {
@@ -66,13 +71,14 @@
           "Wenn Sie unter macOS v1.1.0-rc.3 verwenden, laden Sie diese Version herunter und installieren Sie sie manuell. Diese ältere Version kann das Update nicht aus der App heraus installieren.",
           "Das Windows-Installationsprogramm installiert, repariert oder entfernt den FakerInput-Treiber nicht automatisch. Auf unterstützten Systemen können Sie ihn bei Bedarf im Tastenkürzel-Editor installieren und die Windows-Berechtigungsanfrage bestätigen.",
           "Windows kann melden, dass der Herausgeber nicht überprüft werden kann. Bei der Erstinstallation ist möglicherweise Internetzugang für benötigte Komponenten erforderlich. Das macOS-Paket ist nicht von Apple notarisiert, daher kann das System das Öffnen blockieren.",
-          "Dieses Update wurde nicht vollständig mit einem echten Drehregler, einer Treiberinstallation oder Fn-Tasten auf einem echten Mac geprüft. Simulierte Tasten funktionieren möglicherweise nicht in jeder App."
+          "Dieses Update wurde nicht vollständig mit einem echten Drehregler, einer Treiberinstallation oder Fn-Tasten auf einem echten Mac geprüft. Simulierte Tasten funktionieren möglicherweise nicht in jeder App.",
+          "Die Sprachfunktionen dienen derzeit Entwicklungstests. Laden Sie keine echten Nutzerdaten oder vertraulichen Aufnahmen hoch. Die echte Spracherkennung wurde in dieser Version nicht vollständig geprüft. Wenn die Anmeldung nach dem Upgrade abläuft, melden Sie sich erneut an."
         ]
       }
     ]
   },
   "fr": {
-    "summary": "Cette mise à jour fournit des installateurs Windows et macOS, et améliore le changement d’application avec la molette, l’enregistrement Typeless et les raccourcis Fn sur macOS.",
+    "summary": "Cette mise à jour fournit des installateurs Windows et macOS. La saisie vocale utilise désormais votre connexion actuelle, et le changement d’application avec la molette, l’enregistrement Typeless et les raccourcis Fn sur macOS sont améliorés.",
     "sections": [
       {
         "title": "Ce qui change pour vous",
@@ -80,7 +86,8 @@
           "Certaines options intégrées manquaient parfois dans la liste des actions. Elles s’affichent désormais correctement.",
           "Le premier cran de la molette ouvre le sélecteur d’applications sur la bonne application. Les crans suivants font défiler la sélection plus régulièrement.",
           "En mode amélioré, si vous associez la molette à la touche Alt droite pour démarrer ou arrêter l’enregistrement dans Typeless, le relâchement est mieux pris en compte. La compatibilité avec toutes les applications n’est pas garantie.",
-          "Sur macOS, les raccourcis peuvent inclure Fn, y compris avec d’autres touches."
+          "Sur macOS, les raccourcis peuvent inclure Fn, y compris avec d’autres touches.",
+          "La saisie vocale utilise désormais votre connexion Chamii actuelle et un service de transcription de développement. Connectez-vous d’abord ; le compte doit aussi être autorisé côté serveur. Chaque enregistrement est limité à 10 minutes."
         ]
       },
       {
@@ -90,13 +97,14 @@
           "Si vous utilisez v1.1.0-rc.3 sur macOS, téléchargez et installez cette version manuellement. Cette ancienne version ne peut pas installer la mise à jour depuis l’application.",
           "Le programme d’installation Windows n’installe, ne répare et ne désinstalle pas automatiquement le pilote FakerInput. Sur les systèmes compatibles, vous pouvez au besoin l’installer depuis l’éditeur de raccourcis et accepter la demande d’autorisation de Windows.",
           "Windows peut indiquer que l’éditeur ne peut pas être vérifié. La première installation peut aussi nécessiter Internet pour ajouter les composants requis. Le paquet macOS n’est pas notarié par Apple, le système peut donc en bloquer l’ouverture.",
-          "Cette version n’a pas été entièrement vérifiée avec une molette physique, l’installation du pilote ou les touches Fn sur un vrai Mac. Les touches simulées peuvent ne pas fonctionner dans toutes les applications."
+          "Cette version n’a pas été entièrement vérifiée avec une molette physique, l’installation du pilote ou les touches Fn sur un vrai Mac. Les touches simulées peuvent ne pas fonctionner dans toutes les applications.",
+          "Les fonctions vocales servent actuellement aux tests de développement. N’envoyez pas de vraies données utilisateur ni d’enregistrements sensibles. La transcription vocale réelle n’a pas été entièrement vérifiée dans cette version. Si la connexion expire après la mise à niveau, reconnectez-vous."
         ]
       }
     ]
   },
   "es": {
-    "summary": "Esta actualización incluye instaladores para Windows y macOS, y mejora el cambio de aplicación con la rueda, la grabación en Typeless y los atajos con Fn en macOS.",
+    "summary": "Esta actualización incluye instaladores para Windows y macOS. La entrada de voz ahora usa tu inicio de sesión actual, y se mejoran el cambio de aplicación con la rueda, la grabación en Typeless y los atajos con Fn en macOS.",
     "sections": [
       {
         "title": "Qué cambia para ti",
@@ -104,7 +112,8 @@
           "Se corrigió un problema que a veces ocultaba opciones integradas de la lista de acciones.",
           "El primer giro abre el selector de aplicaciones con la aplicación correcta seleccionada. Los giros siguientes cambian la selección de forma más fiable.",
           "En el modo mejorado, si asignas Alt derecho a la rueda para iniciar o detener la grabación en Typeless, se detecta mejor cuándo se suelta la tecla. No se garantiza la compatibilidad con todas las aplicaciones.",
-          "En macOS, los atajos pueden incluir Fn, también en combinación con otras teclas."
+          "En macOS, los atajos pueden incluir Fn, también en combinación con otras teclas.",
+          "La entrada de voz ahora usa tu inicio de sesión actual de Chamii y un servicio de transcripción de desarrollo. Inicia sesión primero; la cuenta también necesita autorización del servidor. Cada grabación puede durar como máximo 10 minutos."
         ]
       },
       {
@@ -114,13 +123,14 @@
           "Si usas v1.1.0-rc.3 en macOS, descarga e instala esta versión manualmente. Esa versión no puede instalar esta actualización desde la aplicación.",
           "El instalador de Windows no instala, repara ni elimina automáticamente el controlador FakerInput. En sistemas compatibles, puedes instalarlo desde el editor de atajos si lo necesitas y aceptar la solicitud de permisos de Windows.",
           "Windows puede avisar de que no se puede verificar el editor, y la primera instalación puede necesitar Internet para añadir componentes necesarios. El paquete de macOS no está notarizado por Apple, por lo que el sistema puede impedir que se abra.",
-          "Esta versión no se comprobó por completo con una rueda física, la instalación del controlador ni las teclas Fn en un Mac real. Las teclas simuladas pueden no funcionar en todas las aplicaciones."
+          "Esta versión no se comprobó por completo con una rueda física, la instalación del controlador ni las teclas Fn en un Mac real. Las teclas simuladas pueden no funcionar en todas las aplicaciones.",
+          "Las funciones de voz están pensadas ahora para pruebas de desarrollo. No subas datos reales de usuarios ni grabaciones sensibles. En esta versión no se comprobó por completo la transcripción de voz real. Si el inicio de sesión caduca después de actualizar, vuelve a iniciar sesión."
         ]
       }
     ]
   },
   "pt-PT": {
-    "summary": "Esta atualização inclui instaladores para Windows e macOS e melhora a mudança de aplicações com o botão rotativo, a gravação no Typeless e os atalhos com Fn no macOS.",
+    "summary": "Esta atualização inclui instaladores para Windows e macOS. A introdução por voz passa a usar o início de sessão atual, e melhoram a mudança de aplicações com o botão rotativo, a gravação no Typeless e os atalhos com Fn no macOS.",
     "sections": [
       {
         "title": "O que muda para si",
@@ -128,7 +138,8 @@
           "Foi corrigido um problema que por vezes ocultava opções integradas na lista de ações.",
           "A primeira rotação abre o seletor de aplicações com a aplicação correta selecionada. As rotações seguintes alteram a seleção de forma mais fiável.",
           "No modo avançado, se associar a tecla Alt direita ao botão rotativo para iniciar ou parar a gravação no Typeless, a libertação da tecla é detetada com maior fiabilidade. Não se garante a compatibilidade com todas as aplicações.",
-          "No macOS, os atalhos podem incluir Fn, incluindo combinações de Fn com outras teclas."
+          "No macOS, os atalhos podem incluir Fn, incluindo combinações de Fn com outras teclas.",
+          "A introdução por voz passa a usar o início de sessão atual do Chamii e um serviço de transcrição de desenvolvimento. Inicie sessão primeiro; a conta também precisa de autorização do servidor. Cada gravação pode durar no máximo 10 minutos."
         ]
       },
       {
@@ -138,13 +149,14 @@
           "Se utiliza v1.1.0-rc.3 no macOS, transfira e instale esta versão manualmente. Essa versão não consegue instalar esta atualização a partir da aplicação.",
           "O instalador do Windows não instala, repara nem remove automaticamente o controlador FakerInput. Em sistemas compatíveis, pode instalá-lo no editor de atalhos se necessário e aceitar o pedido de autorização do Windows.",
           "O Windows pode indicar que não é possível verificar o editor, e a primeira instalação pode precisar de Internet para instalar os componentes necessários. O pacote do macOS não foi notarizado pela Apple, pelo que o sistema pode impedir a abertura.",
-          "Esta versão não foi totalmente verificada com um botão rotativo físico, a instalação do controlador ou as teclas Fn num Mac real. As teclas simuladas podem não funcionar em todas as aplicações."
+          "Esta versão não foi totalmente verificada com um botão rotativo físico, a instalação do controlador ou as teclas Fn num Mac real. As teclas simuladas podem não funcionar em todas as aplicações.",
+          "As funções de voz destinam-se atualmente a testes de desenvolvimento. Não carregue dados reais de utilizadores nem gravações sensíveis. A transcrição de voz real não foi totalmente verificada nesta versão. Se a sessão expirar após a atualização, inicie sessão novamente."
         ]
       }
     ]
   },
   "pt-BR": {
-    "summary": "Esta atualização inclui instaladores para Windows e macOS e melhora a troca de aplicativos com o botão giratório, a gravação no Typeless e os atalhos com Fn no macOS.",
+    "summary": "Esta atualização inclui instaladores para Windows e macOS. A entrada de voz agora usa o login atual, e melhoram a troca de aplicativos com o botão giratório, a gravação no Typeless e os atalhos com Fn no macOS.",
     "sections": [
       {
         "title": "O que muda para você",
@@ -152,7 +164,8 @@
           "Corrigimos um problema que às vezes ocultava opções integradas na lista de ações.",
           "O primeiro giro abre o seletor de aplicativos com o aplicativo correto selecionado. Os giros seguintes mudam a seleção com mais consistência.",
           "No modo aprimorado, se você atribuir a tecla Alt direita ao botão giratório para iniciar ou parar a gravação no Typeless, a liberação da tecla será detectada com mais precisão. Não há garantia de compatibilidade com todos os aplicativos.",
-          "No macOS, os atalhos podem incluir Fn, inclusive combinações de Fn com outras teclas."
+          "No macOS, os atalhos podem incluir Fn, inclusive combinações de Fn com outras teclas.",
+          "A entrada de voz agora usa o login atual do Chamii e um serviço de transcrição de desenvolvimento. Entre primeiro; a conta também precisa de autorização do servidor. Cada gravação pode durar no máximo 10 minutos."
         ]
       },
       {
@@ -162,13 +175,14 @@
           "Se você usa v1.1.0-rc.3 no macOS, baixe e instale esta versão manualmente. Essa versão não consegue instalar esta atualização pelo próprio aplicativo.",
           "O instalador do Windows não instala, repara nem remove o driver FakerInput automaticamente. Em sistemas compatíveis, você pode instalá-lo no editor de atalhos se precisar e aprovar a solicitação de permissão do Windows.",
           "O Windows pode avisar que não foi possível verificar o fornecedor, e a primeira instalação pode precisar de Internet para instalar os componentes necessários. O pacote do macOS não foi notarizado pela Apple, então o sistema pode impedir a abertura.",
-          "Esta versão não foi totalmente verificada com um botão giratório físico, a instalação do driver ou as teclas Fn em um Mac real. As teclas simuladas podem não funcionar em todos os aplicativos."
+          "Esta versão não foi totalmente verificada com um botão giratório físico, a instalação do driver ou as teclas Fn em um Mac real. As teclas simuladas podem não funcionar em todos os aplicativos.",
+          "Os recursos de voz estão voltados agora a testes de desenvolvimento. Não envie dados reais de usuários nem gravações sensíveis. A transcrição de voz real não foi totalmente verificada nesta versão. Se o login expirar depois da atualização, entre novamente."
         ]
       }
     ]
   },
   "it": {
-    "summary": "Questo aggiornamento include i programmi di installazione per Windows e macOS e migliora il cambio di app con la manopola, la registrazione in Typeless e le scorciatoie Fn su macOS.",
+    "summary": "Questo aggiornamento include i programmi di installazione per Windows e macOS. L’input vocale ora usa l’accesso attuale, e migliorano il cambio di app con la manopola, la registrazione in Typeless e le scorciatoie Fn su macOS.",
     "sections": [
       {
         "title": "Cosa cambia per te",
@@ -176,7 +190,8 @@
           "È stato risolto un problema per cui alcune opzioni integrate non comparivano nell’elenco delle azioni.",
           "La prima rotazione apre il selettore delle app con l’app corretta selezionata. Le rotazioni successive spostano la selezione in modo più affidabile.",
           "In modalità avanzata, se assegni Alt destro alla manopola per avviare o interrompere la registrazione in Typeless, il rilascio del tasto viene gestito meglio. Non è garantita la compatibilità con tutte le app.",
-          "Su macOS, le scorciatoie possono includere Fn, anche in combinazione con altri tasti."
+          "Su macOS, le scorciatoie possono includere Fn, anche in combinazione con altri tasti.",
+          "L’input vocale ora usa l’accesso Chamii attuale e un servizio di trascrizione di sviluppo. Accedi prima; l’account deve anche essere autorizzato dal server. Ogni registrazione può durare al massimo 10 minuti."
         ]
       },
       {
@@ -186,13 +201,14 @@
           "Se usi v1.1.0-rc.3 su macOS, scarica e installa questa versione manualmente. Quella versione non può installare questo aggiornamento dall’app.",
           "Il programma di installazione di Windows non installa, ripara o rimuove automaticamente il driver FakerInput. Sui sistemi supportati, se necessario, puoi installarlo dall’editor delle scorciatoie e accettare la richiesta di autorizzazione di Windows.",
           "Windows potrebbe segnalare che non è possibile verificare l’autore, e la prima installazione potrebbe richiedere Internet per aggiungere i componenti necessari. Il pacchetto macOS non è autenticato da Apple, quindi il sistema potrebbe impedirne l’apertura.",
-          "Questa versione non è stata verificata del tutto con una manopola fisica, l’installazione del driver o i tasti Fn su un Mac reale. I tasti simulati potrebbero non funzionare in tutte le app."
+          "Questa versione non è stata verificata del tutto con una manopola fisica, l’installazione del driver o i tasti Fn su un Mac reale. I tasti simulati potrebbero non funzionare in tutte le app.",
+          "Le funzioni vocali sono al momento destinate ai test di sviluppo. Non caricare dati reali degli utenti né registrazioni sensibili. La trascrizione vocale reale non è stata verificata del tutto in questa versione. Se l’accesso scade dopo l’aggiornamento, accedi di nuovo."
         ]
       }
     ]
   },
   "nl": {
-    "summary": "Deze update bevat installatiebestanden voor Windows en macOS en verbetert het wisselen van apps met de draaiknop, opnamen in Typeless en Fn-sneltoetsen op macOS.",
+    "summary": "Deze update bevat installatiebestanden voor Windows en macOS. Spraakinvoer gebruikt nu uw huidige aanmelding, en het wisselen van apps met de draaiknop, opnamen in Typeless en Fn-sneltoetsen op macOS zijn verbeterd.",
     "sections": [
       {
         "title": "Wat er voor u verandert",
@@ -200,7 +216,8 @@
           "Ingebouwde opties ontbraken soms in de actielijst. Dat is verholpen.",
           "Bij de eerste draai opent de appkiezer met de juiste app geselecteerd. Verder draaien verplaatst de selectie nu betrouwbaarder.",
           "Als u in de uitgebreide modus de rechter Alt-toets aan de draaiknop koppelt om opnamen in Typeless te starten of te stoppen, wordt het loslaten beter verwerkt. Compatibiliteit met alle apps is niet gegarandeerd.",
-          "Op macOS kunnen sneltoetsen Fn bevatten, ook in combinatie met andere toetsen."
+          "Op macOS kunnen sneltoetsen Fn bevatten, ook in combinatie met andere toetsen.",
+          "Spraakinvoer gebruikt nu uw huidige Chamii-aanmelding en een ontwikkelingsdienst voor transcriptie. Meld u eerst aan; het account heeft ook servertoestemming nodig. Een opname mag maximaal 10 minuten duren."
         ]
       },
       {
@@ -210,13 +227,14 @@
           "Als u op macOS v1.1.0-rc.3 gebruikt, download en installeer deze versie dan handmatig. Die versie kan deze update niet vanuit de app installeren.",
           "Het Windows-installatieprogramma installeert, herstelt of verwijdert het FakerInput-stuurprogramma niet automatisch. Op ondersteunde systemen kunt u het zo nodig via de sneltoetseditor installeren en Windows toestemming geven.",
           "Windows kan melden dat de uitgever niet kan worden gecontroleerd. De eerste installatie heeft mogelijk ook internet nodig voor vereiste onderdelen. Het macOS-pakket is niet door Apple genotariseerd, waardoor het systeem het openen kan blokkeren.",
-          "Deze versie is niet volledig gecontroleerd met een echte draaiknop, installatie van het stuurprogramma of Fn-toetsen op een echte Mac. Gesimuleerde toetsen werken mogelijk niet in elke app."
+          "Deze versie is niet volledig gecontroleerd met een echte draaiknop, installatie van het stuurprogramma of Fn-toetsen op een echte Mac. Gesimuleerde toetsen werken mogelijk niet in elke app.",
+          "Spraakfuncties zijn momenteel bedoeld voor ontwikkelingstests. Upload geen echte gebruikersgegevens of gevoelige opnamen. Echte spraaktranscriptie is in deze versie niet volledig gecontroleerd. Als de aanmelding na de upgrade verloopt, meld u dan opnieuw aan."
         ]
       }
     ]
   },
   "pl": {
-    "summary": "Ta aktualizacja udostępnia instalatory dla Windows i macOS oraz poprawia przełączanie aplikacji pokrętłem, nagrywanie w Typeless i skróty z klawiszem Fn w macOS.",
+    "summary": "Ta aktualizacja udostępnia instalatory dla Windows i macOS. Wprowadzanie głosowe korzysta teraz z bieżącego logowania, a przełączanie aplikacji pokrętłem, nagrywanie w Typeless i skróty z klawiszem Fn w macOS zostały ulepszone.",
     "sections": [
       {
         "title": "Co się zmienia",
@@ -224,7 +242,8 @@
           "Naprawiono błąd, przez który na liście działań czasami brakowało wbudowanych opcji.",
           "Pierwszy obrót otwiera przełącznik aplikacji i zaznacza właściwą aplikację. Kolejne obroty pewniej przesuwają zaznaczenie.",
           "Jeśli w trybie rozszerzonym przypiszesz do pokrętła prawy Alt, aby włączać i wyłączać nagrywanie w Typeless, zwolnienie klawisza będzie obsługiwane dokładniej. Nie gwarantujemy zgodności ze wszystkimi aplikacjami.",
-          "W systemie macOS skróty mogą zawierać klawisz Fn, także w połączeniu z innymi klawiszami."
+          "W systemie macOS skróty mogą zawierać klawisz Fn, także w połączeniu z innymi klawiszami.",
+          "Wprowadzanie głosowe korzysta teraz z bieżącego logowania Chamii i deweloperskiej usługi transkrypcji. Najpierw się zaloguj; konto musi też mieć uprawnienia po stronie serwera. Jedno nagranie może trwać najwyżej 10 minut."
         ]
       },
       {
@@ -234,13 +253,14 @@
           "Jeśli w systemie macOS używasz wersji v1.1.0-rc.3, pobierz i zainstaluj tę wersję ręcznie. Tamta wersja nie może zainstalować tej aktualizacji z poziomu aplikacji.",
           "Instalator Windows nie instaluje, nie naprawia ani nie usuwa automatycznie sterownika FakerInput. W obsługiwanych systemach możesz w razie potrzeby zainstalować go w edytorze skrótów i zatwierdzić prośbę systemu Windows o uprawnienia.",
           "Windows może ostrzec, że nie można zweryfikować wydawcy. Pierwsza instalacja może też wymagać internetu do pobrania potrzebnych składników. Pakiet macOS nie ma notarialnego potwierdzenia Apple, dlatego system może zablokować jego otwarcie.",
-          "Tej wersji nie sprawdzono w pełni na fizycznym pokrętle, przy instalacji sterownika ani z klawiszami Fn na prawdziwym Macu. Symulowane klawisze mogą nie działać we wszystkich aplikacjach."
+          "Tej wersji nie sprawdzono w pełni na fizycznym pokrętle, przy instalacji sterownika ani z klawiszami Fn na prawdziwym Macu. Symulowane klawisze mogą nie działać we wszystkich aplikacjach.",
+          "Funkcje głosowe służą obecnie do testów deweloperskich. Nie przesyłaj prawdziwych danych użytkowników ani poufnych nagrań. Rzeczywista transkrypcja mowy nie została w tej wersji w pełni sprawdzona. Jeśli po aktualizacji logowanie wygaśnie, zaloguj się ponownie."
         ]
       }
     ]
   },
   "cs": {
-    "summary": "Tato aktualizace přináší instalační balíčky pro Windows a macOS a zlepšuje přepínání aplikací otočným ovladačem, nahrávání v Typeless a zkratky s klávesou Fn v macOS.",
+    "summary": "Tato aktualizace přináší instalační balíčky pro Windows a macOS. Hlasový vstup nyní používá vaše aktuální přihlášení a zlepšuje se přepínání aplikací otočným ovladačem, nahrávání v Typeless a zkratky s klávesou Fn v macOS.",
     "sections": [
       {
         "title": "Co se pro vás mění",
@@ -248,7 +268,8 @@
           "Opravili jsme chybu, kvůli které v seznamu akcí někdy chyběly vestavěné možnosti.",
           "První otočení otevře přepínač aplikací a vybere správnou aplikaci. Další otáčení nyní spolehlivěji posouvá výběr.",
           "Když v rozšířeném režimu přiřadíte otočnému ovladači pravý Alt pro spuštění a zastavení nahrávání v Typeless, uvolnění klávesy se zpracuje spolehlivěji. Kompatibilitu se všemi aplikacemi nelze zaručit.",
-          "V macOS mohou zkratky obsahovat klávesu Fn, a to i v kombinaci s jinými klávesami."
+          "V macOS mohou zkratky obsahovat klávesu Fn, a to i v kombinaci s jinými klávesami.",
+          "Hlasový vstup nyní používá vaše aktuální přihlášení k Chamii a vývojovou službu přepisu. Nejprve se přihlaste; účet musí mít také oprávnění na serveru. Jedna nahrávka může trvat nejvýše 10 minut."
         ]
       },
       {
@@ -258,13 +279,14 @@
           "Pokud v macOS používáte verzi v1.1.0-rc.3, stáhněte a nainstalujte tuto verzi ručně. Starší verze nedokáže tuto aktualizaci nainstalovat přímo z aplikace.",
           "Instalační program pro Windows automaticky neinstaluje, neopravuje ani neodebírá ovladač FakerInput. V podporovaných systémech jej můžete podle potřeby nainstalovat v editoru zkratek a potvrdit žádost systému Windows o oprávnění.",
           "Windows může upozornit, že vydavatele nelze ověřit. První instalace může také vyžadovat internet pro doplnění potřebných součástí. Balíček pro macOS není notarizován společností Apple, takže systém může jeho otevření zablokovat.",
-          "Tato verze nebyla plně ověřena na skutečném otočném ovladači, při instalaci ovladače ani s klávesami Fn na skutečném Macu. Simulované klávesy nemusí fungovat ve všech aplikacích."
+          "Tato verze nebyla plně ověřena na skutečném otočném ovladači, při instalaci ovladače ani s klávesami Fn na skutečném Macu. Simulované klávesy nemusí fungovat ve všech aplikacích.",
+          "Hlasové funkce jsou nyní určeny k vývojovému testování. Nenahrávejte skutečná uživatelská data ani citlivé nahrávky. Skutečný přepis řeči v této verzi nebyl plně ověřen. Pokud po aktualizaci přihlášení vyprší, přihlaste se znovu."
         ]
       }
     ]
   },
   "sv": {
-    "summary": "Den här uppdateringen innehåller installationsfiler för Windows och macOS och förbättrar appväxling med vredet, inspelning i Typeless och Fn-kortkommandon på macOS.",
+    "summary": "Den här uppdateringen innehåller installationsfiler för Windows och macOS. Röstinmatning använder nu din aktuella inloggning, och appväxling med vredet, inspelning i Typeless och Fn-kortkommandon på macOS har förbättrats.",
     "sections": [
       {
         "title": "Det här ändras för dig",
@@ -272,7 +294,8 @@
           "Ett fel som gjorde att inbyggda alternativ ibland saknades i åtgärdslistan har rättats.",
           "När du vrider första gången öppnas appväxlaren med rätt app markerad. Markeringen följer nu med bättre när du fortsätter att vrida.",
           "Om du i utökat läge kopplar höger Alt till vredet för att starta och stoppa inspelning i Typeless hanteras tangentens uppsläpp säkrare. Kompatibilitet med alla appar kan inte garanteras.",
-          "På macOS kan kortkommandon innehålla Fn, även tillsammans med andra tangenter."
+          "På macOS kan kortkommandon innehålla Fn, även tillsammans med andra tangenter.",
+          "Röstinmatning använder nu din aktuella Chamii-inloggning och en utvecklingstjänst för transkribering. Logga in först; kontot behöver också behörighet på servern. En inspelning får vara högst 10 minuter."
         ]
       },
       {
@@ -282,13 +305,14 @@
           "Om du använder v1.1.0-rc.3 på macOS ska du hämta och installera den här versionen manuellt. Den versionen kan inte installera uppdateringen inifrån appen.",
           "Windows-installationsprogrammet installerar, reparerar eller tar inte bort drivrutinen för FakerInput automatiskt. På system som stöds kan du vid behov installera den i kortkommandoredigeraren och godkänna behörighetsbegäran från Windows.",
           "Windows kan varna för att utgivaren inte kan verifieras. Den första installationen kan också behöva internet för nödvändiga komponenter. macOS-paketet är inte notariserat av Apple, så systemet kan blockera att det öppnas.",
-          "Den här versionen har inte kontrollerats fullt ut med ett fysiskt vred, installation av drivrutinen eller Fn-tangenter på en riktig Mac. Simulerade tangenter fungerar kanske inte i alla appar."
+          "Den här versionen har inte kontrollerats fullt ut med ett fysiskt vred, installation av drivrutinen eller Fn-tangenter på en riktig Mac. Simulerade tangenter fungerar kanske inte i alla appar.",
+          "Röstfunktionerna är för närvarande avsedda för utvecklingstester. Ladda inte upp riktiga användaruppgifter eller känsliga inspelningar. Riktig rösttranskribering har inte kontrollerats fullt ut i den här versionen. Om inloggningen går ut efter uppgraderingen ska du logga in igen."
         ]
       }
     ]
   },
   "da": {
-    "summary": "Denne opdatering indeholder installationsfiler til Windows og macOS og forbedrer appskift med drejeknappen, optagelse i Typeless og Fn-genveje på macOS.",
+    "summary": "Denne opdatering indeholder installationsfiler til Windows og macOS. Stemmeinput bruger nu dit aktuelle login, og appskift med drejeknappen, optagelse i Typeless og Fn-genveje på macOS er forbedret.",
     "sections": [
       {
         "title": "Det ændrer sig for dig",
@@ -296,7 +320,8 @@
           "Vi har rettet en fejl, der betød, at indbyggede valg nogle gange manglede på handlingslisten.",
           "Første drej åbner appskifteren med den rigtige app markeret. Markeringen følger bedre med, når du drejer videre.",
           "Hvis du i udvidet tilstand knytter højre Alt til drejeknappen for at starte og stoppe optagelse i Typeless, registreres det mere pålideligt, når tasten slippes. Vi kan ikke garantere kompatibilitet med alle apps.",
-          "På macOS kan genveje indeholde Fn, også sammen med andre taster."
+          "På macOS kan genveje indeholde Fn, også sammen med andre taster.",
+          "Stemmeinput bruger nu dit aktuelle Chamii-login og en udviklingstjeneste til transskription. Log ind først; kontoen skal også have tilladelse på serveren. En optagelse må højst vare 10 minutter."
         ]
       },
       {
@@ -306,13 +331,14 @@
           "Hvis du bruger v1.1.0-rc.3 på macOS, skal du hente og installere denne version manuelt. Den version kan ikke installere opdateringen inde fra appen.",
           "Windows-installationsprogrammet installerer, reparerer eller fjerner ikke automatisk FakerInput-driveren. På understøttede systemer kan du efter behov installere den i genvejseditoren og godkende anmodningen om tilladelse fra Windows.",
           "Windows kan advare om, at udgiveren ikke kan bekræftes. Første installation kan også kræve internet til nødvendige komponenter. macOS-pakken er ikke notariseret af Apple, så systemet kan blokere, at den åbnes.",
-          "Denne version er ikke fuldt kontrolleret med en fysisk drejeknap, installation af driveren eller Fn-taster på en rigtig Mac. Simulerede taster virker muligvis ikke i alle apps."
+          "Denne version er ikke fuldt kontrolleret med en fysisk drejeknap, installation af driveren eller Fn-taster på en rigtig Mac. Simulerede taster virker muligvis ikke i alle apps.",
+          "Stemmefunktionerne er i øjeblikket beregnet til udviklingstest. Upload ikke rigtige brugerdata eller følsomme optagelser. Rigtig stemmetransskription er ikke fuldt kontrolleret i denne version. Hvis login udløber efter opgraderingen, skal du logge ind igen."
         ]
       }
     ]
   },
   "nb": {
-    "summary": "Denne oppdateringen inneholder installasjonsfiler for Windows og macOS og forbedrer appbytte med dreieknappen, opptak i Typeless og Fn-snarveier på macOS.",
+    "summary": "Denne oppdateringen inneholder installasjonsfiler for Windows og macOS. Taleinndata bruker nå din nåværende pålogging, og appbytte med dreieknappen, opptak i Typeless og Fn-snarveier på macOS er forbedret.",
     "sections": [
       {
         "title": "Dette endres for deg",
@@ -320,7 +346,8 @@
           "Vi har rettet en feil som gjorde at innebygde valg noen ganger manglet i handlingslisten.",
           "Første gang du vrir på knappen, åpnes appveksleren med riktig app valgt. Markeringen følger bedre med når du vrir videre.",
           "Hvis du i utvidet modus tilordner høyre Alt til dreieknappen for å starte og stoppe opptak i Typeless, registreres det mer pålitelig når tasten slippes. Vi kan ikke garantere kompatibilitet med alle apper.",
-          "På macOS kan snarveier inneholde Fn, også sammen med andre taster."
+          "På macOS kan snarveier inneholde Fn, også sammen med andre taster.",
+          "Taleinndata bruker nå din nåværende Chamii-pålogging og en utviklingstjeneste for transkripsjon. Logg inn først; kontoen må også ha tillatelse på serveren. Ett opptak kan vare i høyst 10 minutter."
         ]
       },
       {
@@ -330,13 +357,14 @@
           "Hvis du bruker v1.1.0-rc.3 på macOS, må du laste ned og installere denne versjonen manuelt. Den versjonen kan ikke installere oppdateringen fra selve appen.",
           "Windows-installasjonsprogrammet installerer, reparerer eller fjerner ikke FakerInput-driveren automatisk. På støttede systemer kan du ved behov installere den i snarveisredigereren og godkjenne forespørselen om tillatelse fra Windows.",
           "Windows kan advare om at utgiveren ikke kan bekreftes. Første installasjon kan også trenge internett for nødvendige komponenter. macOS-pakken er ikke notarisert av Apple, så systemet kan blokkere at den åpnes.",
-          "Denne versjonen er ikke fullt kontrollert med en fysisk dreieknapp, installasjon av driveren eller Fn-taster på en ekte Mac. Simulerte taster virker kanskje ikke i alle apper."
+          "Denne versjonen er ikke fullt kontrollert med en fysisk dreieknapp, installasjon av driveren eller Fn-taster på en ekte Mac. Simulerte taster virker kanskje ikke i alle apper.",
+          "Talefunksjonene er for tiden ment for utviklingstesting. Ikke last opp ekte brukerdata eller sensitive opptak. Ekte taletranskripsjon er ikke fullt kontrollert i denne versjonen. Hvis påloggingen utløper etter oppgraderingen, må du logge inn på nytt."
         ]
       }
     ]
   },
   "fi": {
-    "summary": "Tämä päivitys sisältää asennuspaketit Windowsille ja macOS:lle sekä parantaa sovellusten vaihtoa kiertosäätimellä, tallennusta Typelessissa ja Fn-pikanäppäimiä macOS:ssä.",
+    "summary": "Tämä päivitys sisältää asennuspaketit Windowsille ja macOS:lle. Puhesyöte käyttää nyt nykyistä kirjautumistasi, ja sovellusten vaihto kiertosäätimellä, tallennus Typelessissa sekä Fn-pikanäppäimet macOS:ssä ovat parantuneet.",
     "sections": [
       {
         "title": "Mikä muuttuu käytössä",
@@ -344,7 +372,8 @@
           "Korjasimme virheen, jonka vuoksi toimintoluettelosta puuttui joskus valmiita vaihtoehtoja.",
           "Ensimmäinen kierto avaa sovelluksen vaihtajan ja valitsee oikean sovelluksen. Valinta seuraa kiertoa entistä paremmin, kun jatkat kiertämistä.",
           "Kun liität tehostetussa tilassa oikean Alt-näppäimen kiertosäätimeen Typelessin tallennuksen aloittamista ja lopettamista varten, näppäimen vapautus käsitellään luotettavammin. Yhteensopivuutta kaikkien sovellusten kanssa ei taata.",
-          "macOS:ssä pikanäppäimiin voi sisältyä Fn-näppäin, myös yhdessä muiden näppäinten kanssa."
+          "macOS:ssä pikanäppäimiin voi sisältyä Fn-näppäin, myös yhdessä muiden näppäinten kanssa.",
+          "Puhesyöte käyttää nyt nykyistä Chamii-kirjautumistasi ja kehitysvaiheen litterointipalvelua. Kirjaudu ensin sisään; tilillä on oltava myös palvelimen myöntämä käyttöoikeus. Yksi tallenne voi kestää enintään 10 minuuttia."
         ]
       },
       {
@@ -354,13 +383,14 @@
           "Jos käytät macOS:ssä versiota v1.1.0-rc.3, lataa ja asenna tämä versio käsin. Kyseinen versio ei pysty asentamaan tätä päivitystä sovelluksen sisältä.",
           "Windows-asennusohjelma ei automaattisesti asenna, korjaa eikä poista FakerInput-ohjainta. Tuetuissa järjestelmissä voit tarvittaessa asentaa sen pikanäppäinmuokkaimessa ja hyväksyä Windowsin lupapyynnön.",
           "Windows voi ilmoittaa, ettei julkaisijaa voida vahvistaa. Ensiasennus voi myös tarvita internetyhteyttä tarvittavien osien asentamiseen. macOS-pakettia ei ole notarioitu Applen toimesta, joten järjestelmä voi estää sen avaamisen.",
-          "Tätä versiota ei ole täysin tarkistettu fyysisellä kiertosäätimellä, ohjaimen asennuksella eikä Fn-näppäimillä oikealla Macilla. Simuloidut näppäimet eivät välttämättä toimi kaikissa sovelluksissa."
+          "Tätä versiota ei ole täysin tarkistettu fyysisellä kiertosäätimellä, ohjaimen asennuksella eikä Fn-näppäimillä oikealla Macilla. Simuloidut näppäimet eivät välttämättä toimi kaikissa sovelluksissa.",
+          "Puheominaisuudet on tällä hetkellä tarkoitettu kehitystestaukseen. Älä lähetä oikeita käyttäjätietoja tai arkaluonteisia tallenteita. Todellista puheen litterointia ei ole tässä versiossa täysin tarkistettu. Jos kirjautuminen vanhenee päivityksen jälkeen, kirjaudu uudelleen."
         ]
       }
     ]
   },
   "el": {
-    "summary": "Αυτή η ενημέρωση παρέχει προγράμματα εγκατάστασης για Windows και macOS και βελτιώνει την εναλλαγή εφαρμογών με τον περιστροφικό διακόπτη, την εγγραφή στο Typeless και τις συντομεύσεις Fn στο macOS.",
+    "summary": "Αυτή η ενημέρωση παρέχει προγράμματα εγκατάστασης για Windows και macOS. Η φωνητική εισαγωγή χρησιμοποιεί πλέον την τρέχουσα σύνδεσή σας, ενώ βελτιώνονται η εναλλαγή εφαρμογών με τον περιστροφικό διακόπτη, η εγγραφή στο Typeless και οι συντομεύσεις Fn στο macOS.",
     "sections": [
       {
         "title": "Τι αλλάζει για εσάς",
@@ -368,7 +398,8 @@
           "Διορθώθηκε ένα πρόβλημα που μερικές φορές έκρυβε ενσωματωμένες επιλογές από τη λίστα ενεργειών.",
           "Η πρώτη περιστροφή ανοίγει την εναλλαγή εφαρμογών με επιλεγμένη τη σωστή εφαρμογή. Η επιλογή ακολουθεί πιο αξιόπιστα τις επόμενες περιστροφές.",
           "Στην ενισχυμένη λειτουργία, αν αντιστοιχίσετε το δεξί Alt στον διακόπτη για έναρξη και διακοπή της εγγραφής στο Typeless, η απελευθέρωση του πλήκτρου αναγνωρίζεται πιο αξιόπιστα. Δεν εγγυόμαστε συμβατότητα με όλες τις εφαρμογές.",
-          "Στο macOS, οι συντομεύσεις μπορούν να περιλαμβάνουν το Fn, ακόμη και σε συνδυασμό με άλλα πλήκτρα."
+          "Στο macOS, οι συντομεύσεις μπορούν να περιλαμβάνουν το Fn, ακόμη και σε συνδυασμό με άλλα πλήκτρα.",
+          "Η φωνητική εισαγωγή χρησιμοποιεί πλέον την τρέχουσα σύνδεσή σας στο Chamii και μια υπηρεσία απομαγνητοφώνησης ανάπτυξης. Συνδεθείτε πρώτα· ο λογαριασμός χρειάζεται επίσης εξουσιοδότηση από τον διακομιστή. Κάθε εγγραφή μπορεί να διαρκέσει έως 10 λεπτά."
         ]
       },
       {
@@ -378,13 +409,14 @@
           "Αν στο macOS χρησιμοποιείτε την έκδοση v1.1.0-rc.3, κατεβάστε και εγκαταστήστε αυτή την έκδοση χειροκίνητα. Εκείνη η έκδοση δεν μπορεί να εγκαταστήσει αυτή την ενημέρωση μέσα από την εφαρμογή.",
           "Το πρόγραμμα εγκατάστασης των Windows δεν εγκαθιστά, δεν επιδιορθώνει ούτε καταργεί αυτόματα το πρόγραμμα οδήγησης FakerInput. Σε υποστηριζόμενα συστήματα, αν χρειάζεται, μπορείτε να το εγκαταστήσετε από την επεξεργασία συντομεύσεων και να εγκρίνετε το αίτημα άδειας των Windows.",
           "Τα Windows μπορεί να προειδοποιήσουν ότι δεν είναι δυνατή η επαλήθευση του εκδότη. Η πρώτη εγκατάσταση ενδέχεται να χρειάζεται σύνδεση στο διαδίκτυο για απαραίτητα στοιχεία. Το πακέτο macOS δεν έχει επικυρωθεί από την Apple, επομένως το σύστημα μπορεί να εμποδίσει το άνοιγμά του.",
-          "Αυτή η έκδοση δεν ελέγχθηκε πλήρως με φυσικό περιστροφικό διακόπτη, εγκατάσταση του προγράμματος οδήγησης ή πλήκτρα Fn σε πραγματικό Mac. Τα προσομοιωμένα πλήκτρα ενδέχεται να μην λειτουργούν σε όλες τις εφαρμογές."
+          "Αυτή η έκδοση δεν ελέγχθηκε πλήρως με φυσικό περιστροφικό διακόπτη, εγκατάσταση του προγράμματος οδήγησης ή πλήκτρα Fn σε πραγματικό Mac. Τα προσομοιωμένα πλήκτρα ενδέχεται να μην λειτουργούν σε όλες τις εφαρμογές.",
+          "Οι φωνητικές λειτουργίες προορίζονται προς το παρόν για δοκιμές ανάπτυξης. Μην ανεβάζετε πραγματικά δεδομένα χρηστών ή ευαίσθητες εγγραφές. Η πραγματική απομαγνητοφώνηση ομιλίας δεν ελέγχθηκε πλήρως σε αυτή την έκδοση. Αν η σύνδεση λήξει μετά την αναβάθμιση, συνδεθείτε ξανά."
         ]
       }
     ]
   },
   "ro": {
-    "summary": "Această actualizare include programe de instalare pentru Windows și macOS și îmbunătățește comutarea aplicațiilor cu butonul rotativ, înregistrarea în Typeless și scurtăturile cu Fn pe macOS.",
+    "summary": "Această actualizare include programe de instalare pentru Windows și macOS. Introducerea vocală folosește acum autentificarea curentă, iar comutarea aplicațiilor cu butonul rotativ, înregistrarea în Typeless și scurtăturile cu Fn pe macOS sunt îmbunătățite.",
     "sections": [
       {
         "title": "Ce se schimbă pentru tine",
@@ -392,7 +424,8 @@
           "Am remediat o problemă din cauza căreia unele opțiuni integrate lipseau uneori din lista de acțiuni.",
           "Prima rotire deschide selectorul de aplicații cu aplicația corectă selectată. Selecția răspunde mai bine la rotirile următoare.",
           "În modul îmbunătățit, dacă atribui butonului rotativ tasta Alt din dreapta pentru a porni sau opri înregistrarea în Typeless, eliberarea tastei este detectată mai precis. Compatibilitatea cu toate aplicațiile nu este garantată.",
-          "Pe macOS, scurtăturile pot include tasta Fn, inclusiv în combinație cu alte taste."
+          "Pe macOS, scurtăturile pot include tasta Fn, inclusiv în combinație cu alte taste.",
+          "Introducerea vocală folosește acum autentificarea Chamii curentă și un serviciu de transcriere pentru dezvoltare. Autentifică-te mai întâi; contul trebuie să aibă și autorizare pe server. O înregistrare poate dura cel mult 10 minute."
         ]
       },
       {
@@ -402,13 +435,14 @@
           "Dacă pe macOS folosești v1.1.0-rc.3, descarcă și instalează această versiune manual. Versiunea respectivă nu poate instala această actualizare din aplicație.",
           "Programul de instalare Windows nu instalează, nu repară și nu elimină automat driverul FakerInput. Pe sistemele acceptate, îl poți instala la nevoie din editorul de comenzi rapide, aprobând cererea de permisiune din Windows.",
           "Windows poate avertiza că editorul nu poate fi verificat. Prima instalare poate avea nevoie și de internet pentru componentele necesare. Pachetul macOS nu este notarizat de Apple, deci sistemul poate bloca deschiderea lui.",
-          "Această versiune nu a fost verificată complet cu un buton rotativ fizic, instalarea driverului sau tastele Fn pe un Mac real. Tastele simulate pot să nu funcționeze în toate aplicațiile."
+          "Această versiune nu a fost verificată complet cu un buton rotativ fizic, instalarea driverului sau tastele Fn pe un Mac real. Tastele simulate pot să nu funcționeze în toate aplicațiile.",
+          "Funcțiile vocale sunt momentan destinate testelor de dezvoltare. Nu încărca date reale ale utilizatorilor sau înregistrări sensibile. Transcrierea vocală reală nu a fost verificată complet în această versiune. Dacă autentificarea expiră după actualizare, autentifică-te din nou."
         ]
       }
     ]
   },
   "hu": {
-    "summary": "Ez a frissítés Windows- és macOS-telepítőt tartalmaz, és javítja a forgatógombos alkalmazásváltást, a Typeless felvételét, valamint a macOS Fn-billentyűparancsait.",
+    "summary": "Ez a frissítés Windows- és macOS-telepítőt tartalmaz. A hangbevitel most a jelenlegi bejelentkezést használja, és javult a forgatógombos alkalmazásváltás, a Typeless felvétele, valamint a macOS Fn-billentyűparancsai.",
     "sections": [
       {
         "title": "Mi változik a használat során",
@@ -416,7 +450,8 @@
           "Javítottuk a hibát, amely miatt néha hiányoztak beépített lehetőségek a műveletlistából.",
           "Az első elfordításkor az alkalmazásváltó a megfelelő alkalmazást jelöli ki. A kijelölés pontosabban követi a további elfordításokat.",
           "Ha bővített módban a jobb Alt billentyűt rendeli a forgatógombhoz a Typeless felvételének indításához és leállításához, a rendszer megbízhatóbban kezeli a billentyű felengedését. Nem garantálható a kompatibilitás minden alkalmazással.",
-          "macOS rendszeren a billentyűparancsok tartalmazhatják az Fn billentyűt, más billentyűkkel együtt is."
+          "macOS rendszeren a billentyűparancsok tartalmazhatják az Fn billentyűt, más billentyűkkel együtt is.",
+          "A hangbevitel most a jelenlegi Chamii-bejelentkezést és egy fejlesztési átírószolgáltatást használ. Először jelentkezzen be; a fióknak kiszolgálóoldali engedélyre is szüksége van. Egy felvétel legfeljebb 10 percig tarthat."
         ]
       },
       {
@@ -426,13 +461,14 @@
           "Ha macOS rendszeren a v1.1.0-rc.3 verziót használja, töltse le és telepítse ezt a verziót kézzel. Az a verzió nem tudja az alkalmazásból telepíteni ezt a frissítést.",
           "A Windows-telepítő nem telepíti, nem javítja és nem távolítja el automatikusan a FakerInput illesztőprogramot. Támogatott rendszereken szükség esetén a gyorsbillentyű-szerkesztőből telepítheti a Windows engedélykérésének jóváhagyásával.",
           "A Windows figyelmeztethet, hogy a kiadó nem ellenőrizhető. Az első telepítéshez internetkapcsolat is szükséges lehet a hiányzó összetevők telepítéséhez. A macOS-csomagot az Apple nem hitelesítette, ezért a rendszer megakadályozhatja a megnyitását.",
-          "Ezt a verziót nem ellenőriztük teljesen fizikai forgatógombbal, az illesztőprogram telepítésével vagy Fn-billentyűkkel valódi Macen. A szimulált billentyűk nem feltétlenül működnek minden alkalmazásban."
+          "Ezt a verziót nem ellenőriztük teljesen fizikai forgatógombbal, az illesztőprogram telepítésével vagy Fn-billentyűkkel valódi Macen. A szimulált billentyűk nem feltétlenül működnek minden alkalmazásban.",
+          "A hangfunkciók jelenleg fejlesztési tesztelésre szolgálnak. Ne töltsön fel valódi felhasználói adatokat vagy érzékeny felvételeket. A valódi beszédátírást ebben a verzióban nem ellenőriztük teljesen. Ha a frissítés után a bejelentkezés lejár, jelentkezzen be újra."
         ]
       }
     ]
   },
   "uk": {
-    "summary": "Це оновлення містить інсталятори для Windows і macOS та покращує перемикання програм поворотним регулятором, запис у Typeless і сполучення з клавішею Fn у macOS.",
+    "summary": "Це оновлення містить інсталятори для Windows і macOS. Голосове введення тепер використовує ваш поточний вхід, а також покращено перемикання програм поворотним регулятором, запис у Typeless і сполучення з клавішею Fn у macOS.",
     "sections": [
       {
         "title": "Що змінюється для вас",
@@ -440,7 +476,8 @@
           "Виправлено помилку, через яку в списку дій іноді бракувало вбудованих варіантів.",
           "Перший поворот відкриває перемикач програм і вибирає потрібну програму. Подальші повороти надійніше змінюють вибір.",
           "Якщо в розширеному режимі призначити регулятору правий Alt для початку й зупинки запису в Typeless, відпускання клавіші обробляється надійніше. Сумісність з усіма програмами не гарантовано.",
-          "У macOS сполучення клавіш можуть містити Fn, зокрема разом з іншими клавішами."
+          "У macOS сполучення клавіш можуть містити Fn, зокрема разом з іншими клавішами.",
+          "Голосове введення тепер використовує ваш поточний вхід у Chamii і службу розшифрування для розробки. Спочатку увійдіть; обліковий запис також має отримати дозвіл на сервері. Один запис може тривати щонайбільше 10 хвилин."
         ]
       },
       {
@@ -450,13 +487,14 @@
           "Якщо в macOS ви користуєтеся версією v1.1.0-rc.3, завантажте й установіть цю версію вручну. Та версія не може встановити це оновлення з самої програми.",
           "Інсталятор Windows автоматично не встановлює, не відновлює й не видаляє драйвер FakerInput. У підтримуваних системах за потреби можна встановити його в редакторі сполучень клавіш і підтвердити запит Windows на надання дозволу.",
           "Windows може попередити, що видавця не вдалося перевірити. Перше встановлення також може потребувати інтернету для додавання необхідних компонентів. Пакет macOS не нотаріально засвідчений Apple, тому система може заблокувати його відкриття.",
-          "Цю версію не перевірено повністю на фізичному поворотному регуляторі, під час установлення драйвера чи з клавішами Fn на справжньому Mac. Імітовані клавіші можуть не працювати в усіх програмах."
+          "Цю версію не перевірено повністю на фізичному поворотному регуляторі, під час установлення драйвера чи з клавішами Fn на справжньому Mac. Імітовані клавіші можуть не працювати в усіх програмах.",
+          "Голосові функції зараз призначені для тестування під час розробки. Не завантажуйте справжні дані користувачів або конфіденційні записи. Справжнє розшифрування мовлення в цій версії повністю не перевірено. Якщо після оновлення вхід стане недійсним, увійдіть знову."
         ]
       }
     ]
   },
   "ru": {
-    "summary": "Это обновление содержит установщики для Windows и macOS и улучшает переключение приложений поворотным регулятором, запись в Typeless и сочетания с клавишей Fn в macOS.",
+    "summary": "Это обновление содержит установщики для Windows и macOS. Голосовой ввод теперь использует ваш текущий вход, а также улучшены переключение приложений поворотным регулятором, запись в Typeless и сочетания с клавишей Fn в macOS.",
     "sections": [
       {
         "title": "Что изменится для вас",
@@ -464,7 +502,8 @@
           "Исправлена ошибка, из-за которой в списке действий иногда не было некоторых встроенных вариантов.",
           "При первом повороте открывается переключатель приложений и выделяется нужное приложение. При дальнейших поворотах выделение перемещается более предсказуемо.",
           "Если в расширенном режиме назначить регулятору правый Alt для запуска и остановки записи в Typeless, отпускание клавиши обрабатывается надёжнее. Совместимость со всеми приложениями не гарантируется.",
-          "В macOS сочетания клавиш могут включать Fn, в том числе вместе с другими клавишами."
+          "В macOS сочетания клавиш могут включать Fn, в том числе вместе с другими клавишами.",
+          "Голосовой ввод теперь использует ваш текущий вход в Chamii и службу расшифровки для разработки. Сначала войдите; учётной записи также нужно разрешение на сервере. Одна запись может длиться не более 10 минут."
         ]
       },
       {
@@ -474,13 +513,14 @@
           "Если в macOS вы используете версию v1.1.0-rc.3, скачайте и установите эту версию вручную. Та версия не может установить это обновление из самого приложения.",
           "Установщик Windows не устанавливает, не восстанавливает и не удаляет драйвер FakerInput автоматически. В поддерживаемых системах при необходимости его можно установить в редакторе сочетаний клавиш, подтвердив запрос разрешения Windows.",
           "Windows может предупредить, что издателя не удалось проверить. Первая установка также может потребовать интернет для добавления необходимых компонентов. Пакет macOS не нотариально заверен Apple, поэтому система может заблокировать его открытие.",
-          "Эту версию не проверили полностью на физическом поворотном регуляторе, при установке драйвера и с клавишами Fn на настоящем Mac. Имитированные клавиши могут работать не во всех приложениях."
+          "Эту версию не проверили полностью на физическом поворотном регуляторе, при установке драйвера и с клавишами Fn на настоящем Mac. Имитированные клавиши могут работать не во всех приложениях.",
+          "Голосовые функции сейчас предназначены для тестирования при разработке. Не загружайте настоящие данные пользователей или конфиденциальные записи. Настоящая расшифровка речи в этой версии полностью не проверена. Если после обновления вход станет недействительным, войдите снова."
         ]
       }
     ]
   },
   "tr": {
-    "summary": "Bu güncelleme Windows ve macOS yükleyicilerini sunar; döner düğmeyle uygulama geçişini, Typeless kaydını ve macOS üzerindeki Fn kısayollarını iyileştirir.",
+    "summary": "Bu güncelleme Windows ve macOS yükleyicilerini sunar. Ses girişi artık geçerli oturumunuzu kullanır; döner düğmeyle uygulama geçişi, Typeless kaydı ve macOS üzerindeki Fn kısayolları da iyileştirildi.",
     "sections": [
       {
         "title": "Sizin için neler değişiyor",
@@ -488,7 +528,8 @@
           "Bazı yerleşik seçeneklerin zaman zaman eylem listesinde görünmemesine yol açan sorun giderildi.",
           "Düğmeyi ilk çevirdiğinizde uygulama değiştirici doğru uygulama seçili olarak açılır. Çevirmeye devam ettiğinizde seçim daha tutarlı şekilde değişir.",
           "Gelişmiş modda Typeless kaydını başlatmak ve durdurmak için döner düğmeye sağ Alt tuşunu atarsanız tuşun bırakılması daha güvenilir biçimde algılanır. Tüm uygulamalarla uyumluluk garanti edilmez.",
-          "macOS üzerinde kısayollar Fn tuşunu içerebilir; Fn diğer tuşlarla birlikte de kullanılabilir."
+          "macOS üzerinde kısayollar Fn tuşunu içerebilir; Fn diğer tuşlarla birlikte de kullanılabilir.",
+          "Ses girişi artık geçerli Chamii oturumunuzu ve geliştirme amaçlı bir yazıya dökme hizmetini kullanır. Önce oturum açın; hesabın sunucu tarafında da yetkilendirilmesi gerekir. Bir kayıt en fazla 10 dakika sürebilir."
         ]
       },
       {
@@ -498,7 +539,8 @@
           "macOS üzerinde v1.1.0-rc.3 kullanıyorsanız bu sürümü indirip elle yükleyin. O sürüm bu güncellemeyi uygulamanın içinden yükleyemez.",
           "Windows yükleyicisi FakerInput sürücüsünü otomatik olarak yüklemez, onarmaz veya kaldırmaz. Desteklenen sistemlerde gerekirse kısayol düzenleyicisinden yüklemeyi başlatıp Windows izin isteğini onaylayabilirsiniz.",
           "Windows, yayıncının doğrulanamadığını bildirebilir. İlk yükleme, gerekli bileşenler için internet bağlantısı da gerektirebilir. macOS paketi Apple tarafından noter onaylı değildir, bu yüzden sistem açılmasını engelleyebilir.",
-          "Bu sürüm fiziksel döner düğme, sürücü yüklemesi veya gerçek bir Mac üzerindeki Fn tuşlarıyla tam olarak doğrulanmadı. Benzetilen tuşlar her uygulamada çalışmayabilir."
+          "Bu sürüm fiziksel döner düğme, sürücü yüklemesi veya gerçek bir Mac üzerindeki Fn tuşlarıyla tam olarak doğrulanmadı. Benzetilen tuşlar her uygulamada çalışmayabilir.",
+          "Ses özellikleri şu anda geliştirme testleri içindir. Gerçek kullanıcı verilerini veya hassas kayıtları yüklemeyin. Gerçek konuşmanın yazıya dökülmesi bu sürümde tam olarak doğrulanmadı. Yükseltmeden sonra oturum geçersiz olursa yeniden oturum açın."
         ]
       }
     ]
