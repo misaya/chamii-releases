@@ -1,441 +1,504 @@
 {
   "zh-CN": {
-    "summary": "这次更新改善了用旋钮切换应用和控制 Typeless 录音的体验。",
+    "summary": "这次更新同时提供 Windows 和 macOS 安装包，并改善旋钮切换应用、Typeless 录音和 macOS 的 Fn 设置。",
     "sections": [
       {
         "title": "用起来有哪些变化",
         "items": [
           "修复了动作列表有时缺少内置选项的问题。",
           "首次转动旋钮打开应用切换器时，选中的应用更符合预期；继续转动时，选择也能跟着变化。",
-          "在增强模式下，将旋钮映射为右 Alt 来开始或停止 Typeless 录音时，松键处理更可靠。不能保证兼容所有软件。"
+          "在增强模式下，将旋钮映射为右 Alt 来开始或停止 Typeless 录音时，松键处理更可靠。不能保证兼容所有软件。",
+          "在 macOS 上，快捷键可以设置 Fn，以及 Fn 与其他按键的组合。"
         ]
       },
       {
         "title": "安装前请留意",
         "items": [
-          "本版仅支持 Windows x64。升级前请完全退出 Chamii，并备份现有设置。",
-          "安装程序不会自动安装、修复或卸载 FakerInput 驱动。如有需要，可在支持的系统上打开快捷键编辑器安装驱动，并按 Windows 提示授权。",
-          "安装时，Windows 可能会提示无法验证发布者；首次安装也可能需要联网补齐运行组件。"
+          "本版提供 Windows x64 和搭载 Apple 芯片的 macOS 安装包。升级前请完全退出 Chamii，并备份现有设置。",
+          "如果你在 macOS 上使用 v1.1.0-rc.3，请手动下载并安装本版。该版本无法通过应用内更新安装这一版。",
+          "Windows 安装程序不会自动安装、修复或卸载 FakerInput 驱动。如有需要，可在支持的系统上打开快捷键编辑器安装驱动，并按 Windows 提示授权。",
+          "Windows 安装时可能会提示无法验证发布者；首次安装也可能需要联网补齐运行组件。macOS 安装包没有经过 Apple 公证，系统可能阻止打开。",
+          "这次没有完成实体旋钮、驱动安装和实体 Mac 上的 Fn 按键验收。不能保证所有软件都能识别模拟按键。"
         ]
       }
     ]
   },
   "en": {
-    "summary": "This update improves how the dial switches apps and controls recording in Typeless.",
+    "summary": "This update provides Windows and macOS installers, and improves dial app switching, Typeless recording, and Fn shortcuts on macOS.",
     "sections": [
       {
         "title": "What changes for you",
         "items": [
           "Built-in options no longer go missing from the action list.",
           "Turning the dial to open the app switcher now selects the intended app. Further turns move the selection more reliably.",
-          "In enhanced mode, mapping the dial to right Alt to start or stop recording in Typeless now handles key release more reliably. Compatibility with every app is not guaranteed."
+          "In enhanced mode, mapping the dial to right Alt to start or stop recording in Typeless now handles key release more reliably. Compatibility with every app is not guaranteed.",
+          "On macOS, shortcuts can include Fn, including combinations of Fn with other keys."
         ]
       },
       {
         "title": "Before you install",
         "items": [
-          "Windows x64 only. Quit Chamii completely and back up your settings before upgrading.",
-          "The installer does not automatically install, repair or remove the FakerInput driver. On supported systems, you can install it from the shortcut editor if needed and approve the Windows permission prompt.",
-          "The Windows installer has no publisher signature, so Windows may show a security warning. The first installation may also need internet access to install required components."
+          "This release provides installers for Windows x64 and Apple silicon Macs. Quit Chamii completely and back up your settings before upgrading.",
+          "If you use v1.1.0-rc.3 on macOS, download and install this version manually. That version cannot install this update from inside the app.",
+          "The Windows installer does not automatically install, repair or remove the FakerInput driver. On supported systems, you can install it from the shortcut editor if needed and approve the Windows permission prompt.",
+          "Windows may warn that the publisher cannot be verified, and the first installation may need internet access for required components. The macOS package is not notarized by Apple, so the system may block it from opening.",
+          "This release was not fully checked with a physical dial, driver installation, or Fn keys on a real Mac. Simulated keys may not work in every app."
         ]
       }
     ]
   },
   "de": {
-    "summary": "Mit dem Drehregler lassen sich Apps zuverlässiger wechseln und Aufnahmen in Typeless besser steuern.",
+    "summary": "Dieses Update stellt Installationspakete für Windows und macOS bereit und verbessert den App-Wechsel mit dem Drehregler, Typeless-Aufnahmen und Fn-Kurzbefehle unter macOS.",
     "sections": [
       {
         "title": "Was sich für Sie ändert",
         "items": [
           "In der Aktionsliste fehlen nun keine integrierten Optionen mehr.",
           "Beim ersten Drehen öffnet sich der App-Umschalter mit der richtigen Auswahl. Weitere Drehungen ändern die Auswahl zuverlässiger.",
-          "Wenn Sie im erweiterten Modus dem Drehregler die rechte Alt-Taste zum Starten und Stoppen von Typeless-Aufnahmen zuweisen, wird das Loslassen zuverlässiger erkannt. Die Kompatibilität mit allen Apps ist nicht garantiert."
+          "Wenn Sie im erweiterten Modus dem Drehregler die rechte Alt-Taste zum Starten und Stoppen von Typeless-Aufnahmen zuweisen, wird das Loslassen zuverlässiger erkannt. Die Kompatibilität mit allen Apps ist nicht garantiert.",
+          "Unter macOS können Kurzbefehle Fn enthalten, auch in Kombination mit anderen Tasten."
         ]
       },
       {
         "title": "Vor der Installation beachten",
         "items": [
-          "Nur für Windows x64. Beenden Sie Chamii vor dem Upgrade vollständig und sichern Sie Ihre Einstellungen.",
-          "Das Installationsprogramm installiert, repariert oder entfernt den FakerInput-Treiber nicht automatisch. Auf unterstützten Systemen können Sie ihn bei Bedarf im Tastenkürzel-Editor installieren und die Windows-Berechtigungsanfrage bestätigen.",
-          "Das Windows-Installationspaket hat keine Herausgebersignatur. Windows kann daher eine Sicherheitswarnung anzeigen. Bei der Erstinstallation ist möglicherweise Internetzugang für benötigte Komponenten erforderlich."
+          "Dieses Update enthält Installationspakete für Windows x64 und Macs mit Apple-Chip. Beenden Sie Chamii vor dem Upgrade vollständig und sichern Sie Ihre Einstellungen.",
+          "Wenn Sie unter macOS v1.1.0-rc.3 verwenden, laden Sie diese Version herunter und installieren Sie sie manuell. Diese ältere Version kann das Update nicht aus der App heraus installieren.",
+          "Das Windows-Installationsprogramm installiert, repariert oder entfernt den FakerInput-Treiber nicht automatisch. Auf unterstützten Systemen können Sie ihn bei Bedarf im Tastenkürzel-Editor installieren und die Windows-Berechtigungsanfrage bestätigen.",
+          "Windows kann melden, dass der Herausgeber nicht überprüft werden kann. Bei der Erstinstallation ist möglicherweise Internetzugang für benötigte Komponenten erforderlich. Das macOS-Paket ist nicht von Apple notarisiert, daher kann das System das Öffnen blockieren.",
+          "Dieses Update wurde nicht vollständig mit einem echten Drehregler, einer Treiberinstallation oder Fn-Tasten auf einem echten Mac geprüft. Simulierte Tasten funktionieren möglicherweise nicht in jeder App."
         ]
       }
     ]
   },
   "fr": {
-    "summary": "La molette permet de changer d’application et de contrôler l’enregistrement dans Typeless de façon plus fiable.",
+    "summary": "Cette mise à jour fournit des installateurs Windows et macOS, et améliore le changement d’application avec la molette, l’enregistrement Typeless et les raccourcis Fn sur macOS.",
     "sections": [
       {
         "title": "Ce qui change pour vous",
         "items": [
           "Certaines options intégrées manquaient parfois dans la liste des actions. Elles s’affichent désormais correctement.",
           "Le premier cran de la molette ouvre le sélecteur d’applications sur la bonne application. Les crans suivants font défiler la sélection plus régulièrement.",
-          "En mode amélioré, si vous associez la molette à la touche Alt droite pour démarrer ou arrêter l’enregistrement dans Typeless, le relâchement est mieux pris en compte. La compatibilité avec toutes les applications n’est pas garantie."
+          "En mode amélioré, si vous associez la molette à la touche Alt droite pour démarrer ou arrêter l’enregistrement dans Typeless, le relâchement est mieux pris en compte. La compatibilité avec toutes les applications n’est pas garantie.",
+          "Sur macOS, les raccourcis peuvent inclure Fn, y compris avec d’autres touches."
         ]
       },
       {
         "title": "Avant l’installation",
         "items": [
-          "Windows x64 uniquement. Avant la mise à niveau, quittez complètement Chamii et sauvegardez vos paramètres.",
-          "Le programme d’installation n’installe, ne répare et ne désinstalle pas automatiquement le pilote FakerInput. Sur les systèmes compatibles, vous pouvez au besoin l’installer depuis l’éditeur de raccourcis et accepter la demande d’autorisation de Windows.",
-          "Le programme d’installation Windows n’a pas de signature d’éditeur ; Windows peut afficher un avertissement de sécurité. La première installation peut aussi nécessiter Internet pour ajouter les composants requis."
+          "Cette version fournit des installateurs pour Windows x64 et les Mac avec puce Apple. Avant la mise à niveau, quittez complètement Chamii et sauvegardez vos paramètres.",
+          "Si vous utilisez v1.1.0-rc.3 sur macOS, téléchargez et installez cette version manuellement. Cette ancienne version ne peut pas installer la mise à jour depuis l’application.",
+          "Le programme d’installation Windows n’installe, ne répare et ne désinstalle pas automatiquement le pilote FakerInput. Sur les systèmes compatibles, vous pouvez au besoin l’installer depuis l’éditeur de raccourcis et accepter la demande d’autorisation de Windows.",
+          "Windows peut indiquer que l’éditeur ne peut pas être vérifié. La première installation peut aussi nécessiter Internet pour ajouter les composants requis. Le paquet macOS n’est pas notarié par Apple, le système peut donc en bloquer l’ouverture.",
+          "Cette version n’a pas été entièrement vérifiée avec une molette physique, l’installation du pilote ou les touches Fn sur un vrai Mac. Les touches simulées peuvent ne pas fonctionner dans toutes les applications."
         ]
       }
     ]
   },
   "es": {
-    "summary": "La rueda responde mejor al cambiar de aplicación y controlar la grabación en Typeless.",
+    "summary": "Esta actualización incluye instaladores para Windows y macOS, y mejora el cambio de aplicación con la rueda, la grabación en Typeless y los atajos con Fn en macOS.",
     "sections": [
       {
         "title": "Qué cambia para ti",
         "items": [
           "Se corrigió un problema que a veces ocultaba opciones integradas de la lista de acciones.",
           "El primer giro abre el selector de aplicaciones con la aplicación correcta seleccionada. Los giros siguientes cambian la selección de forma más fiable.",
-          "En el modo mejorado, si asignas Alt derecho a la rueda para iniciar o detener la grabación en Typeless, se detecta mejor cuándo se suelta la tecla. No se garantiza la compatibilidad con todas las aplicaciones."
+          "En el modo mejorado, si asignas Alt derecho a la rueda para iniciar o detener la grabación en Typeless, se detecta mejor cuándo se suelta la tecla. No se garantiza la compatibilidad con todas las aplicaciones.",
+          "En macOS, los atajos pueden incluir Fn, también en combinación con otras teclas."
         ]
       },
       {
         "title": "Antes de instalar",
         "items": [
-          "Solo para Windows x64. Antes de actualizar, cierra Chamii por completo y haz una copia de seguridad de tus ajustes.",
-          "El instalador no instala, repara ni elimina automáticamente el controlador FakerInput. En sistemas compatibles, puedes instalarlo desde el editor de atajos si lo necesitas y aceptar la solicitud de permisos de Windows.",
-          "El instalador de Windows no tiene firma de editor, por lo que el sistema puede mostrar una advertencia de seguridad. La primera instalación también puede necesitar Internet para añadir componentes necesarios."
+          "Esta versión incluye instaladores para Windows x64 y Mac con chip de Apple. Antes de actualizar, cierra Chamii por completo y haz una copia de seguridad de tus ajustes.",
+          "Si usas v1.1.0-rc.3 en macOS, descarga e instala esta versión manualmente. Esa versión no puede instalar esta actualización desde la aplicación.",
+          "El instalador de Windows no instala, repara ni elimina automáticamente el controlador FakerInput. En sistemas compatibles, puedes instalarlo desde el editor de atajos si lo necesitas y aceptar la solicitud de permisos de Windows.",
+          "Windows puede avisar de que no se puede verificar el editor, y la primera instalación puede necesitar Internet para añadir componentes necesarios. El paquete de macOS no está notarizado por Apple, por lo que el sistema puede impedir que se abra.",
+          "Esta versión no se comprobó por completo con una rueda física, la instalación del controlador ni las teclas Fn en un Mac real. Las teclas simuladas pueden no funcionar en todas las aplicaciones."
         ]
       }
     ]
   },
   "pt-PT": {
-    "summary": "O botão rotativo responde melhor ao alternar entre aplicações e controlar a gravação no Typeless.",
+    "summary": "Esta atualização inclui instaladores para Windows e macOS e melhora a mudança de aplicações com o botão rotativo, a gravação no Typeless e os atalhos com Fn no macOS.",
     "sections": [
       {
         "title": "O que muda para si",
         "items": [
           "Foi corrigido um problema que por vezes ocultava opções integradas na lista de ações.",
           "A primeira rotação abre o seletor de aplicações com a aplicação correta selecionada. As rotações seguintes alteram a seleção de forma mais fiável.",
-          "No modo avançado, se associar a tecla Alt direita ao botão rotativo para iniciar ou parar a gravação no Typeless, a libertação da tecla é detetada com maior fiabilidade. Não se garante a compatibilidade com todas as aplicações."
+          "No modo avançado, se associar a tecla Alt direita ao botão rotativo para iniciar ou parar a gravação no Typeless, a libertação da tecla é detetada com maior fiabilidade. Não se garante a compatibilidade com todas as aplicações.",
+          "No macOS, os atalhos podem incluir Fn, incluindo combinações de Fn com outras teclas."
         ]
       },
       {
         "title": "Antes de instalar",
         "items": [
-          "Apenas para Windows x64. Antes de atualizar, feche completamente o Chamii e faça uma cópia de segurança das definições.",
-          "O instalador não instala, repara nem remove automaticamente o controlador FakerInput. Em sistemas compatíveis, pode instalá-lo no editor de atalhos se necessário e aceitar o pedido de autorização do Windows.",
-          "O instalador do Windows não tem assinatura do editor, pelo que o sistema pode apresentar um aviso de segurança. A primeira instalação também pode precisar de Internet para instalar os componentes necessários."
+          "Esta versão inclui instaladores para Windows x64 e Macs com chip Apple. Antes de atualizar, feche completamente o Chamii e faça uma cópia de segurança das definições.",
+          "Se utiliza v1.1.0-rc.3 no macOS, transfira e instale esta versão manualmente. Essa versão não consegue instalar esta atualização a partir da aplicação.",
+          "O instalador do Windows não instala, repara nem remove automaticamente o controlador FakerInput. Em sistemas compatíveis, pode instalá-lo no editor de atalhos se necessário e aceitar o pedido de autorização do Windows.",
+          "O Windows pode indicar que não é possível verificar o editor, e a primeira instalação pode precisar de Internet para instalar os componentes necessários. O pacote do macOS não foi notarizado pela Apple, pelo que o sistema pode impedir a abertura.",
+          "Esta versão não foi totalmente verificada com um botão rotativo físico, a instalação do controlador ou as teclas Fn num Mac real. As teclas simuladas podem não funcionar em todas as aplicações."
         ]
       }
     ]
   },
   "pt-BR": {
-    "summary": "O botão giratório responde melhor ao alternar entre aplicativos e controlar a gravação no Typeless.",
+    "summary": "Esta atualização inclui instaladores para Windows e macOS e melhora a troca de aplicativos com o botão giratório, a gravação no Typeless e os atalhos com Fn no macOS.",
     "sections": [
       {
         "title": "O que muda para você",
         "items": [
           "Corrigimos um problema que às vezes ocultava opções integradas na lista de ações.",
           "O primeiro giro abre o seletor de aplicativos com o aplicativo correto selecionado. Os giros seguintes mudam a seleção com mais consistência.",
-          "No modo aprimorado, se você atribuir a tecla Alt direita ao botão giratório para iniciar ou parar a gravação no Typeless, a liberação da tecla será detectada com mais precisão. Não há garantia de compatibilidade com todos os aplicativos."
+          "No modo aprimorado, se você atribuir a tecla Alt direita ao botão giratório para iniciar ou parar a gravação no Typeless, a liberação da tecla será detectada com mais precisão. Não há garantia de compatibilidade com todos os aplicativos.",
+          "No macOS, os atalhos podem incluir Fn, inclusive combinações de Fn com outras teclas."
         ]
       },
       {
         "title": "Antes de instalar",
         "items": [
-          "Somente para Windows x64. Antes de atualizar, feche o Chamii por completo e faça backup das configurações.",
-          "O instalador não instala, repara nem remove o driver FakerInput automaticamente. Em sistemas compatíveis, você pode instalá-lo no editor de atalhos se precisar e aprovar a solicitação de permissão do Windows.",
-          "O instalador do Windows não tem assinatura do fornecedor, então o sistema pode mostrar um aviso de segurança. A primeira instalação também pode precisar de Internet para instalar os componentes necessários."
+          "Esta versão inclui instaladores para Windows x64 e Macs com chip da Apple. Antes de atualizar, feche o Chamii por completo e faça backup das configurações.",
+          "Se você usa v1.1.0-rc.3 no macOS, baixe e instale esta versão manualmente. Essa versão não consegue instalar esta atualização pelo próprio aplicativo.",
+          "O instalador do Windows não instala, repara nem remove o driver FakerInput automaticamente. Em sistemas compatíveis, você pode instalá-lo no editor de atalhos se precisar e aprovar a solicitação de permissão do Windows.",
+          "O Windows pode avisar que não foi possível verificar o fornecedor, e a primeira instalação pode precisar de Internet para instalar os componentes necessários. O pacote do macOS não foi notarizado pela Apple, então o sistema pode impedir a abertura.",
+          "Esta versão não foi totalmente verificada com um botão giratório físico, a instalação do driver ou as teclas Fn em um Mac real. As teclas simuladas podem não funcionar em todos os aplicativos."
         ]
       }
     ]
   },
   "it": {
-    "summary": "La manopola risponde meglio quando cambi app o controlli la registrazione in Typeless.",
+    "summary": "Questo aggiornamento include i programmi di installazione per Windows e macOS e migliora il cambio di app con la manopola, la registrazione in Typeless e le scorciatoie Fn su macOS.",
     "sections": [
       {
         "title": "Cosa cambia per te",
         "items": [
           "È stato risolto un problema per cui alcune opzioni integrate non comparivano nell’elenco delle azioni.",
           "La prima rotazione apre il selettore delle app con l’app corretta selezionata. Le rotazioni successive spostano la selezione in modo più affidabile.",
-          "In modalità avanzata, se assegni Alt destro alla manopola per avviare o interrompere la registrazione in Typeless, il rilascio del tasto viene gestito meglio. Non è garantita la compatibilità con tutte le app."
+          "In modalità avanzata, se assegni Alt destro alla manopola per avviare o interrompere la registrazione in Typeless, il rilascio del tasto viene gestito meglio. Non è garantita la compatibilità con tutte le app.",
+          "Su macOS, le scorciatoie possono includere Fn, anche in combinazione con altri tasti."
         ]
       },
       {
         "title": "Prima di installare",
         "items": [
-          "Solo per Windows x64. Prima di aggiornare, chiudi completamente Chamii e fai un backup delle impostazioni.",
-          "Il programma di installazione non installa, ripara o rimuove automaticamente il driver FakerInput. Sui sistemi supportati, se necessario, puoi installarlo dall’editor delle scorciatoie e accettare la richiesta di autorizzazione di Windows.",
-          "Il programma di installazione Windows non ha una firma dell’autore, quindi il sistema potrebbe mostrare un avviso di sicurezza. La prima installazione potrebbe richiedere Internet per aggiungere i componenti necessari."
+          "Questa versione include i programmi di installazione per Windows x64 e Mac con chip Apple. Prima di aggiornare, chiudi completamente Chamii e fai un backup delle impostazioni.",
+          "Se usi v1.1.0-rc.3 su macOS, scarica e installa questa versione manualmente. Quella versione non può installare questo aggiornamento dall’app.",
+          "Il programma di installazione di Windows non installa, ripara o rimuove automaticamente il driver FakerInput. Sui sistemi supportati, se necessario, puoi installarlo dall’editor delle scorciatoie e accettare la richiesta di autorizzazione di Windows.",
+          "Windows potrebbe segnalare che non è possibile verificare l’autore, e la prima installazione potrebbe richiedere Internet per aggiungere i componenti necessari. Il pacchetto macOS non è autenticato da Apple, quindi il sistema potrebbe impedirne l’apertura.",
+          "Questa versione non è stata verificata del tutto con una manopola fisica, l’installazione del driver o i tasti Fn su un Mac reale. I tasti simulati potrebbero non funzionare in tutte le app."
         ]
       }
     ]
   },
   "nl": {
-    "summary": "Met de draaiknop kunt u betrouwbaarder tussen apps wisselen en opnamen in Typeless bedienen.",
+    "summary": "Deze update bevat installatiebestanden voor Windows en macOS en verbetert het wisselen van apps met de draaiknop, opnamen in Typeless en Fn-sneltoetsen op macOS.",
     "sections": [
       {
         "title": "Wat er voor u verandert",
         "items": [
           "Ingebouwde opties ontbraken soms in de actielijst. Dat is verholpen.",
           "Bij de eerste draai opent de appkiezer met de juiste app geselecteerd. Verder draaien verplaatst de selectie nu betrouwbaarder.",
-          "Als u in de uitgebreide modus de rechter Alt-toets aan de draaiknop koppelt om opnamen in Typeless te starten of te stoppen, wordt het loslaten beter verwerkt. Compatibiliteit met alle apps is niet gegarandeerd."
+          "Als u in de uitgebreide modus de rechter Alt-toets aan de draaiknop koppelt om opnamen in Typeless te starten of te stoppen, wordt het loslaten beter verwerkt. Compatibiliteit met alle apps is niet gegarandeerd.",
+          "Op macOS kunnen sneltoetsen Fn bevatten, ook in combinatie met andere toetsen."
         ]
       },
       {
         "title": "Voordat u installeert",
         "items": [
-          "Alleen voor Windows x64. Sluit Chamii volledig af en maak een back-up van uw instellingen voordat u bijwerkt.",
-          "Het installatieprogramma installeert, herstelt of verwijdert het FakerInput-stuurprogramma niet automatisch. Op ondersteunde systemen kunt u het zo nodig via de sneltoetseditor installeren en Windows toestemming geven.",
-          "Het Windows-installatiebestand heeft geen uitgevershandtekening, waardoor Windows een beveiligingswaarschuwing kan tonen. De eerste installatie heeft mogelijk ook internet nodig voor vereiste onderdelen."
+          "Deze versie bevat installatiebestanden voor Windows x64 en Macs met een Apple-chip. Sluit Chamii volledig af en maak een back-up van uw instellingen voordat u bijwerkt.",
+          "Als u op macOS v1.1.0-rc.3 gebruikt, download en installeer deze versie dan handmatig. Die versie kan deze update niet vanuit de app installeren.",
+          "Het Windows-installatieprogramma installeert, herstelt of verwijdert het FakerInput-stuurprogramma niet automatisch. Op ondersteunde systemen kunt u het zo nodig via de sneltoetseditor installeren en Windows toestemming geven.",
+          "Windows kan melden dat de uitgever niet kan worden gecontroleerd. De eerste installatie heeft mogelijk ook internet nodig voor vereiste onderdelen. Het macOS-pakket is niet door Apple genotariseerd, waardoor het systeem het openen kan blokkeren.",
+          "Deze versie is niet volledig gecontroleerd met een echte draaiknop, installatie van het stuurprogramma of Fn-toetsen op een echte Mac. Gesimuleerde toetsen werken mogelijk niet in elke app."
         ]
       }
     ]
   },
   "pl": {
-    "summary": "Pokrętło działa pewniej przy przełączaniu aplikacji i sterowaniu nagrywaniem w Typeless.",
+    "summary": "Ta aktualizacja udostępnia instalatory dla Windows i macOS oraz poprawia przełączanie aplikacji pokrętłem, nagrywanie w Typeless i skróty z klawiszem Fn w macOS.",
     "sections": [
       {
         "title": "Co się zmienia",
         "items": [
           "Naprawiono błąd, przez który na liście działań czasami brakowało wbudowanych opcji.",
           "Pierwszy obrót otwiera przełącznik aplikacji i zaznacza właściwą aplikację. Kolejne obroty pewniej przesuwają zaznaczenie.",
-          "Jeśli w trybie rozszerzonym przypiszesz do pokrętła prawy Alt, aby włączać i wyłączać nagrywanie w Typeless, zwolnienie klawisza będzie obsługiwane dokładniej. Nie gwarantujemy zgodności ze wszystkimi aplikacjami."
+          "Jeśli w trybie rozszerzonym przypiszesz do pokrętła prawy Alt, aby włączać i wyłączać nagrywanie w Typeless, zwolnienie klawisza będzie obsługiwane dokładniej. Nie gwarantujemy zgodności ze wszystkimi aplikacjami.",
+          "W systemie macOS skróty mogą zawierać klawisz Fn, także w połączeniu z innymi klawiszami."
         ]
       },
       {
         "title": "Przed instalacją",
         "items": [
-          "Tylko Windows x64. Przed aktualizacją całkowicie zamknij Chamii i wykonaj kopię zapasową ustawień.",
-          "Instalator nie instaluje, nie naprawia ani nie usuwa automatycznie sterownika FakerInput. W obsługiwanych systemach możesz w razie potrzeby zainstalować go w edytorze skrótów i zatwierdzić prośbę systemu Windows o uprawnienia.",
-          "Instalator Windows nie ma podpisu wydawcy, dlatego system może wyświetlić ostrzeżenie bezpieczeństwa. Pierwsza instalacja może też wymagać internetu do pobrania potrzebnych składników."
+          "Ta wersja zawiera instalatory dla Windows x64 i komputerów Mac z układem Apple. Przed aktualizacją całkowicie zamknij Chamii i wykonaj kopię zapasową ustawień.",
+          "Jeśli w systemie macOS używasz wersji v1.1.0-rc.3, pobierz i zainstaluj tę wersję ręcznie. Tamta wersja nie może zainstalować tej aktualizacji z poziomu aplikacji.",
+          "Instalator Windows nie instaluje, nie naprawia ani nie usuwa automatycznie sterownika FakerInput. W obsługiwanych systemach możesz w razie potrzeby zainstalować go w edytorze skrótów i zatwierdzić prośbę systemu Windows o uprawnienia.",
+          "Windows może ostrzec, że nie można zweryfikować wydawcy. Pierwsza instalacja może też wymagać internetu do pobrania potrzebnych składników. Pakiet macOS nie ma notarialnego potwierdzenia Apple, dlatego system może zablokować jego otwarcie.",
+          "Tej wersji nie sprawdzono w pełni na fizycznym pokrętle, przy instalacji sterownika ani z klawiszami Fn na prawdziwym Macu. Symulowane klawisze mogą nie działać we wszystkich aplikacjach."
         ]
       }
     ]
   },
   "cs": {
-    "summary": "Otočný ovladač funguje spolehlivěji při přepínání aplikací i ovládání nahrávání v Typeless.",
+    "summary": "Tato aktualizace přináší instalační balíčky pro Windows a macOS a zlepšuje přepínání aplikací otočným ovladačem, nahrávání v Typeless a zkratky s klávesou Fn v macOS.",
     "sections": [
       {
         "title": "Co se pro vás mění",
         "items": [
           "Opravili jsme chybu, kvůli které v seznamu akcí někdy chyběly vestavěné možnosti.",
           "První otočení otevře přepínač aplikací a vybere správnou aplikaci. Další otáčení nyní spolehlivěji posouvá výběr.",
-          "Když v rozšířeném režimu přiřadíte otočnému ovladači pravý Alt pro spuštění a zastavení nahrávání v Typeless, uvolnění klávesy se zpracuje spolehlivěji. Kompatibilitu se všemi aplikacemi nelze zaručit."
+          "Když v rozšířeném režimu přiřadíte otočnému ovladači pravý Alt pro spuštění a zastavení nahrávání v Typeless, uvolnění klávesy se zpracuje spolehlivěji. Kompatibilitu se všemi aplikacemi nelze zaručit.",
+          "V macOS mohou zkratky obsahovat klávesu Fn, a to i v kombinaci s jinými klávesami."
         ]
       },
       {
         "title": "Před instalací",
         "items": [
-          "Pouze Windows x64. Před aktualizací zcela ukončete Chamii a zálohujte nastavení.",
-          "Instalační program automaticky neinstaluje, neopravuje ani neodebírá ovladač FakerInput. V podporovaných systémech jej můžete podle potřeby nainstalovat v editoru zkratek a potvrdit žádost systému Windows o oprávnění.",
-          "Instalační balíček pro Windows nemá podpis vydavatele, takže systém může zobrazit bezpečnostní upozornění. První instalace může také vyžadovat internet pro doplnění potřebných součástí."
+          "Tato verze obsahuje instalační balíčky pro Windows x64 a Macy s čipem Apple. Před aktualizací zcela ukončete Chamii a zálohujte nastavení.",
+          "Pokud v macOS používáte verzi v1.1.0-rc.3, stáhněte a nainstalujte tuto verzi ručně. Starší verze nedokáže tuto aktualizaci nainstalovat přímo z aplikace.",
+          "Instalační program pro Windows automaticky neinstaluje, neopravuje ani neodebírá ovladač FakerInput. V podporovaných systémech jej můžete podle potřeby nainstalovat v editoru zkratek a potvrdit žádost systému Windows o oprávnění.",
+          "Windows může upozornit, že vydavatele nelze ověřit. První instalace může také vyžadovat internet pro doplnění potřebných součástí. Balíček pro macOS není notarizován společností Apple, takže systém může jeho otevření zablokovat.",
+          "Tato verze nebyla plně ověřena na skutečném otočném ovladači, při instalaci ovladače ani s klávesami Fn na skutečném Macu. Simulované klávesy nemusí fungovat ve všech aplikacích."
         ]
       }
     ]
   },
   "sv": {
-    "summary": "Vredet fungerar bättre när du växlar mellan appar och styr inspelning i Typeless.",
+    "summary": "Den här uppdateringen innehåller installationsfiler för Windows och macOS och förbättrar appväxling med vredet, inspelning i Typeless och Fn-kortkommandon på macOS.",
     "sections": [
       {
         "title": "Det här ändras för dig",
         "items": [
           "Ett fel som gjorde att inbyggda alternativ ibland saknades i åtgärdslistan har rättats.",
           "När du vrider första gången öppnas appväxlaren med rätt app markerad. Markeringen följer nu med bättre när du fortsätter att vrida.",
-          "Om du i utökat läge kopplar höger Alt till vredet för att starta och stoppa inspelning i Typeless hanteras tangentens uppsläpp säkrare. Kompatibilitet med alla appar kan inte garanteras."
+          "Om du i utökat läge kopplar höger Alt till vredet för att starta och stoppa inspelning i Typeless hanteras tangentens uppsläpp säkrare. Kompatibilitet med alla appar kan inte garanteras.",
+          "På macOS kan kortkommandon innehålla Fn, även tillsammans med andra tangenter."
         ]
       },
       {
         "title": "Innan du installerar",
         "items": [
-          "Endast Windows x64. Avsluta Chamii helt och säkerhetskopiera inställningarna före uppgraderingen.",
-          "Installationsprogrammet installerar, reparerar eller tar inte bort drivrutinen för FakerInput automatiskt. På system som stöds kan du vid behov installera den i kortkommandoredigeraren och godkänna behörighetsbegäran från Windows.",
-          "Windows-installationsfilen saknar utgivarsignatur, så systemet kan visa en säkerhetsvarning. Den första installationen kan också behöva internet för nödvändiga komponenter."
+          "Den här versionen innehåller installationsfiler för Windows x64 och Mac-datorer med Apple-chip. Avsluta Chamii helt och säkerhetskopiera inställningarna före uppgraderingen.",
+          "Om du använder v1.1.0-rc.3 på macOS ska du hämta och installera den här versionen manuellt. Den versionen kan inte installera uppdateringen inifrån appen.",
+          "Windows-installationsprogrammet installerar, reparerar eller tar inte bort drivrutinen för FakerInput automatiskt. På system som stöds kan du vid behov installera den i kortkommandoredigeraren och godkänna behörighetsbegäran från Windows.",
+          "Windows kan varna för att utgivaren inte kan verifieras. Den första installationen kan också behöva internet för nödvändiga komponenter. macOS-paketet är inte notariserat av Apple, så systemet kan blockera att det öppnas.",
+          "Den här versionen har inte kontrollerats fullt ut med ett fysiskt vred, installation av drivrutinen eller Fn-tangenter på en riktig Mac. Simulerade tangenter fungerar kanske inte i alla appar."
         ]
       }
     ]
   },
   "da": {
-    "summary": "Drejeknappen fungerer bedre, når du skifter app eller styrer optagelse i Typeless.",
+    "summary": "Denne opdatering indeholder installationsfiler til Windows og macOS og forbedrer appskift med drejeknappen, optagelse i Typeless og Fn-genveje på macOS.",
     "sections": [
       {
         "title": "Det ændrer sig for dig",
         "items": [
           "Vi har rettet en fejl, der betød, at indbyggede valg nogle gange manglede på handlingslisten.",
           "Første drej åbner appskifteren med den rigtige app markeret. Markeringen følger bedre med, når du drejer videre.",
-          "Hvis du i udvidet tilstand knytter højre Alt til drejeknappen for at starte og stoppe optagelse i Typeless, registreres det mere pålideligt, når tasten slippes. Vi kan ikke garantere kompatibilitet med alle apps."
+          "Hvis du i udvidet tilstand knytter højre Alt til drejeknappen for at starte og stoppe optagelse i Typeless, registreres det mere pålideligt, når tasten slippes. Vi kan ikke garantere kompatibilitet med alle apps.",
+          "På macOS kan genveje indeholde Fn, også sammen med andre taster."
         ]
       },
       {
         "title": "Før du installerer",
         "items": [
-          "Kun Windows x64. Luk Chamii helt, og sikkerhedskopiér dine indstillinger før opgradering.",
-          "Installationsprogrammet installerer, reparerer eller fjerner ikke automatisk FakerInput-driveren. På understøttede systemer kan du efter behov installere den i genvejseditoren og godkende anmodningen om tilladelse fra Windows.",
-          "Windows-installationsfilen har ingen udgiversignatur, så systemet kan vise en sikkerhedsadvarsel. Første installation kan også kræve internet til nødvendige komponenter."
+          "Denne version indeholder installationsfiler til Windows x64 og Mac-computere med Apple-chip. Luk Chamii helt, og sikkerhedskopiér dine indstillinger før opgradering.",
+          "Hvis du bruger v1.1.0-rc.3 på macOS, skal du hente og installere denne version manuelt. Den version kan ikke installere opdateringen inde fra appen.",
+          "Windows-installationsprogrammet installerer, reparerer eller fjerner ikke automatisk FakerInput-driveren. På understøttede systemer kan du efter behov installere den i genvejseditoren og godkende anmodningen om tilladelse fra Windows.",
+          "Windows kan advare om, at udgiveren ikke kan bekræftes. Første installation kan også kræve internet til nødvendige komponenter. macOS-pakken er ikke notariseret af Apple, så systemet kan blokere, at den åbnes.",
+          "Denne version er ikke fuldt kontrolleret med en fysisk drejeknap, installation af driveren eller Fn-taster på en rigtig Mac. Simulerede taster virker muligvis ikke i alle apps."
         ]
       }
     ]
   },
   "nb": {
-    "summary": "Dreieknappen fungerer bedre når du bytter app eller styrer opptak i Typeless.",
+    "summary": "Denne oppdateringen inneholder installasjonsfiler for Windows og macOS og forbedrer appbytte med dreieknappen, opptak i Typeless og Fn-snarveier på macOS.",
     "sections": [
       {
         "title": "Dette endres for deg",
         "items": [
           "Vi har rettet en feil som gjorde at innebygde valg noen ganger manglet i handlingslisten.",
           "Første gang du vrir på knappen, åpnes appveksleren med riktig app valgt. Markeringen følger bedre med når du vrir videre.",
-          "Hvis du i utvidet modus tilordner høyre Alt til dreieknappen for å starte og stoppe opptak i Typeless, registreres det mer pålitelig når tasten slippes. Vi kan ikke garantere kompatibilitet med alle apper."
+          "Hvis du i utvidet modus tilordner høyre Alt til dreieknappen for å starte og stoppe opptak i Typeless, registreres det mer pålitelig når tasten slippes. Vi kan ikke garantere kompatibilitet med alle apper.",
+          "På macOS kan snarveier inneholde Fn, også sammen med andre taster."
         ]
       },
       {
         "title": "Før du installerer",
         "items": [
-          "Kun Windows x64. Avslutt Chamii helt og ta sikkerhetskopi av innstillingene før oppgradering.",
-          "Installasjonsprogrammet installerer, reparerer eller fjerner ikke FakerInput-driveren automatisk. På støttede systemer kan du ved behov installere den i snarveisredigereren og godkjenne forespørselen om tillatelse fra Windows.",
-          "Windows-installasjonsfilen mangler utgiversignatur, så systemet kan vise en sikkerhetsadvarsel. Første installasjon kan også trenge internett for nødvendige komponenter."
+          "Denne versjonen inneholder installasjonsfiler for Windows x64 og Mac-maskiner med Apple-brikke. Avslutt Chamii helt og ta sikkerhetskopi av innstillingene før oppgradering.",
+          "Hvis du bruker v1.1.0-rc.3 på macOS, må du laste ned og installere denne versjonen manuelt. Den versjonen kan ikke installere oppdateringen fra selve appen.",
+          "Windows-installasjonsprogrammet installerer, reparerer eller fjerner ikke FakerInput-driveren automatisk. På støttede systemer kan du ved behov installere den i snarveisredigereren og godkjenne forespørselen om tillatelse fra Windows.",
+          "Windows kan advare om at utgiveren ikke kan bekreftes. Første installasjon kan også trenge internett for nødvendige komponenter. macOS-pakken er ikke notarisert av Apple, så systemet kan blokkere at den åpnes.",
+          "Denne versjonen er ikke fullt kontrollert med en fysisk dreieknapp, installasjon av driveren eller Fn-taster på en ekte Mac. Simulerte taster virker kanskje ikke i alle apper."
         ]
       }
     ]
   },
   "fi": {
-    "summary": "Kiertosäädin toimii luotettavammin, kun vaihdat sovellusta tai ohjaat tallennusta Typelessissa.",
+    "summary": "Tämä päivitys sisältää asennuspaketit Windowsille ja macOS:lle sekä parantaa sovellusten vaihtoa kiertosäätimellä, tallennusta Typelessissa ja Fn-pikanäppäimiä macOS:ssä.",
     "sections": [
       {
         "title": "Mikä muuttuu käytössä",
         "items": [
           "Korjasimme virheen, jonka vuoksi toimintoluettelosta puuttui joskus valmiita vaihtoehtoja.",
           "Ensimmäinen kierto avaa sovelluksen vaihtajan ja valitsee oikean sovelluksen. Valinta seuraa kiertoa entistä paremmin, kun jatkat kiertämistä.",
-          "Kun liität tehostetussa tilassa oikean Alt-näppäimen kiertosäätimeen Typelessin tallennuksen aloittamista ja lopettamista varten, näppäimen vapautus käsitellään luotettavammin. Yhteensopivuutta kaikkien sovellusten kanssa ei taata."
+          "Kun liität tehostetussa tilassa oikean Alt-näppäimen kiertosäätimeen Typelessin tallennuksen aloittamista ja lopettamista varten, näppäimen vapautus käsitellään luotettavammin. Yhteensopivuutta kaikkien sovellusten kanssa ei taata.",
+          "macOS:ssä pikanäppäimiin voi sisältyä Fn-näppäin, myös yhdessä muiden näppäinten kanssa."
         ]
       },
       {
         "title": "Ennen asentamista",
         "items": [
-          "Vain Windows x64. Sulje Chamii kokonaan ja varmuuskopioi asetukset ennen päivitystä.",
-          "Asennusohjelma ei automaattisesti asenna, korjaa eikä poista FakerInput-ohjainta. Tuetuissa järjestelmissä voit tarvittaessa asentaa sen pikanäppäinmuokkaimessa ja hyväksyä Windowsin lupapyynnön.",
-          "Windows-asennuspaketissa ei ole julkaisijan allekirjoitusta, joten järjestelmä voi näyttää suojausvaroituksen. Ensiasennus voi myös tarvita internetyhteyttä tarvittavien osien asentamiseen."
+          "Tämä versio sisältää asennuspaketit Windows x64 -koneille ja Apple-sirulla varustetuille Maceille. Sulje Chamii kokonaan ja varmuuskopioi asetukset ennen päivitystä.",
+          "Jos käytät macOS:ssä versiota v1.1.0-rc.3, lataa ja asenna tämä versio käsin. Kyseinen versio ei pysty asentamaan tätä päivitystä sovelluksen sisältä.",
+          "Windows-asennusohjelma ei automaattisesti asenna, korjaa eikä poista FakerInput-ohjainta. Tuetuissa järjestelmissä voit tarvittaessa asentaa sen pikanäppäinmuokkaimessa ja hyväksyä Windowsin lupapyynnön.",
+          "Windows voi ilmoittaa, ettei julkaisijaa voida vahvistaa. Ensiasennus voi myös tarvita internetyhteyttä tarvittavien osien asentamiseen. macOS-pakettia ei ole notarioitu Applen toimesta, joten järjestelmä voi estää sen avaamisen.",
+          "Tätä versiota ei ole täysin tarkistettu fyysisellä kiertosäätimellä, ohjaimen asennuksella eikä Fn-näppäimillä oikealla Macilla. Simuloidut näppäimet eivät välttämättä toimi kaikissa sovelluksissa."
         ]
       }
     ]
   },
   "el": {
-    "summary": "Ο περιστροφικός διακόπτης λειτουργεί καλύτερα στην εναλλαγή εφαρμογών και στον έλεγχο της εγγραφής στο Typeless.",
+    "summary": "Αυτή η ενημέρωση παρέχει προγράμματα εγκατάστασης για Windows και macOS και βελτιώνει την εναλλαγή εφαρμογών με τον περιστροφικό διακόπτη, την εγγραφή στο Typeless και τις συντομεύσεις Fn στο macOS.",
     "sections": [
       {
         "title": "Τι αλλάζει για εσάς",
         "items": [
           "Διορθώθηκε ένα πρόβλημα που μερικές φορές έκρυβε ενσωματωμένες επιλογές από τη λίστα ενεργειών.",
           "Η πρώτη περιστροφή ανοίγει την εναλλαγή εφαρμογών με επιλεγμένη τη σωστή εφαρμογή. Η επιλογή ακολουθεί πιο αξιόπιστα τις επόμενες περιστροφές.",
-          "Στην ενισχυμένη λειτουργία, αν αντιστοιχίσετε το δεξί Alt στον διακόπτη για έναρξη και διακοπή της εγγραφής στο Typeless, η απελευθέρωση του πλήκτρου αναγνωρίζεται πιο αξιόπιστα. Δεν εγγυόμαστε συμβατότητα με όλες τις εφαρμογές."
+          "Στην ενισχυμένη λειτουργία, αν αντιστοιχίσετε το δεξί Alt στον διακόπτη για έναρξη και διακοπή της εγγραφής στο Typeless, η απελευθέρωση του πλήκτρου αναγνωρίζεται πιο αξιόπιστα. Δεν εγγυόμαστε συμβατότητα με όλες τις εφαρμογές.",
+          "Στο macOS, οι συντομεύσεις μπορούν να περιλαμβάνουν το Fn, ακόμη και σε συνδυασμό με άλλα πλήκτρα."
         ]
       },
       {
         "title": "Πριν από την εγκατάσταση",
         "items": [
-          "Μόνο για Windows x64. Πριν από την αναβάθμιση, κλείστε εντελώς το Chamii και δημιουργήστε αντίγραφο ασφαλείας των ρυθμίσεων.",
-          "Το πρόγραμμα εγκατάστασης δεν εγκαθιστά, δεν επιδιορθώνει ούτε καταργεί αυτόματα το πρόγραμμα οδήγησης FakerInput. Σε υποστηριζόμενα συστήματα, αν χρειάζεται, μπορείτε να το εγκαταστήσετε από την επεξεργασία συντομεύσεων και να εγκρίνετε το αίτημα άδειας των Windows.",
-          "Το πρόγραμμα εγκατάστασης Windows δεν έχει υπογραφή εκδότη, επομένως το σύστημα μπορεί να εμφανίσει προειδοποίηση ασφαλείας. Η πρώτη εγκατάσταση ενδέχεται να χρειάζεται σύνδεση στο διαδίκτυο για απαραίτητα στοιχεία."
+          "Αυτή η έκδοση παρέχει προγράμματα εγκατάστασης για Windows x64 και Mac με επεξεργαστή Apple. Πριν από την αναβάθμιση, κλείστε εντελώς το Chamii και δημιουργήστε αντίγραφο ασφαλείας των ρυθμίσεων.",
+          "Αν στο macOS χρησιμοποιείτε την έκδοση v1.1.0-rc.3, κατεβάστε και εγκαταστήστε αυτή την έκδοση χειροκίνητα. Εκείνη η έκδοση δεν μπορεί να εγκαταστήσει αυτή την ενημέρωση μέσα από την εφαρμογή.",
+          "Το πρόγραμμα εγκατάστασης των Windows δεν εγκαθιστά, δεν επιδιορθώνει ούτε καταργεί αυτόματα το πρόγραμμα οδήγησης FakerInput. Σε υποστηριζόμενα συστήματα, αν χρειάζεται, μπορείτε να το εγκαταστήσετε από την επεξεργασία συντομεύσεων και να εγκρίνετε το αίτημα άδειας των Windows.",
+          "Τα Windows μπορεί να προειδοποιήσουν ότι δεν είναι δυνατή η επαλήθευση του εκδότη. Η πρώτη εγκατάσταση ενδέχεται να χρειάζεται σύνδεση στο διαδίκτυο για απαραίτητα στοιχεία. Το πακέτο macOS δεν έχει επικυρωθεί από την Apple, επομένως το σύστημα μπορεί να εμποδίσει το άνοιγμά του.",
+          "Αυτή η έκδοση δεν ελέγχθηκε πλήρως με φυσικό περιστροφικό διακόπτη, εγκατάσταση του προγράμματος οδήγησης ή πλήκτρα Fn σε πραγματικό Mac. Τα προσομοιωμένα πλήκτρα ενδέχεται να μην λειτουργούν σε όλες τις εφαρμογές."
         ]
       }
     ]
   },
   "ro": {
-    "summary": "Butonul rotativ răspunde mai bine când comuți între aplicații sau controlezi înregistrarea în Typeless.",
+    "summary": "Această actualizare include programe de instalare pentru Windows și macOS și îmbunătățește comutarea aplicațiilor cu butonul rotativ, înregistrarea în Typeless și scurtăturile cu Fn pe macOS.",
     "sections": [
       {
         "title": "Ce se schimbă pentru tine",
         "items": [
           "Am remediat o problemă din cauza căreia unele opțiuni integrate lipseau uneori din lista de acțiuni.",
           "Prima rotire deschide selectorul de aplicații cu aplicația corectă selectată. Selecția răspunde mai bine la rotirile următoare.",
-          "În modul îmbunătățit, dacă atribui butonului rotativ tasta Alt din dreapta pentru a porni sau opri înregistrarea în Typeless, eliberarea tastei este detectată mai precis. Compatibilitatea cu toate aplicațiile nu este garantată."
+          "În modul îmbunătățit, dacă atribui butonului rotativ tasta Alt din dreapta pentru a porni sau opri înregistrarea în Typeless, eliberarea tastei este detectată mai precis. Compatibilitatea cu toate aplicațiile nu este garantată.",
+          "Pe macOS, scurtăturile pot include tasta Fn, inclusiv în combinație cu alte taste."
         ]
       },
       {
         "title": "Înainte de instalare",
         "items": [
-          "Doar pentru Windows x64. Înainte de actualizare, închide complet Chamii și fă o copie de rezervă a setărilor.",
-          "Programul de instalare nu instalează, nu repară și nu elimină automat driverul FakerInput. Pe sistemele acceptate, îl poți instala la nevoie din editorul de comenzi rapide, aprobând cererea de permisiune din Windows.",
-          "Programul de instalare Windows nu are semnătura editorului, deci sistemul poate afișa un avertisment de securitate. Prima instalare poate avea nevoie și de internet pentru componentele necesare."
+          "Această versiune include programe de instalare pentru Windows x64 și Mac-uri cu cip Apple. Înainte de actualizare, închide complet Chamii și fă o copie de rezervă a setărilor.",
+          "Dacă pe macOS folosești v1.1.0-rc.3, descarcă și instalează această versiune manual. Versiunea respectivă nu poate instala această actualizare din aplicație.",
+          "Programul de instalare Windows nu instalează, nu repară și nu elimină automat driverul FakerInput. Pe sistemele acceptate, îl poți instala la nevoie din editorul de comenzi rapide, aprobând cererea de permisiune din Windows.",
+          "Windows poate avertiza că editorul nu poate fi verificat. Prima instalare poate avea nevoie și de internet pentru componentele necesare. Pachetul macOS nu este notarizat de Apple, deci sistemul poate bloca deschiderea lui.",
+          "Această versiune nu a fost verificată complet cu un buton rotativ fizic, instalarea driverului sau tastele Fn pe un Mac real. Tastele simulate pot să nu funcționeze în toate aplicațiile."
         ]
       }
     ]
   },
   "hu": {
-    "summary": "A forgatógomb megbízhatóbban működik alkalmazásváltáskor és a Typeless felvételeinek vezérlésekor.",
+    "summary": "Ez a frissítés Windows- és macOS-telepítőt tartalmaz, és javítja a forgatógombos alkalmazásváltást, a Typeless felvételét, valamint a macOS Fn-billentyűparancsait.",
     "sections": [
       {
         "title": "Mi változik a használat során",
         "items": [
           "Javítottuk a hibát, amely miatt néha hiányoztak beépített lehetőségek a műveletlistából.",
           "Az első elfordításkor az alkalmazásváltó a megfelelő alkalmazást jelöli ki. A kijelölés pontosabban követi a további elfordításokat.",
-          "Ha bővített módban a jobb Alt billentyűt rendeli a forgatógombhoz a Typeless felvételének indításához és leállításához, a rendszer megbízhatóbban kezeli a billentyű felengedését. Nem garantálható a kompatibilitás minden alkalmazással."
+          "Ha bővített módban a jobb Alt billentyűt rendeli a forgatógombhoz a Typeless felvételének indításához és leállításához, a rendszer megbízhatóbban kezeli a billentyű felengedését. Nem garantálható a kompatibilitás minden alkalmazással.",
+          "macOS rendszeren a billentyűparancsok tartalmazhatják az Fn billentyűt, más billentyűkkel együtt is."
         ]
       },
       {
         "title": "Telepítés előtt",
         "items": [
-          "Csak Windows x64 rendszeren. Frissítés előtt lépjen ki teljesen a Chamii alkalmazásból, és készítsen biztonsági másolatot a beállításokról.",
-          "A telepítő nem telepíti, nem javítja és nem távolítja el automatikusan a FakerInput illesztőprogramot. Támogatott rendszereken szükség esetén a gyorsbillentyű-szerkesztőből telepítheti a Windows engedélykérésének jóváhagyásával.",
-          "A Windows-telepítőnek nincs kiadói aláírása, ezért a rendszer biztonsági figyelmeztetést jeleníthet meg. Az első telepítéshez internetkapcsolat is szükséges lehet a hiányzó összetevők telepítéséhez."
+          "Ez a verzió telepítőt tartalmaz Windows x64 rendszerhez és Apple chipes Macekhez. Frissítés előtt lépjen ki teljesen a Chamii alkalmazásból, és készítsen biztonsági másolatot a beállításokról.",
+          "Ha macOS rendszeren a v1.1.0-rc.3 verziót használja, töltse le és telepítse ezt a verziót kézzel. Az a verzió nem tudja az alkalmazásból telepíteni ezt a frissítést.",
+          "A Windows-telepítő nem telepíti, nem javítja és nem távolítja el automatikusan a FakerInput illesztőprogramot. Támogatott rendszereken szükség esetén a gyorsbillentyű-szerkesztőből telepítheti a Windows engedélykérésének jóváhagyásával.",
+          "A Windows figyelmeztethet, hogy a kiadó nem ellenőrizhető. Az első telepítéshez internetkapcsolat is szükséges lehet a hiányzó összetevők telepítéséhez. A macOS-csomagot az Apple nem hitelesítette, ezért a rendszer megakadályozhatja a megnyitását.",
+          "Ezt a verziót nem ellenőriztük teljesen fizikai forgatógombbal, az illesztőprogram telepítésével vagy Fn-billentyűkkel valódi Macen. A szimulált billentyűk nem feltétlenül működnek minden alkalmazásban."
         ]
       }
     ]
   },
   "uk": {
-    "summary": "Поворотний регулятор надійніше перемикає програми й керує записом у Typeless.",
+    "summary": "Це оновлення містить інсталятори для Windows і macOS та покращує перемикання програм поворотним регулятором, запис у Typeless і сполучення з клавішею Fn у macOS.",
     "sections": [
       {
         "title": "Що змінюється для вас",
         "items": [
           "Виправлено помилку, через яку в списку дій іноді бракувало вбудованих варіантів.",
           "Перший поворот відкриває перемикач програм і вибирає потрібну програму. Подальші повороти надійніше змінюють вибір.",
-          "Якщо в розширеному режимі призначити регулятору правий Alt для початку й зупинки запису в Typeless, відпускання клавіші обробляється надійніше. Сумісність з усіма програмами не гарантовано."
+          "Якщо в розширеному режимі призначити регулятору правий Alt для початку й зупинки запису в Typeless, відпускання клавіші обробляється надійніше. Сумісність з усіма програмами не гарантовано.",
+          "У macOS сполучення клавіш можуть містити Fn, зокрема разом з іншими клавішами."
         ]
       },
       {
         "title": "Перед установленням",
         "items": [
-          "Лише для Windows x64. Перед оновленням повністю закрийте Chamii та створіть резервну копію налаштувань.",
-          "Інсталятор автоматично не встановлює, не відновлює й не видаляє драйвер FakerInput. У підтримуваних системах за потреби можна встановити його в редакторі сполучень клавіш і підтвердити запит Windows на надання дозволу.",
-          "Інсталятор Windows не має підпису видавця, тому система може показати попередження безпеки. Перше встановлення також може потребувати інтернету для додавання необхідних компонентів."
+          "Ця версія містить інсталятори для Windows x64 і Mac із чипом Apple. Перед оновленням повністю закрийте Chamii та створіть резервну копію налаштувань.",
+          "Якщо в macOS ви користуєтеся версією v1.1.0-rc.3, завантажте й установіть цю версію вручну. Та версія не може встановити це оновлення з самої програми.",
+          "Інсталятор Windows автоматично не встановлює, не відновлює й не видаляє драйвер FakerInput. У підтримуваних системах за потреби можна встановити його в редакторі сполучень клавіш і підтвердити запит Windows на надання дозволу.",
+          "Windows може попередити, що видавця не вдалося перевірити. Перше встановлення також може потребувати інтернету для додавання необхідних компонентів. Пакет macOS не нотаріально засвідчений Apple, тому система може заблокувати його відкриття.",
+          "Цю версію не перевірено повністю на фізичному поворотному регуляторі, під час установлення драйвера чи з клавішами Fn на справжньому Mac. Імітовані клавіші можуть не працювати в усіх програмах."
         ]
       }
     ]
   },
   "ru": {
-    "summary": "Поворотный регулятор надёжнее переключает приложения и управляет записью в Typeless.",
+    "summary": "Это обновление содержит установщики для Windows и macOS и улучшает переключение приложений поворотным регулятором, запись в Typeless и сочетания с клавишей Fn в macOS.",
     "sections": [
       {
         "title": "Что изменится для вас",
         "items": [
           "Исправлена ошибка, из-за которой в списке действий иногда не было некоторых встроенных вариантов.",
           "При первом повороте открывается переключатель приложений и выделяется нужное приложение. При дальнейших поворотах выделение перемещается более предсказуемо.",
-          "Если в расширенном режиме назначить регулятору правый Alt для запуска и остановки записи в Typeless, отпускание клавиши обрабатывается надёжнее. Совместимость со всеми приложениями не гарантируется."
+          "Если в расширенном режиме назначить регулятору правый Alt для запуска и остановки записи в Typeless, отпускание клавиши обрабатывается надёжнее. Совместимость со всеми приложениями не гарантируется.",
+          "В macOS сочетания клавиш могут включать Fn, в том числе вместе с другими клавишами."
         ]
       },
       {
         "title": "Перед установкой",
         "items": [
-          "Только для Windows x64. Перед обновлением полностью закройте Chamii и создайте резервную копию настроек.",
-          "Установщик не устанавливает, не восстанавливает и не удаляет драйвер FakerInput автоматически. В поддерживаемых системах при необходимости его можно установить в редакторе сочетаний клавиш, подтвердив запрос разрешения Windows.",
-          "Установщик Windows не имеет подписи издателя, поэтому система может показать предупреждение безопасности. Первая установка также может потребовать интернет для добавления необходимых компонентов."
+          "Эта версия содержит установщики для Windows x64 и Mac с чипом Apple. Перед обновлением полностью закройте Chamii и создайте резервную копию настроек.",
+          "Если в macOS вы используете версию v1.1.0-rc.3, скачайте и установите эту версию вручную. Та версия не может установить это обновление из самого приложения.",
+          "Установщик Windows не устанавливает, не восстанавливает и не удаляет драйвер FakerInput автоматически. В поддерживаемых системах при необходимости его можно установить в редакторе сочетаний клавиш, подтвердив запрос разрешения Windows.",
+          "Windows может предупредить, что издателя не удалось проверить. Первая установка также может потребовать интернет для добавления необходимых компонентов. Пакет macOS не нотариально заверен Apple, поэтому система может заблокировать его открытие.",
+          "Эту версию не проверили полностью на физическом поворотном регуляторе, при установке драйвера и с клавишами Fn на настоящем Mac. Имитированные клавиши могут работать не во всех приложениях."
         ]
       }
     ]
   },
   "tr": {
-    "summary": "Döner düğme, uygulamalar arasında geçiş yaparken ve Typeless kaydını kontrol ederken daha güvenilir çalışıyor.",
+    "summary": "Bu güncelleme Windows ve macOS yükleyicilerini sunar; döner düğmeyle uygulama geçişini, Typeless kaydını ve macOS üzerindeki Fn kısayollarını iyileştirir.",
     "sections": [
       {
         "title": "Sizin için neler değişiyor",
         "items": [
           "Bazı yerleşik seçeneklerin zaman zaman eylem listesinde görünmemesine yol açan sorun giderildi.",
           "Düğmeyi ilk çevirdiğinizde uygulama değiştirici doğru uygulama seçili olarak açılır. Çevirmeye devam ettiğinizde seçim daha tutarlı şekilde değişir.",
-          "Gelişmiş modda Typeless kaydını başlatmak ve durdurmak için döner düğmeye sağ Alt tuşunu atarsanız tuşun bırakılması daha güvenilir biçimde algılanır. Tüm uygulamalarla uyumluluk garanti edilmez."
+          "Gelişmiş modda Typeless kaydını başlatmak ve durdurmak için döner düğmeye sağ Alt tuşunu atarsanız tuşun bırakılması daha güvenilir biçimde algılanır. Tüm uygulamalarla uyumluluk garanti edilmez.",
+          "macOS üzerinde kısayollar Fn tuşunu içerebilir; Fn diğer tuşlarla birlikte de kullanılabilir."
         ]
       },
       {
         "title": "Yüklemeden önce",
         "items": [
-          "Yalnızca Windows x64 için. Yükseltmeden önce Chamii’yi tamamen kapatın ve ayarlarınızı yedekleyin.",
-          "Yükleyici FakerInput sürücüsünü otomatik olarak yüklemez, onarmaz veya kaldırmaz. Desteklenen sistemlerde gerekirse kısayol düzenleyicisinden yüklemeyi başlatıp Windows izin isteğini onaylayabilirsiniz.",
-          "Windows yükleyicisinde yayıncı imzası bulunmadığı için sistem bir güvenlik uyarısı gösterebilir. İlk yükleme, gerekli bileşenler için internet bağlantısı da gerektirebilir."
+          "Bu sürüm Windows x64 ve Apple çipli Mac için yükleyiciler sunar. Yükseltmeden önce Chamii’yi tamamen kapatın ve ayarlarınızı yedekleyin.",
+          "macOS üzerinde v1.1.0-rc.3 kullanıyorsanız bu sürümü indirip elle yükleyin. O sürüm bu güncellemeyi uygulamanın içinden yükleyemez.",
+          "Windows yükleyicisi FakerInput sürücüsünü otomatik olarak yüklemez, onarmaz veya kaldırmaz. Desteklenen sistemlerde gerekirse kısayol düzenleyicisinden yüklemeyi başlatıp Windows izin isteğini onaylayabilirsiniz.",
+          "Windows, yayıncının doğrulanamadığını bildirebilir. İlk yükleme, gerekli bileşenler için internet bağlantısı da gerektirebilir. macOS paketi Apple tarafından noter onaylı değildir, bu yüzden sistem açılmasını engelleyebilir.",
+          "Bu sürüm fiziksel döner düğme, sürücü yüklemesi veya gerçek bir Mac üzerindeki Fn tuşlarıyla tam olarak doğrulanmadı. Benzetilen tuşlar her uygulamada çalışmayabilir."
         ]
       }
     ]
