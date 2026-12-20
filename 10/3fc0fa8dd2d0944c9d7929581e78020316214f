@@ -1,0 +1,24 @@
+scripts/site.test.mjs
+  s_91c516207bb9f2::t_ad01a5dd8d009b 158,161
+  s_91c516207bb9f2::t_18db5b67d2a0c2 159
+  s_91c516207bb9f2::t_e276fb38f43054 152-157,162-164
+  s_91c516207bb9f2::t_53f82fefb18190 160
+docs/releases/v1.1.0-rc.6.json
+  s_91c516207bb9f2::t_958aa809499afd 1-548
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "103fc0fa8dd2d0944c9d7929581e78020316214f",
+  "prompts": {},
+  "sessions": {
+    "s_91c516207bb9f2": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "c463026f-9b56-4bbd-9418-528335858509",
+        "model": "unknown"
+      },
+      "human_author": "misaya <xufenghui@126.com>"
+    }
+  }
+}
