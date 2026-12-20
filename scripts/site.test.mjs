@@ -149,6 +149,19 @@ test('reader-friendly notes cover all languages and preserve installation warnin
   assert.throws(() => validateUserNotes(copied), /Untranslated/);
 });
 
+test('RC6 notes cover every language and retain release-specific guidance', () => {
+  const rc5 = JSON.parse(readFileSync(new URL('../docs/releases/v1.1.0-rc.5.json', import.meta.url), 'utf8'));
+  const rc6 = JSON.parse(readFileSync(new URL('../docs/releases/v1.1.0-rc.6.json', import.meta.url), 'utf8'));
+  validateUserNotes(rc6);
+  for (const [code, entry] of Object.entries(rc6)) {
+    assert.notEqual(entry.summary, rc5[code].summary, `${code}: RC6 needs its own summary`);
+  }
+  const english = JSON.stringify(rc6.en).toLowerCase();
+  for (const term of ['windows', 'macos', 'v1.1.0-rc.3', 'fn', 'typeless', 'fakerinput', 'webview2', 'developer id', '10 minutes', 'real user data', 'physical dial']) {
+    assert.ok(english.includes(term), `English RC6 notes missing ${term}`);
+  }
+});
+
 test('the page has no repository navigation or GitHub-directed error messages', () => {
   const html = readFileSync(new URL('../src/site/index.html', import.meta.url), 'utf8');
   assert.doesNotMatch(html, /href=["']https:\/\/github\.com/);

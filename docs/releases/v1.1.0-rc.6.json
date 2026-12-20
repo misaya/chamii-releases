@@ -1,0 +1,548 @@
+{
+  "zh-CN": {
+    "summary": "RC6 汇集自 Windows RC4 和 macOS RC3 以来的改进，涉及动作、旋钮、Fn 快捷键和开发用语音输入。",
+    "sections": [
+      {
+        "title": "用起来有哪些变化",
+        "items": [
+          "修复动作列表中部分内置选项缺失的问题。",
+          "旋钮首次打开应用切换器时的选择以及继续旋转时的切换得到改善。",
+          "增强模式下，停止防连发前会处理待释放的按键；使用右 Alt 控制 Typeless 录音时，松键更可靠。",
+          "macOS 软件映射支持将 Fn 单独或与其他按键组合设为快捷键。",
+          "语音输入使用 Chamii 开发环境登录和开发用转写服务：需要登录及服务端授权，单次录音最长 10 分钟。"
+        ]
+      },
+      {
+        "title": "安装前请留意",
+        "items": [
+          "目标平台为 Windows x64 和 Apple 芯片 Mac。升级前请完全退出 Chamii，备份设置；旧版读取新配置尚未验证。",
+          "macOS v1.1.0-rc.3 无法通过应用内更新安装本版，请手动下载安装。",
+          "Windows 安装程序不会自动安装、修复或卸载 FakerInput；支持的系统可在快捷键编辑器中按提示授权安装。",
+          "Windows 安装包未签名，可能提示无法验证发布者，首次安装可能需要联网安装 WebView2。macOS 包没有 Developer ID 签名或 Apple 公证，系统可能阻止打开。",
+          "实体旋钮、驱动安装、Typeless 联动和实体 Mac 的 Fn 尚未完成验收；模拟按键不保证被所有应用识别。",
+          "语音仅供开发联调，真实语音转写尚未验收；不要上传真实用户资料或敏感录音。升级后如登录失效，请重新登录。"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "summary": "RC6 brings together changes since Windows RC4 and macOS RC3, covering actions, dial controls, Fn shortcuts and development voice input.",
+    "sections": [
+      {
+        "title": "What changes for you",
+        "items": [
+          "A fix restores built-in choices that could be missing from the action list.",
+          "The dial's initial app-switcher selection and subsequent turns have been improved.",
+          "Enhanced mode handles a pending key release before stopping rapid-fire; releasing right Alt when controlling Typeless recording is more reliable.",
+          "On macOS, software mappings support Fn on its own or combined with other keys.",
+          "Voice input uses the Chamii development sign-in and a development transcription service. Sign-in and server authorization are required; recordings are limited to 10 minutes."
+        ]
+      },
+      {
+        "title": "Before you install",
+        "items": [
+          "The target platforms are Windows x64 and Apple silicon Macs. Quit Chamii completely and back up settings before upgrading; older versions reading the new configuration have not been verified.",
+          "On macOS v1.1.0-rc.3, download and install this version manually; the in-app updater cannot install it.",
+          "The Windows installer does not automatically install, repair or remove FakerInput. On supported systems, install it from the shortcut editor and approve the Windows prompt if needed.",
+          "The Windows installer is unsigned and may show an unverified-publisher warning; first installation may need internet access for WebView2. The macOS package has no Developer ID signature or Apple notarization and may be blocked.",
+          "Physical dial, driver installation, Typeless integration and Fn on a real Mac have not completed acceptance testing. Simulated keys may not be recognized by every app.",
+          "Voice is for development testing only, and real speech transcription has not completed acceptance testing. Do not upload real user data or sensitive recordings. Sign in again if your session expires after upgrading."
+        ]
+      }
+    ]
+  },
+  "de": {
+    "summary": "RC6 bündelt Änderungen seit Windows RC4 und macOS RC3: Aktionen, Drehregler, Fn-Kurzbefehle und Spracheingabe für die Entwicklung.",
+    "sections": [
+      {
+        "title": "Was sich ändert",
+        "items": [
+          "Ein Fehler mit fehlenden integrierten Optionen in der Aktionsliste wurde behoben.",
+          "Die erste Auswahl im App-Umschalter und das Weiterdrehen des Reglers wurden verbessert.",
+          "Im erweiterten Modus wird ein ausstehendes Loslassen vor dem Stoppen der Wiederholung verarbeitet; rechte Alt-Taste für Typeless-Aufnahmen lässt sich zuverlässiger loslassen.",
+          "Die Software-Zuordnung unter macOS unterstützt Fn allein und in Kombination mit anderen Tasten.",
+          "Spracheingabe nutzt die Chamii-Entwicklungsanmeldung und einen Entwicklungsdienst zur Transkription. Anmeldung und Serverfreigabe sind nötig; Aufnahmen dauern höchstens 10 Minuten."
+        ]
+      },
+      {
+        "title": "Vor der Installation",
+        "items": [
+          "Zielplattformen sind Windows x64 und Macs mit Apple-Chip. Chamii vollständig beenden und Einstellungen sichern; das Lesen neuer Konfigurationen durch ältere Versionen wurde nicht geprüft.",
+          "Unter macOS v1.1.0-rc.3 diese Version manuell herunterladen und installieren; die Aktualisierung in der App funktioniert dafür nicht.",
+          "Das Windows-Installationsprogramm installiert, repariert oder entfernt FakerInput nicht automatisch. Bei Bedarf auf unterstützten Systemen im Kurzbefehleditor installieren und Windows zustimmen.",
+          "Das Windows-Paket ist unsigniert und kann eine Herausgeberwarnung auslösen; die Erstinstallation kann Internet für WebView2 benötigen. Das macOS-Paket hat weder Developer-ID-Signatur noch Apple-Notarisierung und kann blockiert werden.",
+          "Abnahmetests mit physischem Regler, Treiberinstallation, Typeless und Fn auf einem echten Mac stehen aus. Simulierte Tasten funktionieren möglicherweise nicht in jeder App.",
+          "Sprache ist nur für Entwicklungstests; echte Transkription wurde noch nicht abgenommen. Keine echten Nutzerdaten oder vertraulichen Aufnahmen hochladen. Bei abgelaufener Sitzung erneut anmelden."
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "summary": "RC6 rassemble les changements depuis Windows RC4 et macOS RC3 : actions, molette, raccourcis Fn et saisie vocale de développement.",
+    "sections": [
+      {
+        "title": "Ce qui change",
+        "items": [
+          "Les options intégrées qui pouvaient manquer dans la liste des actions ont été rétablies.",
+          "La sélection initiale du sélecteur d’applications et les rotations suivantes de la molette ont été améliorées.",
+          "En mode amélioré, un relâchement en attente est traité avant l’arrêt de la répétition ; le relâchement d’Alt droite pour l’enregistrement Typeless est plus fiable.",
+          "Sur macOS, les affectations logicielles acceptent Fn seul ou associé à d’autres touches.",
+          "La saisie vocale utilise la connexion Chamii de développement et un service de transcription de développement. Connexion et autorisation serveur sont nécessaires ; chaque enregistrement est limité à 10 minutes."
+        ]
+      },
+      {
+        "title": "Avant l’installation",
+        "items": [
+          "Plateformes visées : Windows x64 et Mac à puce Apple. Quittez complètement Chamii et sauvegardez les réglages ; la lecture de la nouvelle configuration par les anciennes versions n’a pas été vérifiée.",
+          "Avec macOS v1.1.0-rc.3, téléchargez et installez cette version manuellement ; la mise à jour dans l’application ne peut pas l’installer.",
+          "L’installateur Windows n’installe, ne répare et ne supprime pas automatiquement FakerInput. Si nécessaire, installez-le sur un système compatible depuis l’éditeur de raccourcis et autorisez Windows.",
+          "L’installateur Windows n’est pas signé et peut afficher un avertissement d’éditeur ; une connexion Internet peut être nécessaire pour WebView2. Le paquet macOS n’a ni signature Developer ID ni notarisation Apple et peut être bloqué.",
+          "La validation reste à faire avec une molette physique, l’installation du pilote, Typeless et Fn sur un vrai Mac. Les touches simulées peuvent ne pas être reconnues partout.",
+          "La voix sert uniquement aux essais de développement ; la transcription réelle n’a pas été validée. N’envoyez aucune donnée utilisateur réelle ni aucun enregistrement sensible. Reconnectez-vous si la session expire."
+        ]
+      }
+    ]
+  },
+  "es": {
+    "summary": "RC6 reúne cambios desde Windows RC4 y macOS RC3: acciones, rueda, atajos Fn y voz para desarrollo.",
+    "sections": [
+      {
+        "title": "Qué cambia",
+        "items": [
+          "Se corrigió la ausencia ocasional de opciones integradas en la lista de acciones.",
+          "Mejoran la selección inicial del selector de aplicaciones y los giros posteriores de la rueda.",
+          "En modo mejorado se procesa una liberación pendiente antes de detener la repetición; soltar Alt derecho para controlar la grabación de Typeless es más fiable.",
+          "En macOS, la asignación por software admite Fn solo o combinado con otras teclas.",
+          "La voz usa el inicio de sesión de desarrollo de Chamii y un servicio de transcripción de desarrollo. Requiere iniciar sesión y autorización del servidor; cada grabación dura como máximo 10 minutos."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "Las plataformas previstas son Windows x64 y Mac con chip Apple. Cierra Chamii por completo y guarda una copia de los ajustes; no se ha verificado que las versiones antiguas lean la nueva configuración.",
+          "En macOS v1.1.0-rc.3, descarga e instala esta versión manualmente; el actualizador de la aplicación no puede instalarla.",
+          "El instalador de Windows no instala, repara ni elimina FakerInput automáticamente. Si lo necesitas, instálalo en sistemas compatibles desde el editor de atajos y acepta el permiso de Windows.",
+          "El instalador de Windows no está firmado y puede mostrar un aviso de editor; la primera instalación puede necesitar Internet para WebView2. El paquete macOS no tiene firma Developer ID ni notarización de Apple y puede bloquearse.",
+          "Queda pendiente la aceptación con rueda física, instalación del controlador, integración con Typeless y Fn en un Mac real. Las teclas simuladas pueden no reconocerse en todas las aplicaciones.",
+          "La voz es solo para pruebas de desarrollo y la transcripción real aún no se ha validado. No subas datos reales de usuarios ni grabaciones sensibles. Si la sesión caduca, vuelve a iniciarla."
+        ]
+      }
+    ]
+  },
+  "pt-PT": {
+    "summary": "O RC6 reúne alterações desde o Windows RC4 e o macOS RC3: ações, botão rotativo, atalhos Fn e voz para desenvolvimento.",
+    "sections": [
+      {
+        "title": "O que muda",
+        "items": [
+          "Foi corrigida a falta ocasional de opções integradas na lista de ações.",
+          "Melhoraram a seleção inicial no seletor de aplicações e as rotações seguintes do botão.",
+          "No modo avançado, uma libertação pendente é tratada antes de parar a repetição; libertar Alt direita para controlar a gravação no Typeless é mais fiável.",
+          "No macOS, os mapeamentos por software aceitam Fn sozinho ou combinado com outras teclas.",
+          "A voz usa a sessão de desenvolvimento do Chamii e um serviço de transcrição de desenvolvimento. Exige início de sessão e autorização do servidor; cada gravação tem um máximo de 10 minutos."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "As plataformas previstas são Windows x64 e Mac com chip Apple. Feche totalmente o Chamii e faça cópia das definições; a leitura da nova configuração por versões antigas não foi verificada.",
+          "No macOS v1.1.0-rc.3, transfira e instale esta versão manualmente; a atualização na aplicação não a consegue instalar.",
+          "O instalador do Windows não instala, repara nem remove automaticamente o FakerInput. Se necessário, instale-o num sistema suportado pelo editor de atalhos e autorize o pedido do Windows.",
+          "O instalador do Windows não está assinado e pode apresentar um aviso sobre o editor; a primeira instalação pode precisar de Internet para o WebView2. O pacote macOS não tem assinatura Developer ID nem notarização Apple e pode ser bloqueado.",
+          "Falta concluir a validação com botão físico, instalação do controlador, integração com Typeless e Fn num Mac real. As teclas simuladas podem não ser reconhecidas em todas as aplicações.",
+          "A voz destina-se apenas a testes de desenvolvimento e a transcrição real ainda não foi validada. Não carregue dados reais de utilizadores nem gravações sensíveis. Se a sessão expirar, inicie-a novamente."
+        ]
+      }
+    ]
+  },
+  "pt-BR": {
+    "summary": "O RC6 reúne mudanças desde o Windows RC4 e o macOS RC3: ações, botão giratório, atalhos Fn e voz para desenvolvimento.",
+    "sections": [
+      {
+        "title": "O que muda",
+        "items": [
+          "Foi corrigida a ausência ocasional de opções integradas na lista de ações.",
+          "A seleção inicial no alternador de aplicativos e os giros seguintes do botão foram aprimorados.",
+          "No modo aprimorado, uma liberação pendente é tratada antes de parar a repetição; soltar Alt direito para controlar a gravação no Typeless é mais confiável.",
+          "No macOS, o mapeamento por software aceita Fn sozinho ou combinado com outras teclas.",
+          "A voz usa o login de desenvolvimento do Chamii e um serviço de transcrição de desenvolvimento. Exige login e autorização do servidor; cada gravação tem limite de 10 minutos."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "As plataformas previstas são Windows x64 e Mac com chip Apple. Feche o Chamii completamente e faça backup das configurações; a leitura da nova configuração por versões antigas não foi verificada.",
+          "No macOS v1.1.0-rc.3, baixe e instale esta versão manualmente; o atualizador do aplicativo não consegue instalá-la.",
+          "O instalador do Windows não instala, repara nem remove o FakerInput automaticamente. Se necessário, instale-o em um sistema compatível pelo editor de atalhos e aprove a permissão do Windows.",
+          "O instalador do Windows não é assinado e pode exibir aviso de fornecedor; a primeira instalação pode precisar de Internet para o WebView2. O pacote macOS não tem assinatura Developer ID nem notarização da Apple e pode ser bloqueado.",
+          "Ainda falta concluir a validação com botão físico, instalação do driver, integração com Typeless e Fn em um Mac real. Teclas simuladas podem não ser reconhecidas por todos os aplicativos.",
+          "A voz é apenas para testes de desenvolvimento e a transcrição real ainda não foi validada. Não envie dados reais de usuários nem gravações sensíveis. Se a sessão expirar, entre novamente."
+        ]
+      }
+    ]
+  },
+  "it": {
+    "summary": "RC6 riunisce le modifiche successive a Windows RC4 e macOS RC3: azioni, manopola, scorciatoie Fn e voce per lo sviluppo.",
+    "sections": [
+      {
+        "title": "Cosa cambia",
+        "items": [
+          "È stata corretta la mancanza occasionale di opzioni integrate nell’elenco delle azioni.",
+          "Sono migliorate la selezione iniziale nel selettore delle app e le successive rotazioni della manopola.",
+          "In modalità avanzata un rilascio in sospeso viene gestito prima di fermare la ripetizione; il rilascio di Alt destro per controllare Typeless è più affidabile.",
+          "Su macOS le assegnazioni software supportano Fn da solo o insieme ad altri tasti.",
+          "La voce usa l’accesso Chamii di sviluppo e un servizio di trascrizione di sviluppo. Servono accesso e autorizzazione del server; ogni registrazione dura al massimo 10 minuti."
+        ]
+      },
+      {
+        "title": "Prima di installare",
+        "items": [
+          "Le piattaforme previste sono Windows x64 e Mac con chip Apple. Chiudi completamente Chamii e salva una copia delle impostazioni; la lettura della nuova configurazione da parte di versioni precedenti non è stata verificata.",
+          "Con macOS v1.1.0-rc.3 scarica e installa questa versione manualmente; l’aggiornamento nell’app non può installarla.",
+          "Il programma Windows non installa, ripara o rimuove automaticamente FakerInput. Se necessario, installalo sui sistemi supportati dall’editor delle scorciatoie e approva la richiesta di Windows.",
+          "Il programma Windows non è firmato e può mostrare un avviso sull’autore; la prima installazione può richiedere Internet per WebView2. Il pacchetto macOS non ha firma Developer ID né notarizzazione Apple e può essere bloccato.",
+          "Restano da completare le verifiche di accettazione con manopola fisica, installazione del driver, integrazione Typeless e Fn su un Mac reale. I tasti simulati potrebbero non essere riconosciuti da tutte le app.",
+          "La voce è solo per test di sviluppo e la trascrizione reale non è ancora stata verificata. Non caricare dati reali o registrazioni sensibili. Se la sessione scade, accedi di nuovo."
+        ]
+      }
+    ]
+  },
+  "nl": {
+    "summary": "RC6 bundelt wijzigingen sinds Windows RC4 en macOS RC3: acties, draaiknop, Fn-sneltoetsen en spraak voor ontwikkeling.",
+    "sections": [
+      {
+        "title": "Wat verandert er",
+        "items": [
+          "Een fout waardoor ingebouwde opties soms in de actielijst ontbraken is verholpen.",
+          "De eerste selectie in de appkiezer en het verder draaien van de knop zijn verbeterd.",
+          "In de uitgebreide modus wordt een wachtende toetsvrijgave verwerkt voordat herhaling stopt; rechter Alt loslaten voor Typeless-opnamen is betrouwbaarder.",
+          "Op macOS ondersteunt softwarematige toewijzing Fn afzonderlijk en samen met andere toetsen.",
+          "Spraak gebruikt de Chamii-ontwikkelaanmelding en een transcriptiedienst voor ontwikkeling. Aanmelden en toestemming van de server zijn vereist; een opname duurt maximaal 10 minuten."
+        ]
+      },
+      {
+        "title": "Voor de installatie",
+        "items": [
+          "De beoogde platforms zijn Windows x64 en Macs met Apple-chip. Sluit Chamii volledig af en maak een back-up van instellingen; het lezen van de nieuwe configuratie door oudere versies is niet gecontroleerd.",
+          "Download en installeer deze versie handmatig op macOS v1.1.0-rc.3; de updater in de app kan dit niet.",
+          "Het Windows-installatieprogramma installeert, herstelt of verwijdert FakerInput niet automatisch. Installeer het zo nodig op ondersteunde systemen via de sneltoetseditor en geef Windows toestemming.",
+          "Het Windows-installatieprogramma is niet ondertekend en kan een uitgeverswaarschuwing tonen; voor WebView2 kan bij de eerste installatie internet nodig zijn. Het macOS-pakket heeft geen Developer ID-handtekening of Apple-notarisatie en kan worden geblokkeerd.",
+          "Acceptatie met een fysieke draaiknop, installatie van het stuurprogramma, Typeless-integratie en Fn op een echte Mac is nog niet afgerond. Gesimuleerde toetsen worden mogelijk niet door elke app herkend.",
+          "Spraak is alleen voor ontwikkelingstests; echte transcriptie is nog niet geaccepteerd. Upload geen echte gebruikersgegevens of gevoelige opnamen. Meld u opnieuw aan als de sessie verloopt."
+        ]
+      }
+    ]
+  },
+  "pl": {
+    "summary": "RC6 zbiera zmiany od Windows RC4 i macOS RC3: działania, pokrętło, skróty Fn oraz głos na potrzeby rozwoju.",
+    "sections": [
+      {
+        "title": "Co się zmienia",
+        "items": [
+          "Naprawiono sporadyczny brak wbudowanych opcji na liście działań.",
+          "Ulepszono początkowy wybór w przełączniku aplikacji i kolejne obroty pokrętła.",
+          "W trybie rozszerzonym oczekujące zwolnienie klawisza jest obsługiwane przed zatrzymaniem powtarzania; puszczenie prawego Alt do sterowania nagrywaniem w Typeless działa pewniej.",
+          "W macOS mapowanie programowe obsługuje Fn osobno oraz z innymi klawiszami.",
+          "Głos używa logowania do środowiska deweloperskiego Chamii i deweloperskiej usługi transkrypcji. Wymaga logowania i autoryzacji serwera; nagranie trwa najwyżej 10 minut."
+        ]
+      },
+      {
+        "title": "Przed instalacją",
+        "items": [
+          "Docelowe platformy to Windows x64 i Mac z układem Apple. Zamknij całkowicie Chamii i zrób kopię ustawień; nie sprawdzono odczytu nowej konfiguracji przez starsze wersje.",
+          "W macOS v1.1.0-rc.3 pobierz i zainstaluj tę wersję ręcznie; aktualizator w aplikacji nie może jej zainstalować.",
+          "Instalator Windows nie instaluje, nie naprawia ani nie usuwa automatycznie FakerInput. W razie potrzeby zainstaluj go na obsługiwanym systemie w edytorze skrótów i zatwierdź prośbę Windows.",
+          "Instalator Windows nie jest podpisany i może ostrzec o wydawcy; pierwsza instalacja może wymagać internetu dla WebView2. Pakiet macOS nie ma podpisu Developer ID ani notaryzacji Apple i może zostać zablokowany.",
+          "Nie ukończono odbioru z fizycznym pokrętłem, instalacją sterownika, integracją Typeless i Fn na prawdziwym Macu. Nie każda aplikacja musi rozpoznawać symulowane klawisze.",
+          "Głos służy wyłącznie testom deweloperskim, a rzeczywista transkrypcja nie została odebrana. Nie przesyłaj prawdziwych danych użytkowników ani poufnych nagrań. Po wygaśnięciu sesji zaloguj się ponownie."
+        ]
+      }
+    ]
+  },
+  "cs": {
+    "summary": "RC6 zahrnuje změny od Windows RC4 a macOS RC3: akce, otočný ovladač, zkratky Fn a hlas pro vývoj.",
+    "sections": [
+      {
+        "title": "Co se mění",
+        "items": [
+          "Byla opravena občasná absence vestavěných možností v seznamu akcí.",
+          "Zlepšil se počáteční výběr v přepínači aplikací i další otáčení ovladače.",
+          "V rozšířeném režimu se čekající uvolnění klávesy zpracuje před zastavením opakování; uvolnění pravého Altu pro nahrávání v Typeless je spolehlivější.",
+          "Softwarové mapování v macOS podporuje samostatné Fn i jeho kombinace s dalšími klávesami.",
+          "Hlas používá vývojové přihlášení Chamii a vývojovou službu přepisu. Je nutné přihlášení a oprávnění serveru; nahrávka může trvat nejvýše 10 minut."
+        ]
+      },
+      {
+        "title": "Před instalací",
+        "items": [
+          "Cílovými platformami jsou Windows x64 a Mac s čipem Apple. Zcela ukončete Chamii a zálohujte nastavení; načtení nové konfigurace staršími verzemi nebylo ověřeno.",
+          "V macOS v1.1.0-rc.3 tuto verzi stáhněte a nainstalujte ručně; aktualizátor v aplikaci ji neumí nainstalovat.",
+          "Instalační program Windows FakerInput automaticky neinstaluje, neopravuje ani neodstraňuje. V podporovaném systému jej podle potřeby nainstalujte v editoru zkratek a potvrďte oprávnění Windows.",
+          "Instalační program Windows není podepsaný a může zobrazit varování o vydavateli; první instalace může pro WebView2 potřebovat internet. Balíček macOS nemá podpis Developer ID ani notarizaci Apple a systém jej může zablokovat.",
+          "Nebylo dokončeno převzetí s fyzickým ovladačem, instalací ovladače, propojením Typeless a Fn na skutečném Macu. Simulované klávesy nemusí rozpoznat každá aplikace.",
+          "Hlas je pouze pro vývojové testování a skutečný přepis ještě nebyl ověřen. Nenahrávejte skutečná uživatelská data ani citlivé nahrávky. Po vypršení relace se přihlaste znovu."
+        ]
+      }
+    ]
+  },
+  "sv": {
+    "summary": "RC6 samlar ändringar sedan Windows RC4 och macOS RC3: åtgärder, vred, Fn-kortkommandon och röst för utveckling.",
+    "sections": [
+      {
+        "title": "Det här ändras",
+        "items": [
+          "Ett fel där inbyggda alternativ ibland saknades i åtgärdslistan har rättats.",
+          "Första valet i appväxlaren och efterföljande vridningar har förbättrats.",
+          "I utökat läge hanteras en väntande tangentfrigivning innan upprepning stoppas; höger Alt släpps säkrare när Typeless-inspelning styrs.",
+          "Programvarumappning på macOS stöder Fn ensamt eller tillsammans med andra tangenter.",
+          "Röst använder Chamii-inloggning i utvecklingsmiljön och en transkriberingstjänst för utveckling. Inloggning och serverbehörighet krävs; en inspelning är högst 10 minuter."
+        ]
+      },
+      {
+        "title": "Före installation",
+        "items": [
+          "Avsedda plattformar är Windows x64 och Mac med Apple-chip. Avsluta Chamii helt och säkerhetskopiera inställningarna; äldre versioners läsning av den nya konfigurationen har inte verifierats.",
+          "På macOS v1.1.0-rc.3 ska du hämta och installera versionen manuellt; uppdateraren i appen kan inte installera den.",
+          "Windows-installationsprogrammet installerar, reparerar eller tar inte bort FakerInput automatiskt. Installera vid behov via kortkommandoredigeraren på ett system som stöds och godkänn Windows-begäran.",
+          "Windows-installationsprogrammet är osignerat och kan visa en utgivarvarning; första installationen kan behöva internet för WebView2. macOS-paketet saknar Developer ID-signatur och Apple-notarisering och kan blockeras.",
+          "Godkännandetester med fysiskt vred, drivrutinsinstallation, Typeless-integration och Fn på en riktig Mac återstår. Simulerade tangenter kanske inte känns igen av alla appar.",
+          "Röst är endast för utvecklingstest och verklig transkribering har inte godkänts. Ladda inte upp riktiga användardata eller känsliga inspelningar. Logga in igen om sessionen går ut."
+        ]
+      }
+    ]
+  },
+  "da": {
+    "summary": "RC6 samler ændringer siden Windows RC4 og macOS RC3: handlinger, drejeknap, Fn-genveje og tale til udvikling.",
+    "sections": [
+      {
+        "title": "Det ændrer sig",
+        "items": [
+          "En fejl, hvor indbyggede valg af og til manglede på handlingslisten, er rettet.",
+          "Det første valg i appskifteren og efterfølgende drej med knappen er forbedret.",
+          "I udvidet tilstand behandles en afventende tastfrigivelse før gentagelse stoppes; højre Alt slippes mere pålideligt ved styring af Typeless-optagelse.",
+          "Softwaretilknytning på macOS understøtter Fn alene eller sammen med andre taster.",
+          "Tale bruger Chamii-login i udviklingsmiljøet og en transskriptionstjeneste til udvikling. Login og servergodkendelse er påkrævet; en optagelse varer højst 10 minutter."
+        ]
+      },
+      {
+        "title": "Før installation",
+        "items": [
+          "De tilsigtede platforme er Windows x64 og Mac med Apple-chip. Luk Chamii helt, og sikkerhedskopiér indstillingerne; ældre versioners læsning af den nye konfiguration er ikke kontrolleret.",
+          "På macOS v1.1.0-rc.3 skal denne version hentes og installeres manuelt; opdateringen i appen kan ikke installere den.",
+          "Windows-installationsprogrammet installerer, reparerer eller fjerner ikke FakerInput automatisk. Installér den om nødvendigt i genvejseditoren på et understøttet system, og godkend Windows-anmodningen.",
+          "Windows-installationsprogrammet er usigneret og kan vise en udgiveradvarsel; første installation kan kræve internet til WebView2. macOS-pakken har hverken Developer ID-signatur eller Apple-notarisering og kan blokeres.",
+          "Godkendelsestest med fysisk drejeknap, driverinstallation, Typeless-integration og Fn på en rigtig Mac mangler. Simulerede taster genkendes muligvis ikke af alle apps.",
+          "Tale er kun til udviklingstest, og rigtig transskription er endnu ikke godkendt. Upload ikke rigtige brugerdata eller følsomme optagelser. Log ind igen, hvis sessionen udløber."
+        ]
+      }
+    ]
+  },
+  "nb": {
+    "summary": "RC6 samler endringer siden Windows RC4 og macOS RC3: handlinger, dreieknapp, Fn-snarveier og tale for utvikling.",
+    "sections": [
+      {
+        "title": "Dette endres",
+        "items": [
+          "En feil som tidvis skjulte innebygde valg i handlingslisten, er rettet.",
+          "Første valg i appveksleren og etterfølgende dreiinger er forbedret.",
+          "I utvidet modus behandles en ventende tastfrigivelse før gjentakelsen stoppes; høyre Alt slippes mer pålitelig ved styring av Typeless-opptak.",
+          "Programvaretilordning på macOS støtter Fn alene og i kombinasjon med andre taster.",
+          "Tale bruker Chamii-pålogging i utviklingsmiljøet og en transkripsjonstjeneste for utvikling. Pålogging og servertillatelse kreves; et opptak varer høyst 10 minutter."
+        ]
+      },
+      {
+        "title": "Før installasjon",
+        "items": [
+          "Tiltenkte plattformer er Windows x64 og Mac med Apple-brikke. Avslutt Chamii helt og sikkerhetskopier innstillingene; eldre versjoners lesing av den nye konfigurasjonen er ikke kontrollert.",
+          "På macOS v1.1.0-rc.3 må du laste ned og installere denne versjonen manuelt; oppdateringen i appen kan ikke installere den.",
+          "Windows-installasjonsprogrammet installerer, reparerer eller fjerner ikke FakerInput automatisk. Installer ved behov fra snarveisredigereren på et støttet system og godkjenn forespørselen fra Windows.",
+          "Windows-installasjonsprogrammet er usignert og kan vise et utgivervarsel; første installasjon kan trenge internett for WebView2. macOS-pakken mangler Developer ID-signatur og Apple-notarisering og kan blokkeres.",
+          "Akseptansetesting med fysisk dreieknapp, driverinstallasjon, Typeless-integrasjon og Fn på en ekte Mac gjenstår. Simulerte taster gjenkjennes kanskje ikke av alle apper.",
+          "Tale er bare for utviklingstesting, og faktisk transkripsjon er ennå ikke godkjent. Ikke last opp ekte brukerdata eller sensitive opptak. Logg inn igjen hvis økten utløper."
+        ]
+      }
+    ]
+  },
+  "fi": {
+    "summary": "RC6 kokoaa Windows RC4:n ja macOS RC3:n jälkeiset muutokset: toiminnot, kiertosäätimen, Fn-pikanäppäimet ja kehityskäytön puheen.",
+    "sections": [
+      {
+        "title": "Mikä muuttuu",
+        "items": [
+          "Toimintoluettelosta ajoittain puuttuvia valmiita vaihtoehtoja koskeva virhe on korjattu.",
+          "Sovelluksenvaihtajan alkuvalintaa ja säätimen seuraavia kiertoja on parannettu.",
+          "Tehostetussa tilassa odottava näppäimen vapautus käsitellään ennen toiston pysäyttämistä; oikean Altin vapautus Typeless-tallennuksen ohjauksessa toimii luotettavammin.",
+          "macOS:n ohjelmistomääritys tukee Fn-näppäintä yksinään ja yhdessä muiden näppäinten kanssa.",
+          "Puhe käyttää Chamiin kehitysympäristön kirjautumista ja kehityskäyttöön tarkoitettua litterointipalvelua. Kirjautuminen ja palvelimen lupa vaaditaan; tallenne kestää enintään 10 minuuttia."
+        ]
+      },
+      {
+        "title": "Ennen asennusta",
+        "items": [
+          "Kohdealustat ovat Windows x64 ja Apple-sirulliset Macit. Sulje Chamii kokonaan ja varmuuskopioi asetukset; uuden kokoonpanon lukemista vanhoilla versioilla ei ole tarkistettu.",
+          "Lataa ja asenna tämä versio käsin macOS:n versiosta v1.1.0-rc.3; sovelluksen päivitystoiminto ei voi asentaa sitä.",
+          "Windows-asennusohjelma ei asenna, korjaa eikä poista FakerInputia automaattisesti. Asenna se tarvittaessa tuetussa järjestelmässä pikanäppäinmuokkaimesta ja hyväksy Windowsin lupapyyntö.",
+          "Windows-asennusohjelmaa ei ole allekirjoitettu, joten julkaisijasta voi tulla varoitus; WebView2 voi vaatia internetin ensiasennuksessa. macOS-paketilta puuttuvat Developer ID -allekirjoitus ja Applen notarisointi, joten se voidaan estää.",
+          "Fyysisen kiertosäätimen, ohjaimen asennuksen, Typeless-yhteistoiminnan ja oikean Macin Fn-näppäimen hyväksyntätestit ovat kesken. Kaikki sovellukset eivät välttämättä tunnista simuloituja näppäimiä.",
+          "Puhe on vain kehitystestaukseen, eikä todellista litterointia ole vielä hyväksytty. Älä lähetä oikeita käyttäjätietoja tai arkaluonteisia tallenteita. Kirjaudu uudelleen, jos istunto vanhenee."
+        ]
+      }
+    ]
+  },
+  "el": {
+    "summary": "Το RC6 συγκεντρώνει αλλαγές μετά τα Windows RC4 και macOS RC3: ενέργειες, περιστροφικό διακόπτη, Fn και φωνή για ανάπτυξη.",
+    "sections": [
+      {
+        "title": "Τι αλλάζει",
+        "items": [
+          "Διορθώθηκε η περιστασιακή απουσία ενσωματωμένων επιλογών από τη λίστα ενεργειών.",
+          "Βελτιώθηκαν η αρχική επιλογή στην εναλλαγή εφαρμογών και οι επόμενες περιστροφές.",
+          "Στην ενισχυμένη λειτουργία, μια εκκρεμής απελευθέρωση πλήκτρου διεκπεραιώνεται πριν σταματήσει η επανάληψη· το δεξί Alt απελευθερώνεται πιο αξιόπιστα κατά τον έλεγχο εγγραφής Typeless.",
+          "Στο macOS η αντιστοίχιση λογισμικού υποστηρίζει Fn μόνο του ή μαζί με άλλα πλήκτρα.",
+          "Η φωνή χρησιμοποιεί σύνδεση Chamii στο περιβάλλον ανάπτυξης και υπηρεσία απομαγνητοφώνησης ανάπτυξης. Απαιτούνται σύνδεση και άδεια διακομιστή· κάθε εγγραφή διαρκεί έως 10 λεπτά."
+        ]
+      },
+      {
+        "title": "Πριν από την εγκατάσταση",
+        "items": [
+          "Οι προβλεπόμενες πλατφόρμες είναι Windows x64 και Mac με chip Apple. Κλείστε πλήρως το Chamii και κρατήστε αντίγραφο ρυθμίσεων· η ανάγνωση της νέας διαμόρφωσης από παλιές εκδόσεις δεν έχει ελεγχθεί.",
+          "Στο macOS v1.1.0-rc.3 κατεβάστε και εγκαταστήστε την έκδοση χειροκίνητα· η ενημέρωση μέσα από την εφαρμογή δεν μπορεί να την εγκαταστήσει.",
+          "Το πρόγραμμα εγκατάστασης Windows δεν εγκαθιστά, επισκευάζει ή αφαιρεί αυτόματα το FakerInput. Αν χρειάζεται, εγκαταστήστε το σε υποστηριζόμενο σύστημα από τον επεξεργαστή συντομεύσεων και εγκρίνετε το αίτημα των Windows.",
+          "Το πρόγραμμα Windows είναι ανυπόγραφο και μπορεί να εμφανίσει προειδοποίηση εκδότη· η πρώτη εγκατάσταση μπορεί να χρειάζεται διαδίκτυο για το WebView2. Το πακέτο macOS δεν έχει υπογραφή Developer ID ή επικύρωση Apple και μπορεί να αποκλειστεί.",
+          "Δεν ολοκληρώθηκαν οι δοκιμές αποδοχής με φυσικό διακόπτη, εγκατάσταση οδηγού, διασύνδεση Typeless και Fn σε πραγματικό Mac. Τα προσομοιωμένα πλήκτρα ενδέχεται να μην αναγνωρίζονται από όλες τις εφαρμογές.",
+          "Η φωνή προορίζεται μόνο για δοκιμές ανάπτυξης και η πραγματική απομαγνητοφώνηση δεν έχει γίνει αποδεκτή. Μην ανεβάζετε πραγματικά δεδομένα χρηστών ή ευαίσθητες εγγραφές. Αν λήξει η συνεδρία, συνδεθείτε ξανά."
+        ]
+      }
+    ]
+  },
+  "ro": {
+    "summary": "RC6 reunește schimbările de la Windows RC4 și macOS RC3: acțiuni, buton rotativ, scurtături Fn și voce pentru dezvoltare.",
+    "sections": [
+      {
+        "title": "Ce se schimbă",
+        "items": [
+          "A fost corectată lipsa ocazională a opțiunilor integrate din lista de acțiuni.",
+          "Au fost îmbunătățite selecția inițială din selectorul de aplicații și rotirile următoare.",
+          "În modul îmbunătățit, eliberarea unei taste în așteptare este procesată înainte de oprirea repetării; eliberarea Alt dreapta pentru controlul înregistrării Typeless este mai fiabilă.",
+          "Pe macOS, atribuirea software acceptă Fn singur sau împreună cu alte taste.",
+          "Vocea folosește autentificarea Chamii din mediul de dezvoltare și un serviciu de transcriere pentru dezvoltare. Sunt necesare autentificare și autorizare de la server; o înregistrare durează maximum 10 minute."
+        ]
+      },
+      {
+        "title": "Înainte de instalare",
+        "items": [
+          "Platformele vizate sunt Windows x64 și Mac cu cip Apple. Închide complet Chamii și salvează setările; citirea noii configurații de către versiunile vechi nu a fost verificată.",
+          "Pe macOS v1.1.0-rc.3 descarcă și instalează manual această versiune; actualizatorul din aplicație nu o poate instala.",
+          "Programul Windows nu instalează, repară sau elimină automat FakerInput. Dacă este necesar, instalează-l pe un sistem acceptat din editorul de scurtături și aprobă cererea Windows.",
+          "Programul Windows nu este semnat și poate afișa un avertisment despre editor; prima instalare poate necesita internet pentru WebView2. Pachetul macOS nu are semnătură Developer ID sau notarizare Apple și poate fi blocat.",
+          "Nu au fost finalizate testele de acceptare cu buton fizic, instalarea driverului, integrarea Typeless și Fn pe un Mac real. Tastele simulate pot să nu fie recunoscute de toate aplicațiile.",
+          "Vocea este doar pentru testare de dezvoltare, iar transcrierea reală nu a fost acceptată. Nu încărca date reale ale utilizatorilor sau înregistrări sensibile. Dacă sesiunea expiră, autentifică-te din nou."
+        ]
+      }
+    ]
+  },
+  "hu": {
+    "summary": "Az RC6 a Windows RC4 és a macOS RC3 óta történt változásokat foglalja össze: műveletek, forgatógomb, Fn-parancsok és fejlesztési hangbevitel.",
+    "sections": [
+      {
+        "title": "Mi változik",
+        "items": [
+          "Javult a hiba, amely miatt beépített lehetőségek időnként hiányoztak a műveletlistából.",
+          "Javult az alkalmazásváltó kezdeti kijelölése és a gomb további forgatásának kezelése.",
+          "Bővített módban a függő billentyűfelengedés az ismétlés leállítása előtt feldolgozásra kerül; a jobb Alt felengedése megbízhatóbb a Typeless-felvétel vezérlésekor.",
+          "A macOS szoftveres hozzárendelése támogatja az Fn billentyűt önmagában és más billentyűkkel együtt.",
+          "A hangbevitel a Chamii fejlesztői környezetének bejelentkezését és fejlesztési átírószolgáltatást használ. Bejelentkezés és kiszolgálói engedély szükséges; egy felvétel legfeljebb 10 perces."
+        ]
+      },
+      {
+        "title": "Telepítés előtt",
+        "items": [
+          "A célplatform Windows x64 és Apple chipes Mac. Lépjen ki teljesen a Chamiiból, és mentse a beállításokat; nem ellenőriztük, hogy a régebbi verziók olvassák-e az új konfigurációt.",
+          "macOS v1.1.0-rc.3 esetén kézzel töltse le és telepítse ezt a verziót; az alkalmazás frissítője nem tudja telepíteni.",
+          "A Windows-telepítő nem telepíti, javítja vagy távolítja el automatikusan a FakerInputot. Szükség esetén támogatott rendszeren a gyorsbillentyű-szerkesztőből telepítse, és hagyja jóvá a Windows kérését.",
+          "A Windows-telepítő nincs aláírva, ezért kiadói figyelmeztetés jelenhet meg; az első telepítéshez a WebView2 miatt internet kellhet. A macOS-csomagnak nincs Developer ID aláírása vagy Apple-hitelesítése, ezért a rendszer blokkolhatja.",
+          "A fizikai forgatógomb, illesztőprogram-telepítés, Typeless-együttműködés és valódi Macen az Fn átvételi tesztje még nem teljes. A szimulált billentyűket nem minden alkalmazás ismeri fel.",
+          "A hang csak fejlesztési tesztelésre szolgál, a valódi átírás még nem esett át átvételen. Ne töltsön fel valódi felhasználói adatokat vagy érzékeny felvételeket. Lejárt munkamenet esetén jelentkezzen be újra."
+        ]
+      }
+    ]
+  },
+  "uk": {
+    "summary": "RC6 об’єднує зміни після Windows RC4 і macOS RC3: дії, регулятор, сполучення Fn та голос для розробки.",
+    "sections": [
+      {
+        "title": "Що змінюється",
+        "items": [
+          "Виправлено періодичну відсутність вбудованих варіантів у списку дій.",
+          "Покращено початковий вибір у перемикачі програм і подальші повороти регулятора.",
+          "У розширеному режимі очікуване відпускання клавіші обробляється до зупинки повторення; відпускання правого Alt для керування записом Typeless надійніше.",
+          "У macOS програмне призначення підтримує Fn окремо або разом з іншими клавішами.",
+          "Голос використовує вхід Chamii в середовищі розробки та службу транскрибування для розробки. Потрібні вхід і дозвіл сервера; запис триває не більш як 10 хвилин."
+        ]
+      },
+      {
+        "title": "Перед установленням",
+        "items": [
+          "Цільові платформи — Windows x64 і Mac із чипом Apple. Повністю закрийте Chamii та збережіть резервну копію налаштувань; читання нової конфігурації старими версіями не перевірено.",
+          "У macOS v1.1.0-rc.3 завантажте й установіть цю версію вручну; засіб оновлення в програмі не може її встановити.",
+          "Інсталятор Windows автоматично не встановлює, не відновлює й не видаляє FakerInput. За потреби встановіть його в редакторі сполучень на підтримуваній системі та підтвердьте запит Windows.",
+          "Інсталятор Windows не підписаний і може показати попередження про видавця; для першого встановлення WebView2 може знадобитися інтернет. Пакет macOS не має підпису Developer ID чи нотаризації Apple, тому його можуть заблокувати.",
+          "Приймальні перевірки фізичного регулятора, встановлення драйвера, взаємодії з Typeless і Fn на справжньому Mac не завершено. Імітовані клавіші можуть розпізнаватися не всіма програмами.",
+          "Голос призначений лише для тестування розробки, а справжню транскрипцію ще не прийнято. Не завантажуйте справжні дані користувачів чи конфіденційні записи. Якщо сеанс завершився, увійдіть знову."
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "summary": "RC6 объединяет изменения после Windows RC4 и macOS RC3: действия, регулятор, сочетания Fn и голос для разработки.",
+    "sections": [
+      {
+        "title": "Что изменилось",
+        "items": [
+          "Исправлено периодическое отсутствие встроенных вариантов в списке действий.",
+          "Улучшены начальный выбор в переключателе приложений и последующие повороты регулятора.",
+          "В расширенном режиме ожидающее отпускание клавиши обрабатывается до остановки повтора; отпускание правого Alt для управления записью Typeless стало надёжнее.",
+          "В macOS программное назначение поддерживает Fn отдельно или вместе с другими клавишами.",
+          "Голос использует вход Chamii в среде разработки и службу транскрипции для разработки. Требуются вход и разрешение сервера; запись длится не более 10 минут."
+        ]
+      },
+      {
+        "title": "Перед установкой",
+        "items": [
+          "Целевые платформы — Windows x64 и Mac с чипом Apple. Полностью закройте Chamii и сохраните резервную копию настроек; чтение новой конфигурации старыми версиями не проверено.",
+          "В macOS v1.1.0-rc.3 скачайте и установите эту версию вручную; средство обновления в приложении не может её установить.",
+          "Установщик Windows автоматически не устанавливает, не восстанавливает и не удаляет FakerInput. При необходимости установите его в редакторе сочетаний на поддерживаемой системе и подтвердите запрос Windows.",
+          "Установщик Windows не подписан и может показать предупреждение об издателе; для первой установки WebView2 может понадобиться интернет. Пакет macOS не имеет подписи Developer ID или нотариального заверения Apple, поэтому может быть заблокирован.",
+          "Приёмочные проверки физического регулятора, установки драйвера, взаимодействия с Typeless и Fn на настоящем Mac не завершены. Имитированные клавиши могут распознаваться не всеми приложениями.",
+          "Голос предназначен только для тестирования разработки, а реальная транскрипция ещё не принята. Не загружайте настоящие данные пользователей или конфиденциальные записи. Если сеанс истёк, войдите снова."
+        ]
+      }
+    ]
+  },
+  "tr": {
+    "summary": "RC6, Windows RC4 ve macOS RC3 sonrasındaki değişiklikleri bir araya getirir: eylemler, döner düğme, Fn kısayolları ve geliştirme amaçlı ses.",
+    "sections": [
+      {
+        "title": "Neler değişiyor",
+        "items": [
+          "Yerleşik seçeneklerin eylem listesinde bazen eksik görünmesi düzeltildi.",
+          "Uygulama değiştiricide ilk seçim ve düğmenin sonraki çevirmeleri iyileştirildi.",
+          "Gelişmiş modda bekleyen tuş bırakma, tekrar durdurulmadan önce işlenir; Typeless kaydını kontrol ederken sağ Alt tuşunun bırakılması daha güvenilirdir.",
+          "macOS yazılım eşlemesi Fn tuşunu tek başına veya diğer tuşlarla birlikte destekler.",
+          "Ses, Chamii geliştirme ortamı oturumunu ve geliştirme amaçlı yazıya dökme hizmetini kullanır. Oturum açma ve sunucu yetkisi gerekir; kayıt en fazla 10 dakika sürer."
+        ]
+      },
+      {
+        "title": "Yüklemeden önce",
+        "items": [
+          "Hedef platformlar Windows x64 ve Apple çipli Mac'tir. Chamii'yi tamamen kapatıp ayarları yedekleyin; eski sürümlerin yeni yapılandırmayı okuması doğrulanmadı.",
+          "macOS v1.1.0-rc.3 kullanıyorsanız bu sürümü indirip elle yükleyin; uygulama içi güncelleyici yükleyemez.",
+          "Windows yükleyicisi FakerInput'u otomatik olarak yüklemez, onarmaz veya kaldırmaz. Gerekirse desteklenen sistemlerde kısayol düzenleyicisinden yükleyip Windows isteğini onaylayın.",
+          "Windows yükleyicisi imzasızdır ve yayıncı uyarısı gösterebilir; ilk yüklemede WebView2 için internet gerekebilir. macOS paketinde Developer ID imzası veya Apple noter onayı yoktur ve sistem engelleyebilir.",
+          "Fiziksel düğme, sürücü yükleme, Typeless entegrasyonu ve gerçek Mac'te Fn kabul testleri tamamlanmadı. Benzetilmiş tuşlar her uygulama tarafından tanınmayabilir.",
+          "Ses yalnızca geliştirme testleri içindir; gerçek konuşmanın yazıya dökülmesi henüz kabul edilmedi. Gerçek kullanıcı verileri veya hassas kayıtlar yüklemeyin. Oturum sona ererse yeniden giriş yapın."
+        ]
+      }
+    ]
+  }
+}
