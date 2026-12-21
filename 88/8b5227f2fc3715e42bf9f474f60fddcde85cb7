@@ -1,0 +1,20 @@
+docs/releases/v1.1.0-rc.7.json
+  s_934cb7bc4dad31::t_851f049ad5d864 2-526
+  s_934cb7bc4dad31::t_6828528d0e1432 1,527
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "888b5227f2fc3715e42bf9f474f60fddcde85cb7",
+  "prompts": {},
+  "sessions": {
+    "s_934cb7bc4dad31": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "686a6d58-7497-47cc-890d-2fae5f56423e",
+        "model": "unknown"
+      },
+      "human_author": "misaya <xufenghui@126.com>"
+    }
+  }
+}
