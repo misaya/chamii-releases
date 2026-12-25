@@ -1,0 +1,569 @@
+{
+  "zh-CN": {
+    "summary": "Chamii 1.1.0 · 逐键设置小键盘，用旋钮切换应用，或从剪贴板粘贴常用语。",
+    "sections": [
+      {
+        "title": "用起来有哪些变化",
+        "items": [
+          "可以单独保存或重置按键。支持小键盘无线接收器，有线连接时应用和恢复键位更可靠。",
+          "在剪贴板里用短词标记常用语，选中短词即可粘贴全文。清空历史记录不会删除常用语。",
+          "应用切换器打开更快。修复了连续转动旋钮时跳项、用旋钮打开剪贴板时误粘贴的问题。",
+          "macOS 软件映射支持将 Fn 单独或与其他按键组合设为快捷键。"
+        ]
+      },
+      {
+        "title": "安装前请留意",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64。升级前请完全退出 Chamii 并备份设置。旧版可能无法读取新配置。",
+          "RC7 改用 profiles-v3，不再加载旧 RC 的键位文件。首次启动使用默认键位。",
+          "macOS 安装包使用 Apple Developer ID 签名，并已通过 Apple 公证。",
+          "macOS v1.1.0-rc.3 无法通过应用内更新安装本版，请手动下载安装。",
+          "Windows 首次安装可能需要联网获取 WebView2。若系统无法验证安装包来源，请暂停安装。",
+          "Windows 安装程序不会自动安装、修复或卸载 FakerInput；支持的系统可在快捷键编辑器中按提示授权安装。",
+          "实体旋钮、驱动安装、Typeless 联动和实体 Mac 的 Fn 尚未完成验收；模拟按键不保证被所有应用识别。",
+          "登录和语音转写使用开发环境，仅供测试。语音输入需登录并获得服务端授权，每次最多录音 10 分钟。请勿上传真实用户资料或敏感录音。"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "summary": "Chamii 1.1.0 · Customize individual keys, switch apps with the dial and paste saved phrases from the clipboard.",
+    "sections": [
+      {
+        "title": "What changes for you",
+        "items": [
+          "Save or reset one key at a time. You can use the keypad’s wireless receiver, and applying or restoring key assignments over USB is more reliable.",
+          "Give a phrase a short label in the clipboard. Select the label to paste the full text. Clearing history keeps your phrases.",
+          "The app switcher opens faster. Fixes prevent skipped entries when turning the dial repeatedly and unintended pastes when opening the clipboard with it.",
+          "On macOS, software mappings support Fn on its own or combined with other keys."
+        ]
+      },
+      {
+        "title": "Before you install",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Before upgrading, quit Chamii completely and back up your settings. Older versions may not read the new configuration.",
+          "RC7 uses profiles-v3 and no longer loads key mappings from earlier RCs. It starts with default mappings on first launch.",
+          "The macOS installer is signed with an Apple Developer ID and notarized by Apple.",
+          "On macOS v1.1.0-rc.3, download and install this version manually; the in-app updater cannot install it.",
+          "Windows may need internet access to install WebView2 on first use. Stop if your system cannot verify the installer’s origin.",
+          "The Windows installer does not automatically install, repair or remove FakerInput. On supported systems, install it from the shortcut editor and approve the Windows prompt if needed.",
+          "Physical dial, driver installation, Typeless integration and Fn on a real Mac have not completed acceptance testing. Simulated keys may not be recognized by every app.",
+          "Sign-in and transcription use development services for testing only. Voice input requires sign-in and server approval. Each recording is limited to 10 minutes. Do not upload real user data or sensitive recordings."
+        ]
+      }
+    ]
+  },
+  "de": {
+    "summary": "Chamii 1.1.0 · Belege einzelne Tasten, wechsle per Drehknopf die App und füge Textbausteine aus der Zwischenablage ein.",
+    "sections": [
+      {
+        "title": "Was sich ändert",
+        "items": [
+          "Du kannst jede Taste einzeln speichern oder zurücksetzen und den Funkempfänger des Tastenfelds nutzen. Über USB lassen sich Belegungen zuverlässiger anwenden und wiederherstellen.",
+          "Gib Textbausteinen in der Zwischenablage kurze Namen. Wähle einen Namen, um den ganzen Text einzufügen. Beim Leeren des Verlaufs bleiben die Bausteine erhalten.",
+          "Der App-Wechsler öffnet sich schneller. Fehler wurden behoben, durch die der Drehknopf beim Weiterdrehen Einträge übersprang oder beim Öffnen der Zwischenablage Text einfügte.",
+          "Die Software-Zuordnung unter macOS unterstützt Fn allein und in Kombination mit anderen Tasten."
+        ]
+      },
+      {
+        "title": "Vor der Installation",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Beende Chamii vor dem Update vollständig und sichere die Einstellungen. Ältere Versionen können die neue Konfiguration eventuell nicht lesen.",
+          "RC7 verwendet profiles-v3 und lädt keine Tastenbelegungen früherer RCs. Beim ersten Start gelten die Standardbelegungen.",
+          "Das macOS-Installationspaket ist mit einer Apple Developer ID signiert und von Apple notarisiert.",
+          "Unter macOS v1.1.0-rc.3 diese Version manuell herunterladen und installieren; die Aktualisierung in der App funktioniert dafür nicht.",
+          "Windows benötigt bei der Erstinstallation eventuell Internet für WebView2. Brich ab, wenn das System die Herkunft des Installationspakets nicht prüfen kann.",
+          "Das Windows-Installationsprogramm installiert, repariert oder entfernt FakerInput nicht automatisch. Bei Bedarf auf unterstützten Systemen im Kurzbefehleditor installieren und Windows zustimmen.",
+          "Abnahmetests mit physischem Regler, Treiberinstallation, Typeless und Fn auf einem echten Mac stehen aus. Simulierte Tasten funktionieren möglicherweise nicht in jeder App.",
+          "Anmeldung und Transkription laufen nur zu Testzwecken in der Entwicklungsumgebung. Spracheingabe erfordert Anmeldung und Serverfreigabe. Pro Aufnahme sind höchstens 10 Minuten möglich. Lade keine echten Nutzerdaten oder vertraulichen Aufnahmen hoch."
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "summary": "Chamii 1.1.0 · Personnalisez chaque touche, changez d’application avec la molette et collez vos phrases depuis le presse-papiers.",
+    "sections": [
+      {
+        "title": "Ce qui change",
+        "items": [
+          "Enregistrez ou réinitialisez chaque touche séparément. Le récepteur sans fil du clavier est pris en charge. L’application et la restauration des affectations par câble sont plus fiables.",
+          "Donnez un nom court à chaque phrase dans le presse-papiers. Sélectionnez ce nom pour coller le texte entier. Effacer l’historique conserve les phrases.",
+          "Le sélecteur d’applications s’ouvre plus vite. Deux problèmes ont été corrigés : la molette sautait des éléments en rotation continue et pouvait coller du texte à l’ouverture du presse-papiers.",
+          "Sur macOS, les affectations logicielles acceptent Fn seul ou associé à d’autres touches."
+        ]
+      },
+      {
+        "title": "Avant l’installation",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Avant la mise à niveau, quittez complètement Chamii et sauvegardez vos réglages. Les anciennes versions risquent de ne pas lire la nouvelle configuration.",
+          "RC7 utilise profiles-v3 et ne charge plus les affectations des versions RC précédentes. Le premier démarrage utilise les réglages par défaut.",
+          "Le paquet d’installation macOS est signé avec un identifiant Developer ID Apple et notarié par Apple.",
+          "Avec macOS v1.1.0-rc.3, téléchargez et installez cette version manuellement ; la mise à jour dans l’application ne peut pas l’installer.",
+          "Sous Windows, la première installation peut nécessiter Internet pour WebView2. Interrompez l’installation si le système ne peut pas vérifier l’origine du fichier.",
+          "L’installateur Windows n’installe, ne répare et ne supprime pas automatiquement FakerInput. Si nécessaire, installez-le sur un système compatible depuis l’éditeur de raccourcis et autorisez Windows.",
+          "La validation reste à faire avec une molette physique, l’installation du pilote, Typeless et Fn sur un vrai Mac. Les touches simulées peuvent ne pas être reconnues partout.",
+          "La connexion et la transcription utilisent un environnement de développement réservé aux tests. La saisie vocale exige une connexion et l’autorisation du serveur. Durée maximale : 10 minutes par enregistrement. N’envoyez ni données réelles d’utilisateurs ni enregistrements sensibles."
+        ]
+      }
+    ]
+  },
+  "es": {
+    "summary": "Chamii 1.1.0 · Personaliza cada tecla, cambia de aplicación con el mando giratorio y pega frases desde el portapapeles.",
+    "sections": [
+      {
+        "title": "Qué cambia",
+        "items": [
+          "Guarda o restablece cada tecla por separado. Puedes usar el receptor inalámbrico del teclado. Aplicar y restaurar asignaciones por cable es más fiable.",
+          "Pon un nombre corto a cada frase en el portapapeles y selecciónalo para pegar el texto completo. Las frases se conservan al borrar el historial.",
+          "El selector de aplicaciones se abre más rápido. Se han corregido los saltos al girar el mando de forma continua y el pegado accidental al abrir el portapapeles con él.",
+          "En macOS, la asignación por software admite Fn solo o combinado con otras teclas."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Antes de actualizar, cierra Chamii por completo y haz una copia de los ajustes. Las versiones anteriores podrían no leer la nueva configuración.",
+          "RC7 usa profiles-v3 y ya no carga las asignaciones de teclas de versiones RC anteriores. Al iniciarse por primera vez usa los valores predeterminados.",
+          "El paquete de instalación para macOS está firmado con un Developer ID de Apple y cuenta con la notarización de Apple.",
+          "En macOS v1.1.0-rc.3, descarga e instala esta versión manualmente; el actualizador de la aplicación no puede instalarla.",
+          "La primera instalación en Windows puede requerir Internet para descargar WebView2. Detén la instalación si el sistema no puede verificar su origen.",
+          "El instalador de Windows no instala, repara ni elimina FakerInput automáticamente. Si lo necesitas, instálalo en sistemas compatibles desde el editor de atajos y acepta el permiso de Windows.",
+          "Queda pendiente la aceptación con rueda física, instalación del controlador, integración con Typeless y Fn en un Mac real. Las teclas simuladas pueden no reconocerse en todas las aplicaciones.",
+          "El inicio de sesión y la transcripción usan un entorno de desarrollo solo para pruebas. La entrada de voz requiere iniciar sesión y obtener autorización del servidor. Máximo 10 minutos por grabación. No subas datos reales de usuarios ni grabaciones sensibles."
+        ]
+      }
+    ]
+  },
+  "pt-PT": {
+    "summary": "Chamii 1.1.0 · Personalize cada tecla, mude de aplicação com o botão rotativo e cole frases da área de transferência.",
+    "sections": [
+      {
+        "title": "O que muda",
+        "items": [
+          "Guarde ou reponha cada tecla em separado. Pode utilizar o recetor sem fios do teclado. A aplicação e a reposição das atribuições por cabo são mais fiáveis.",
+          "Dê um nome curto a cada frase na área de transferência e selecione-o para colar o texto completo. Limpar o histórico não elimina as frases.",
+          "O seletor de aplicações abre mais depressa. Corrigimos os saltos na seleção ao rodar o botão continuamente e a colagem acidental ao abrir a área de transferência com o botão.",
+          "No macOS, os mapeamentos por software aceitam Fn sozinho ou combinado com outras teclas."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Antes de atualizar, feche totalmente o Chamii e faça uma cópia de segurança das definições. As versões anteriores poderão não ler a nova configuração.",
+          "O RC7 usa profiles-v3 e já não carrega as atribuições de teclas de versões RC anteriores. No primeiro arranque usa as predefinições.",
+          "O pacote de instalação para macOS está assinado com um Developer ID da Apple e foi notariado pela Apple.",
+          "No macOS v1.1.0-rc.3, transfira e instale esta versão manualmente; a atualização na aplicação não a consegue instalar.",
+          "No Windows, a primeira instalação pode exigir Internet para obter o WebView2. Interrompa a instalação se o sistema não conseguir verificar a origem do instalador.",
+          "O instalador do Windows não instala, repara nem remove automaticamente o FakerInput. Se necessário, instale-o num sistema suportado pelo editor de atalhos e autorize o pedido do Windows.",
+          "Falta concluir a validação com botão físico, instalação do controlador, integração com Typeless e Fn num Mac real. As teclas simuladas podem não ser reconhecidas em todas as aplicações.",
+          "O início de sessão e a transcrição usam um ambiente de desenvolvimento apenas para testes. A introdução por voz exige início de sessão e autorização do servidor. Cada gravação pode durar até 10 minutos. Não envie dados reais de utilizadores nem gravações sensíveis."
+        ]
+      }
+    ]
+  },
+  "pt-BR": {
+    "summary": "Chamii 1.1.0 · Personalize cada tecla, alterne entre aplicativos com o botão giratório e cole frases da área de transferência.",
+    "sections": [
+      {
+        "title": "O que muda",
+        "items": [
+          "Salve ou redefina cada tecla separadamente. Você pode usar o receptor sem fio do teclado. Aplicar e restaurar as funções das teclas via cabo ficou mais confiável.",
+          "Dê um nome curto a cada frase na área de transferência e selecione o nome para colar o texto completo. Limpar o histórico não apaga as frases.",
+          "O seletor de aplicativos abre mais rápido. Corrigimos os saltos na seleção ao girar o botão continuamente e a colagem acidental ao abrir a área de transferência com ele.",
+          "No macOS, o mapeamento por software aceita Fn sozinho ou combinado com outras teclas."
+        ]
+      },
+      {
+        "title": "Antes de instalar",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Antes de atualizar, feche o Chamii por completo e faça backup das configurações. As versões anteriores podem não conseguir ler a nova configuração.",
+          "O RC7 usa profiles-v3 e não carrega mais as atribuições de teclas de versões RC anteriores. Na primeira execução, usa as funções padrão.",
+          "O pacote de instalação para macOS é assinado com um Developer ID da Apple e foi notarizado pela Apple.",
+          "No macOS v1.1.0-rc.3, baixe e instale esta versão manualmente; o atualizador do aplicativo não consegue instalá-la.",
+          "No Windows, a primeira instalação pode exigir internet para baixar o WebView2. Pare se o sistema não conseguir verificar a origem do instalador.",
+          "O instalador do Windows não instala, repara nem remove o FakerInput automaticamente. Se necessário, instale-o em um sistema compatível pelo editor de atalhos e aprove a permissão do Windows.",
+          "Ainda falta concluir a validação com botão físico, instalação do driver, integração com Typeless e Fn em um Mac real. Teclas simuladas podem não ser reconhecidas por todos os aplicativos.",
+          "O login e a transcrição usam um ambiente de desenvolvimento apenas para testes. A entrada de voz exige login e autorização do servidor. Cada gravação pode durar até 10 minutos. Não envie dados reais de usuários nem gravações sensíveis."
+        ]
+      }
+    ]
+  },
+  "it": {
+    "summary": "Chamii 1.1.0 · Personalizza ogni tasto, cambia app con la manopola e incolla frasi dagli appunti.",
+    "sections": [
+      {
+        "title": "Cosa cambia",
+        "items": [
+          "Salva o ripristina un tasto alla volta. Puoi usare il ricevitore wireless del tastierino. L’applicazione e il ripristino delle assegnazioni via cavo sono più affidabili.",
+          "Assegna un nome breve a ogni frase negli appunti e selezionalo per incollare il testo completo. Le frasi restano anche se cancelli la cronologia.",
+          "Il selettore di app si apre più velocemente. Corretti i salti nella selezione durante la rotazione continua della manopola e l’incollaggio accidentale all’apertura degli appunti con la manopola.",
+          "Su macOS le assegnazioni software supportano Fn da solo o insieme ad altri tasti."
+        ]
+      },
+      {
+        "title": "Prima di installare",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Prima di aggiornare, chiudi completamente Chamii e fai una copia delle impostazioni. Le versioni precedenti potrebbero non leggere la nuova configurazione.",
+          "RC7 usa profiles-v3 e non carica più le assegnazioni dei tasti delle RC precedenti. Al primo avvio usa quelle predefinite.",
+          "Il pacchetto di installazione per macOS è firmato con un Developer ID Apple ed è stato notarizzato da Apple.",
+          "Con macOS v1.1.0-rc.3 scarica e installa questa versione manualmente; l’aggiornamento nell’app non può installarla.",
+          "Su Windows la prima installazione può richiedere Internet per scaricare WebView2. Fermati se il sistema non riesce a verificare l’origine del programma di installazione.",
+          "Il programma Windows non installa, ripara o rimuove automaticamente FakerInput. Se necessario, installalo sui sistemi supportati dall’editor delle scorciatoie e approva la richiesta di Windows.",
+          "Restano da completare le verifiche di accettazione con manopola fisica, installazione del driver, integrazione Typeless e Fn su un Mac reale. I tasti simulati potrebbero non essere riconosciuti da tutte le app.",
+          "Accesso e trascrizione usano un ambiente di sviluppo solo per i test. L’input vocale richiede l’accesso e l’autorizzazione del server. Ogni registrazione dura al massimo 10 minuti. Non caricare dati reali degli utenti o registrazioni sensibili."
+        ]
+      }
+    ]
+  },
+  "nl": {
+    "summary": "Chamii 1.1.0 · Stel elke toets apart in, wissel van app met de draaiknop en plak vaste teksten vanaf het klembord.",
+    "sections": [
+      {
+        "title": "Wat verandert er",
+        "items": [
+          "Sla toetsen afzonderlijk op of herstel ze. Je kunt de draadloze ontvanger van het toetsenblok gebruiken. Via de kabel werkt het toepassen en herstellen van toetsfuncties betrouwbaarder.",
+          "Geef elke tekst op het klembord een korte naam. Kies die naam om de hele tekst te plakken. Je teksten blijven bewaard als je de geschiedenis wist.",
+          "De appkiezer opent sneller. De fouten waardoor de draaiknop bij doordraaien opties oversloeg of bij het openen van het klembord onbedoeld tekst plakte, zijn verholpen.",
+          "Op macOS ondersteunt softwarematige toewijzing Fn afzonderlijk en samen met andere toetsen."
+        ]
+      },
+      {
+        "title": "Voor de installatie",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Sluit Chamii vóór de update volledig af en maak een back-up van je instellingen. Oudere versies kunnen de nieuwe configuratie mogelijk niet lezen.",
+          "RC7 gebruikt profiles-v3 en laadt geen toetsfuncties uit eerdere RC’s meer. Bij de eerste start gelden de standaardfuncties.",
+          "Het macOS-installatiepakket is ondertekend met een Apple Developer ID en door Apple genotariseerd.",
+          "Download en installeer deze versie handmatig op macOS v1.1.0-rc.3; de updater in de app kan dit niet.",
+          "Windows heeft bij de eerste installatie mogelijk internet nodig voor WebView2. Stop als het systeem de herkomst van het installatiebestand niet kan controleren.",
+          "Het Windows-installatieprogramma installeert, herstelt of verwijdert FakerInput niet automatisch. Installeer het zo nodig op ondersteunde systemen via de sneltoetseditor en geef Windows toestemming.",
+          "Acceptatie met een fysieke draaiknop, installatie van het stuurprogramma, Typeless-integratie en Fn op een echte Mac is nog niet afgerond. Gesimuleerde toetsen worden mogelijk niet door elke app herkend.",
+          "Aanmelden en transcriberen gebeurt in een ontwikkelomgeving, alleen voor tests. Voor spraakinvoer moet je aangemeld zijn en toestemming van de server hebben. Elke opname duurt maximaal 10 minuten. Upload geen echte gebruikersgegevens of gevoelige opnamen."
+        ]
+      }
+    ]
+  },
+  "pl": {
+    "summary": "Chamii 1.1.0 · Dostosuj każdy klawisz, przełączaj aplikacje pokrętłem i wklejaj zapisane frazy ze schowka.",
+    "sections": [
+      {
+        "title": "Co się zmienia",
+        "items": [
+          "Możesz zapisać lub zresetować pojedynczy klawisz i korzystać z bezprzewodowego odbiornika klawiatury. Stosowanie i przywracanie przypisań przez kabel działa niezawodniej.",
+          "Nadaj frazie w schowku krótką nazwę i wybierz ją, aby wkleić cały tekst. Wyczyszczenie historii nie usuwa fraz.",
+          "Przełącznik aplikacji otwiera się szybciej. Naprawiono pomijanie pozycji podczas ciągłego obracania pokrętła i przypadkowe wklejanie przy otwieraniu nim schowka.",
+          "W macOS mapowanie programowe obsługuje Fn osobno oraz z innymi klawiszami."
+        ]
+      },
+      {
+        "title": "Przed instalacją",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Przed aktualizacją całkowicie zamknij Chamii i wykonaj kopię zapasową ustawień. Starsze wersje mogą nie odczytać nowej konfiguracji.",
+          "RC7 używa profiles-v3 i nie wczytuje przypisań klawiszy z wcześniejszych wersji RC. Przy pierwszym uruchomieniu stosuje ustawienia domyślne.",
+          "Pakiet instalacyjny macOS jest podpisany za pomocą Apple Developer ID i przeszedł notaryzację Apple.",
+          "W macOS v1.1.0-rc.3 pobierz i zainstaluj tę wersję ręcznie; aktualizator w aplikacji nie może jej zainstalować.",
+          "Podczas pierwszej instalacji w Windows pobranie WebView2 może wymagać internetu. Przerwij instalację, jeśli system nie może zweryfikować pochodzenia instalatora.",
+          "Instalator Windows nie instaluje, nie naprawia ani nie usuwa automatycznie FakerInput. W razie potrzeby zainstaluj go na obsługiwanym systemie w edytorze skrótów i zatwierdź prośbę Windows.",
+          "Nie ukończono odbioru z fizycznym pokrętłem, instalacją sterownika, integracją Typeless i Fn na prawdziwym Macu. Nie każda aplikacja musi rozpoznawać symulowane klawisze.",
+          "Logowanie i transkrypcja korzystają ze środowiska deweloperskiego wyłącznie do testów. Wprowadzanie głosowe wymaga zalogowania i zgody serwera. Nagranie może trwać do 10 minut. Nie przesyłaj prawdziwych danych użytkowników ani nagrań z poufnymi informacjami."
+        ]
+      }
+    ]
+  },
+  "cs": {
+    "summary": "Chamii 1.1.0 · Nastavte jednotlivé klávesy, přepínejte aplikace otočným ovladačem a vkládejte uložené fráze ze schránky.",
+    "sections": [
+      {
+        "title": "Co se mění",
+        "items": [
+          "Každou klávesu můžete uložit nebo obnovit zvlášť. Klávesnici lze používat s bezdrátovým přijímačem. Použití a obnovení přiřazení přes kabel je spolehlivější.",
+          "Ve schránce dejte frázi krátký název. Jeho výběrem vložíte celý text. Vymazáním historie o fráze nepřijdete.",
+          "Přepínač aplikací se otevírá rychleji. Opravili jsme přeskakování položek při plynulém otáčení ovladače i nechtěné vložení textu při otevření schránky ovladačem.",
+          "Softwarové mapování v macOS podporuje samostatné Fn i jeho kombinace s dalšími klávesami."
+        ]
+      },
+      {
+        "title": "Před instalací",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Před aktualizací zcela ukončete Chamii a zálohujte nastavení. Starší verze nemusí novou konfiguraci přečíst.",
+          "RC7 používá profiles-v3 a nenačítá přiřazení kláves ze starších verzí RC. Při prvním spuštění použije výchozí nastavení.",
+          "Instalační balíček pro macOS je podepsán pomocí Apple Developer ID a prošel notarizací Apple.",
+          "V macOS v1.1.0-rc.3 tuto verzi stáhněte a nainstalujte ručně; aktualizátor v aplikaci ji neumí nainstalovat.",
+          "Při první instalaci ve Windows může být ke stažení WebView2 potřeba internet. Pokud systém nedokáže ověřit původ instalačního souboru, instalaci zastavte.",
+          "Instalační program Windows FakerInput automaticky neinstaluje, neopravuje ani neodstraňuje. V podporovaném systému jej podle potřeby nainstalujte v editoru zkratek a potvrďte oprávnění Windows.",
+          "Nebylo dokončeno převzetí s fyzickým ovladačem, instalací ovladače, propojením Typeless a Fn na skutečném Macu. Simulované klávesy nemusí rozpoznat každá aplikace.",
+          "Přihlášení a přepis využívají vývojové prostředí pouze pro testy. Hlasový vstup vyžaduje přihlášení a povolení serveru. Jedna nahrávka smí mít nejvýše 10 minut. Nenahrávejte skutečné údaje uživatelů ani citlivé nahrávky."
+        ]
+      }
+    ]
+  },
+  "sv": {
+    "summary": "Chamii 1.1.0 · Anpassa varje tangent, byt app med vredet och klistra in sparade fraser från urklipp.",
+    "sections": [
+      {
+        "title": "Det här ändras",
+        "items": [
+          "Spara eller återställ en tangent i taget. Du kan använda knappsatsens trådlösa mottagare. Det går säkrare att tillämpa och återställa tangentfunktioner via kabel.",
+          "Ge varje fras i urklipp ett kort namn. Välj namnet för att klistra in hela texten. Fraserna finns kvar när du rensar historiken.",
+          "Appväxlaren öppnas snabbare. Vi har rättat fel som gjorde att markeringen hoppade över alternativ när du fortsatte vrida och att text klistrades in när du öppnade urklipp med vredet.",
+          "Programvarumappning på macOS stöder Fn ensamt eller tillsammans med andra tangenter."
+        ]
+      },
+      {
+        "title": "Före installation",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Avsluta Chamii helt och säkerhetskopiera inställningarna före uppdateringen. Äldre versioner kanske inte kan läsa den nya konfigurationen.",
+          "RC7 använder profiles-v3 och läser inte in tangentkopplingar från äldre RC-versioner. Vid första starten används standardinställningarna.",
+          "macOS-installationspaketet är signerat med ett Apple Developer ID och har notariserats av Apple.",
+          "På macOS v1.1.0-rc.3 ska du hämta och installera versionen manuellt; uppdateraren i appen kan inte installera den.",
+          "Windows kan behöva internet för att hämta WebView2 vid första installationen. Avbryt om systemet inte kan verifiera installationsfilens ursprung.",
+          "Windows-installationsprogrammet installerar, reparerar eller tar inte bort FakerInput automatiskt. Installera vid behov via kortkommandoredigeraren på ett system som stöds och godkänn Windows-begäran.",
+          "Godkännandetester med fysiskt vred, drivrutinsinstallation, Typeless-integration och Fn på en riktig Mac återstår. Simulerade tangenter kanske inte känns igen av alla appar.",
+          "Inloggning och transkribering sker i en utvecklingsmiljö enbart för test. Röstinmatning kräver inloggning och godkännande från servern. Varje inspelning får vara högst 10 minuter. Ladda inte upp verkliga användaruppgifter eller känsliga inspelningar."
+        ]
+      }
+    ]
+  },
+  "da": {
+    "summary": "Chamii 1.1.0 · Tilpas hver tast, skift app med drejeknappen, og indsæt gemte fraser fra udklipsholderen.",
+    "sections": [
+      {
+        "title": "Det ændrer sig",
+        "items": [
+          "Gem eller nulstil én tast ad gangen. Du kan bruge tastaturets trådløse modtager. Det er blevet mere pålideligt at anvende og gendanne tastetildelinger via kabel.",
+          "Giv hver frase i udklipsholderen et kort navn. Vælg navnet for at indsætte hele teksten. Fraserne bevares, når du rydder historikken.",
+          "Appskifteren åbner hurtigere. Vi har rettet fejl, der fik markeringen til at springe punkter over ved fortsat drejning og indsatte tekst ved en fejl, når du åbnede udklipsholderen med drejeknappen.",
+          "Softwaretilknytning på macOS understøtter Fn alene eller sammen med andre taster."
+        ]
+      },
+      {
+        "title": "Før installation",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Luk Chamii helt, og sikkerhedskopiér indstillingerne før opdatering. Ældre versioner kan muligvis ikke læse den nye konfiguration.",
+          "RC7 bruger profiles-v3 og indlæser ikke tastetildelinger fra tidligere RC-versioner. Første gang bruges standardindstillingerne.",
+          "macOS-installationspakken er signeret med et Apple Developer ID og er blevet notariseret af Apple.",
+          "På macOS v1.1.0-rc.3 skal denne version hentes og installeres manuelt; opdateringen i appen kan ikke installere den.",
+          "Windows kan kræve internet til at hente WebView2 ved første installation. Afbryd, hvis systemet ikke kan bekræfte installationsfilens oprindelse.",
+          "Windows-installationsprogrammet installerer, reparerer eller fjerner ikke FakerInput automatisk. Installér den om nødvendigt i genvejseditoren på et understøttet system, og godkend Windows-anmodningen.",
+          "Godkendelsestest med fysisk drejeknap, driverinstallation, Typeless-integration og Fn på en rigtig Mac mangler. Simulerede taster genkendes muligvis ikke af alle apps.",
+          "Login og transskription bruger et udviklingsmiljø kun til test. Taleinput kræver login og serverens godkendelse. Hver optagelse må højst vare 10 minutter. Upload ikke faktiske brugerdata eller følsomme optagelser."
+        ]
+      }
+    ]
+  },
+  "nb": {
+    "summary": "Chamii 1.1.0 · Tilpass hver tast, bytt app med dreieknappen og lim inn lagrede fraser fra utklippstavlen.",
+    "sections": [
+      {
+        "title": "Dette endres",
+        "items": [
+          "Lagre eller tilbakestill én tast om gangen. Du kan bruke tastaturets trådløse mottaker. Det er blitt mer pålitelig å bruke og gjenopprette tastetilordninger via kabel.",
+          "Gi hver frase på utklippstavlen et kort navn. Velg navnet for å lime inn hele teksten. Frasene beholdes når du tømmer loggen.",
+          "Appveksleren åpnes raskere. Vi har rettet feil som gjorde at markeringen hoppet over valg ved fortsatt dreining, og at tekst ble limt inn ved et uhell når du åpnet utklippstavlen med dreieknappen.",
+          "Programvaretilordning på macOS støtter Fn alene og i kombinasjon med andre taster."
+        ]
+      },
+      {
+        "title": "Før installasjon",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Avslutt Chamii helt og sikkerhetskopier innstillingene før oppdatering. Eldre versjoner kan ha problemer med å lese den nye konfigurasjonen.",
+          "RC7 bruker profiles-v3 og laster ikke inn tastetilordninger fra eldre RC-versjoner. Ved første oppstart brukes standardinnstillingene.",
+          "macOS-installasjonspakken er signert med en Apple Developer ID og er notarisert av Apple.",
+          "På macOS v1.1.0-rc.3 må du laste ned og installere denne versjonen manuelt; oppdateringen i appen kan ikke installere den.",
+          "Windows kan trenge internett for å hente WebView2 ved første installasjon. Avbryt hvis systemet ikke kan bekrefte hvor installasjonsfilen kommer fra.",
+          "Windows-installasjonsprogrammet installerer, reparerer eller fjerner ikke FakerInput automatisk. Installer ved behov fra snarveisredigereren på et støttet system og godkjenn forespørselen fra Windows.",
+          "Akseptansetesting med fysisk dreieknapp, driverinstallasjon, Typeless-integrasjon og Fn på en ekte Mac gjenstår. Simulerte taster gjenkjennes kanskje ikke av alle apper.",
+          "Pålogging og transkribering bruker et utviklingsmiljø kun for testing. Taleinndata krever pålogging og godkjenning fra serveren. Hvert opptak kan vare i opptil 10 minutter. Ikke last opp reelle brukerdata eller sensitive opptak."
+        ]
+      }
+    ]
+  },
+  "fi": {
+    "summary": "Chamii 1.1.0 · Mukauta näppäimiä, vaihda sovellusta säätönupilla ja liitä tallennettuja fraaseja leikepöydältä.",
+    "sections": [
+      {
+        "title": "Mikä muuttuu",
+        "items": [
+          "Voit tallentaa tai palauttaa yhden näppäimen asetukset kerrallaan ja käyttää näppäimistön langatonta vastaanotinta. Näppäinmääritysten käyttöönotto ja palautus kaapelilla toimivat luotettavammin.",
+          "Anna leikepöydän fraasille lyhyt nimi. Liitä koko teksti valitsemalla nimi. Historian tyhjentäminen ei poista fraaseja.",
+          "Sovelluksenvaihtaja avautuu nopeammin. Korjasimme valintojen ohittamisen, kun nuppia käännetään yhtäjaksoisesti, sekä tahattoman liittämisen, kun leikepöytä avataan nupilla.",
+          "macOS:n ohjelmistomääritys tukee Fn-näppäintä yksinään ja yhdessä muiden näppäinten kanssa."
+        ]
+      },
+      {
+        "title": "Ennen asennusta",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Sulje Chamii kokonaan ja varmuuskopioi asetukset ennen päivitystä. Vanhemmat versiot eivät välttämättä pysty lukemaan uusia asetuksia.",
+          "RC7 käyttää profiles-v3-kansiota eikä lataa aiempien RC-versioiden näppäinmäärityksiä. Ensimmäisellä käynnistyksellä käytetään oletusasetuksia.",
+          "macOS-asennuspaketti on allekirjoitettu Apple Developer ID:llä ja se on läpäissyt Applen notarisoinnin.",
+          "Lataa ja asenna tämä versio käsin macOS:n versiosta v1.1.0-rc.3; sovelluksen päivitystoiminto ei voi asentaa sitä.",
+          "Windows voi tarvita verkkoyhteyden WebView2:n lataamiseen ensimmäisellä asennuskerralla. Keskeytä asennus, jos järjestelmä ei voi varmistaa asennustiedoston alkuperää.",
+          "Windows-asennusohjelma ei asenna, korjaa eikä poista FakerInputia automaattisesti. Asenna se tarvittaessa tuetussa järjestelmässä pikanäppäinmuokkaimesta ja hyväksy Windowsin lupapyyntö.",
+          "Fyysisen kiertosäätimen, ohjaimen asennuksen, Typeless-yhteistoiminnan ja oikean Macin Fn-näppäimen hyväksyntätestit ovat kesken. Kaikki sovellukset eivät välttämättä tunnista simuloituja näppäimiä.",
+          "Kirjautuminen ja litterointi toimivat vain testaukseen tarkoitetussa kehitysympäristössä. Puhesyöttö vaatii kirjautumisen ja palvelimen luvan. Yksi tallenne voi kestää enintään 10 minuuttia. Älä lähetä oikeita käyttäjätietoja tai arkaluonteisia tallenteita."
+        ]
+      }
+    ]
+  },
+  "el": {
+    "summary": "Chamii 1.1.0 · Ρυθμίστε κάθε πλήκτρο, αλλάξτε εφαρμογή με τον περιστροφικό διακόπτη και επικολλήστε φράσεις από το πρόχειρο.",
+    "sections": [
+      {
+        "title": "Τι αλλάζει",
+        "items": [
+          "Αποθηκεύστε ή επαναφέρετε κάθε πλήκτρο ξεχωριστά. Μπορείτε να χρησιμοποιήσετε τον ασύρματο δέκτη του πληκτρολογίου. Η εφαρμογή και η επαναφορά αντιστοιχίσεων μέσω καλωδίου είναι πιο αξιόπιστες.",
+          "Δώστε σε κάθε φράση στο πρόχειρο ένα σύντομο όνομα. Επιλέξτε το όνομα για επικόλληση ολόκληρου του κειμένου. Η εκκαθάριση του ιστορικού δεν διαγράφει τις φράσεις.",
+          "Η εναλλαγή εφαρμογών ανοίγει πιο γρήγορα. Διορθώθηκαν η παράλειψη επιλογών κατά τη συνεχή περιστροφή και η ακούσια επικόλληση κατά το άνοιγμα του προχείρου με τον διακόπτη.",
+          "Στο macOS η αντιστοίχιση λογισμικού υποστηρίζει Fn μόνο του ή μαζί με άλλα πλήκτρα."
+        ]
+      },
+      {
+        "title": "Πριν από την εγκατάσταση",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Πριν από την αναβάθμιση, κλείστε εντελώς το Chamii και κρατήστε αντίγραφο ασφαλείας των ρυθμίσεων. Οι παλαιότερες εκδόσεις ίσως δεν διαβάζουν τις νέες ρυθμίσεις.",
+          "Η RC7 χρησιμοποιεί το profiles-v3 και δεν φορτώνει αντιστοιχίσεις πλήκτρων από παλιότερες εκδόσεις RC. Στην πρώτη εκκίνηση ισχύουν οι προεπιλογές.",
+          "Το πακέτο εγκατάστασης για macOS είναι υπογεγραμμένο με Apple Developer ID και έχει επικυρωθεί από την Apple.",
+          "Στο macOS v1.1.0-rc.3 κατεβάστε και εγκαταστήστε την έκδοση χειροκίνητα· η ενημέρωση μέσα από την εφαρμογή δεν μπορεί να την εγκαταστήσει.",
+          "Στην πρώτη εγκατάσταση στα Windows ίσως χρειαστεί σύνδεση στο διαδίκτυο για το WebView2. Σταματήστε αν το σύστημα δεν μπορεί να επαληθεύσει την προέλευση του αρχείου εγκατάστασης.",
+          "Το πρόγραμμα εγκατάστασης Windows δεν εγκαθιστά, επισκευάζει ή αφαιρεί αυτόματα το FakerInput. Αν χρειάζεται, εγκαταστήστε το σε υποστηριζόμενο σύστημα από τον επεξεργαστή συντομεύσεων και εγκρίνετε το αίτημα των Windows.",
+          "Δεν ολοκληρώθηκαν οι δοκιμές αποδοχής με φυσικό διακόπτη, εγκατάσταση οδηγού, διασύνδεση Typeless και Fn σε πραγματικό Mac. Τα προσομοιωμένα πλήκτρα ενδέχεται να μην αναγνωρίζονται από όλες τις εφαρμογές.",
+          "Η σύνδεση και η απομαγνητοφώνηση χρησιμοποιούν περιβάλλον ανάπτυξης μόνο για δοκιμές. Η φωνητική εισαγωγή απαιτεί σύνδεση και έγκριση από τον διακομιστή. Όριο ανά εγγραφή: 10 λεπτά. Μη μεταφορτώνετε πραγματικά δεδομένα χρηστών ή ευαίσθητες εγγραφές."
+        ]
+      }
+    ]
+  },
+  "ro": {
+    "summary": "Chamii 1.1.0 · Personalizează fiecare tastă, schimbă aplicațiile cu butonul rotativ și lipește fraze salvate din clipboard.",
+    "sections": [
+      {
+        "title": "Ce se schimbă",
+        "items": [
+          "Salvează sau resetează fiecare tastă separat. Poți folosi receptorul wireless al tastaturii. Aplicarea și restaurarea funcțiilor tastelor prin cablu sunt mai fiabile.",
+          "Dă fiecărei fraze din clipboard un nume scurt. Selectează numele pentru a lipi tot textul. Ștergerea istoricului păstrează frazele.",
+          "Selectorul de aplicații se deschide mai repede. Am corectat sărirea unor elemente la rotirea continuă a butonului și lipirea accidentală la deschiderea clipboardului cu acesta.",
+          "Pe macOS, atribuirea software acceptă Fn singur sau împreună cu alte taste."
+        ]
+      },
+      {
+        "title": "Înainte de instalare",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Înainte de actualizare, închide complet Chamii și fă o copie de rezervă a setărilor. Versiunile mai vechi ar putea să nu citească noua configurație.",
+          "RC7 folosește profiles-v3 și nu mai încarcă funcțiile tastelor din versiunile RC anterioare. La prima pornire se folosesc valorile implicite.",
+          "Pachetul de instalare pentru macOS este semnat cu un Apple Developer ID și a trecut prin notarizarea Apple.",
+          "Pe macOS v1.1.0-rc.3 descarcă și instalează manual această versiune; actualizatorul din aplicație nu o poate instala.",
+          "La prima instalare pe Windows poate fi necesar accesul la internet pentru WebView2. Oprește instalarea dacă sistemul nu poate verifica originea fișierului de instalare.",
+          "Programul Windows nu instalează, repară sau elimină automat FakerInput. Dacă este necesar, instalează-l pe un sistem acceptat din editorul de scurtături și aprobă cererea Windows.",
+          "Nu au fost finalizate testele de acceptare cu buton fizic, instalarea driverului, integrarea Typeless și Fn pe un Mac real. Tastele simulate pot să nu fie recunoscute de toate aplicațiile.",
+          "Autentificarea și transcrierea folosesc un mediu de dezvoltare doar pentru teste. Introducerea vocală necesită autentificare și aprobarea serverului. Fiecare înregistrare poate dura cel mult 10 minute. Nu încărca date reale ale utilizatorilor sau înregistrări sensibile."
+        ]
+      }
+    ]
+  },
+  "hu": {
+    "summary": "Chamii 1.1.0 · Szabja testre a gombokat, váltson alkalmazást a forgatógombbal, és illesszen be mentett szövegeket a vágólapról.",
+    "sections": [
+      {
+        "title": "Mi változik",
+        "items": [
+          "A gombok beállításait egyenként mentheti vagy visszaállíthatja. Használhatja a billentyűzet vezeték nélküli vevőjét is. Kábelen megbízhatóbb a kiosztás alkalmazása és visszaállítása.",
+          "Adjon rövid nevet a vágólapon tárolt szövegnek. A név kiválasztásával a teljes szöveget beillesztheti. Az előzmények törlésekor a mentett szövegek megmaradnak.",
+          "Az alkalmazásváltó gyorsabban nyílik meg. Javítottuk a folyamatos forgatáskor jelentkező elemátugrást és a véletlen beillesztést a vágólap forgatógombbal történő megnyitásakor.",
+          "A macOS szoftveres hozzárendelése támogatja az Fn billentyűt önmagában és más billentyűkkel együtt."
+        ]
+      },
+      {
+        "title": "Telepítés előtt",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Frissítés előtt teljesen lépjen ki a Chamiiból, és készítsen biztonsági másolatot a beállításokról. Előfordulhat, hogy a régebbi verziók nem tudják beolvasni az új beállításokat.",
+          "Az RC7 a profiles-v3 mappát használja, és nem tölti be a korábbi RC-verziók billentyűkiosztását. Első indításkor az alapértelmezett kiosztás érvényes.",
+          "A macOS telepítőcsomag Apple Developer ID-val van aláírva, és az Apple hitelesítette.",
+          "macOS v1.1.0-rc.3 esetén kézzel töltse le és telepítse ezt a verziót; az alkalmazás frissítője nem tudja telepíteni.",
+          "Windows alatt az első telepítéskor internetkapcsolat kellhet a WebView2 letöltéséhez. Állítsa le a telepítést, ha a rendszer nem tudja ellenőrizni a telepítő eredetét.",
+          "A Windows-telepítő nem telepíti, javítja vagy távolítja el automatikusan a FakerInputot. Szükség esetén támogatott rendszeren a gyorsbillentyű-szerkesztőből telepítse, és hagyja jóvá a Windows kérését.",
+          "A fizikai forgatógomb, illesztőprogram-telepítés, Typeless-együttműködés és valódi Macen az Fn átvételi tesztje még nem teljes. A szimulált billentyűket nem minden alkalmazás ismeri fel.",
+          "A bejelentkezés és a hangátírás kizárólag tesztelésre szolgáló fejlesztői környezetet használ. A hangbevitelhez bejelentkezés és kiszolgálói engedély kell. Egy felvétel legfeljebb 10 perc lehet. Ne töltsön fel valódi felhasználói adatokat vagy érzékeny felvételeket."
+        ]
+      }
+    ]
+  },
+  "uk": {
+    "summary": "Chamii 1.1.0 · Налаштовуйте окремі клавіші, перемикайте програми регулятором і вставляйте збережені фрази з буфера обміну.",
+    "sections": [
+      {
+        "title": "Що змінюється",
+        "items": [
+          "Зберігайте або скидайте налаштування кожної клавіші окремо. Можна користуватися бездротовим приймачем клавіатури. Застосування та відновлення призначень через кабель працює надійніше.",
+          "Дайте фразі в буфері обміну коротку назву. Виберіть її, щоб вставити весь текст. Очищення історії не видаляє фрази.",
+          "Перемикач програм відкривається швидше. Виправлено пропуск пунктів під час безперервного обертання регулятора й випадкове вставлення тексту під час відкриття ним буфера обміну.",
+          "У macOS програмне призначення підтримує Fn окремо або разом з іншими клавішами."
+        ]
+      },
+      {
+        "title": "Перед установленням",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Перед оновленням повністю закрийте Chamii і створіть резервну копію налаштувань. Старіші версії можуть не прочитати нову конфігурацію.",
+          "RC7 використовує profiles-v3 і не завантажує призначення клавіш із попередніх версій RC. Під час першого запуску діють стандартні призначення.",
+          "Пакет встановлення для macOS підписано Apple Developer ID і він пройшов нотаризацію Apple.",
+          "У macOS v1.1.0-rc.3 завантажте й установіть цю версію вручну; засіб оновлення в програмі не може її встановити.",
+          "Під час першого встановлення у Windows може знадобитися інтернет для завантаження WebView2. Зупиніть встановлення, якщо система не може перевірити походження інсталятора.",
+          "Інсталятор Windows автоматично не встановлює, не відновлює й не видаляє FakerInput. За потреби встановіть його в редакторі сполучень на підтримуваній системі та підтвердьте запит Windows.",
+          "Приймальні перевірки фізичного регулятора, встановлення драйвера, взаємодії з Typeless і Fn на справжньому Mac не завершено. Імітовані клавіші можуть розпізнаватися не всіма програмами.",
+          "Вхід і розпізнавання мовлення працюють у середовищі розробки лише для тестування. Для голосового введення потрібні вхід і дозвіл сервера. Один запис триває до 10 хвилин. Не завантажуйте реальні дані користувачів або конфіденційні записи."
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "summary": "Chamii 1.1.0 · Настраивайте отдельные клавиши, переключайте приложения регулятором и вставляйте сохранённые фразы из буфера обмена.",
+    "sections": [
+      {
+        "title": "Что изменилось",
+        "items": [
+          "Сохраняйте или сбрасывайте настройки каждой клавиши отдельно. Можно использовать беспроводной приёмник клавиатуры. Применение и восстановление назначений по кабелю стало надёжнее.",
+          "Дайте фразе в буфере обмена короткое имя. Выберите его, чтобы вставить весь текст. При очистке истории фразы сохраняются.",
+          "Переключатель приложений открывается быстрее. Исправлены пропуск пунктов при непрерывном вращении регулятора и случайная вставка текста при открытии буфера обмена регулятором.",
+          "В macOS программное назначение поддерживает Fn отдельно или вместе с другими клавишами."
+        ]
+      },
+      {
+        "title": "Перед установкой",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Перед обновлением полностью закройте Chamii и создайте резервную копию настроек. Старые версии могут не прочитать новую конфигурацию.",
+          "RC7 использует profiles-v3 и не загружает назначения клавиш из предыдущих версий RC. При первом запуске действуют настройки по умолчанию.",
+          "Установочный пакет macOS подписан с помощью Apple Developer ID и прошёл нотариальное заверение Apple.",
+          "В macOS v1.1.0-rc.3 скачайте и установите эту версию вручную; средство обновления в приложении не может её установить.",
+          "При первой установке в Windows для загрузки WebView2 может потребоваться интернет. Остановите установку, если система не может проверить происхождение установщика.",
+          "Установщик Windows автоматически не устанавливает, не восстанавливает и не удаляет FakerInput. При необходимости установите его в редакторе сочетаний на поддерживаемой системе и подтвердите запрос Windows.",
+          "Приёмочные проверки физического регулятора, установки драйвера, взаимодействия с Typeless и Fn на настоящем Mac не завершены. Имитированные клавиши могут распознаваться не всеми приложениями.",
+          "Вход и распознавание речи работают в среде разработки только для тестирования. Для голосового ввода нужны вход в систему и разрешение сервера. Длительность записи до 10 минут. Не загружайте реальные данные пользователей или конфиденциальные записи."
+        ]
+      }
+    ]
+  },
+  "tr": {
+    "summary": "Chamii 1.1.0 · Her tuşu özelleştirin, döner düğmeyle uygulama değiştirin ve panodan kayıtlı ifadeleri yapıştırın.",
+    "sections": [
+      {
+        "title": "Neler değişiyor",
+        "items": [
+          "Tuşları tek tek kaydedebilir veya sıfırlayabilirsiniz. Tuş takımının kablosuz alıcısını kullanabilirsiniz. Kablolu bağlantıda tuş atamalarını uygulama ve geri yükleme daha güvenilir çalışır.",
+          "Panodaki ifadelere kısa adlar verin. Metnin tamamını yapıştırmak için adı seçin. Geçmişi temizlemek kayıtlı ifadeleri silmez.",
+          "Uygulama değiştirici daha hızlı açılır. Düğmeyi art arda çevirirken öğelerin atlanması ve düğmeyle panoyu açarken yanlışlıkla metin yapıştırılması düzeltildi.",
+          "macOS yazılım eşlemesi Fn tuşunu tek başına veya diğer tuşlarla birlikte destekler."
+        ]
+      },
+      {
+        "title": "Yüklemeden önce",
+        "items": [
+          "macOS arm64 (Apple Silicon) / Windows x64. Güncellemeden önce Chamii’yi tamamen kapatın ve ayarları yedekleyin. Eski sürümler yeni yapılandırmayı okuyamayabilir.",
+          "RC7, profiles-v3 kullanır ve önceki RC sürümlerinin tuş atamalarını yüklemez. İlk açılışta varsayılan atamalar kullanılır.",
+          "macOS kurulum paketi Apple Developer ID ile imzalandı ve Apple tarafından noter onayından geçirildi.",
+          "macOS v1.1.0-rc.3 kullanıyorsanız bu sürümü indirip elle yükleyin; uygulama içi güncelleyici yükleyemez.",
+          "Windows’ta ilk kurulumda WebView2 için internet erişimi gerekebilir. Sistem yükleyicinin kaynağını doğrulayamıyorsa kurulumu durdurun.",
+          "Windows yükleyicisi FakerInput'u otomatik olarak yüklemez, onarmaz veya kaldırmaz. Gerekirse desteklenen sistemlerde kısayol düzenleyicisinden yükleyip Windows isteğini onaylayın.",
+          "Fiziksel düğme, sürücü yükleme, Typeless entegrasyonu ve gerçek Mac'te Fn kabul testleri tamamlanmadı. Benzetilmiş tuşlar her uygulama tarafından tanınmayabilir.",
+          "Oturum açma ve konuşmayı yazıya dönüştürme işlemleri yalnızca test amaçlı geliştirme ortamını kullanır. Sesli giriş için oturum açmanız ve sunucudan izin almanız gerekir. Her kayıt en fazla 10 dakika sürebilir. Gerçek kullanıcı verilerini veya hassas kayıtları yüklemeyin."
+        ]
+      }
+    ]
+  }
+}
